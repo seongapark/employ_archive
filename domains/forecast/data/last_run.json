@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-28T14:09:49.439079+09:00",
+  "run_at": "2026-11-29T17:58:09.912730+09:00",
   "collectors": {
     "oecd": {
       "ok": true,
@@ -54,7 +54,7 @@
     "announce": {
       "ok": true,
       "fetched": 0,
-      "added": 1
+      "added": 0
     },
     "watch": {
       "ok": true,

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T14:09:41+09:00",
+  "at": "2026-11-29T17:57:38+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -303,13 +303,13 @@
     },
     "bok-note": {
       "ok": true,
-      "parsed": 100,
-      "added": 0,
-      "details": 0,
+      "parsed": 200,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 218
+      "total": 219
     },
     "bok-issue": {
       "ok": true,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3542,
+  "reports": 3543,
   "abstract_missing": {
     "kdi": {
       "경제동향": {
@@ -360,6 +360,48 @@
         "total": 344,
         "missing": 45,
         "rate": 0.131
+      }
+    },
+    "bok": {
+      "BOK 이슈노트": {
+        "total": 219,
+        "missing": 23,
+        "rate": 0.105
+      },
+      "이슈분석·심층연구": {
+        "total": 23,
+        "missing": 4,
+        "rate": 0.174
+      },
+      "경제전망보고서": {
+        "total": 25,
+        "missing": 24,
+        "rate": 0.96
+      },
+      "조사연구자료": {
+        "total": 412,
+        "missing": 402,
+        "rate": 0.976
+      },
+      "국제경제이슈": {
+        "total": 3,
+        "missing": 3,
+        "rate": 1.0
+      },
+      "경제상황 평가": {
+        "total": 24,
+        "missing": 0,
+        "rate": 0.0
+      },
+      "지역경제보고서": {
+        "total": 19,
+        "missing": 19,
+        "rate": 1.0
+      },
+      "주력산업 모니터링 보고서": {
+        "total": 8,
+        "missing": 8,
+        "rate": 1.0
       }
     },
     "kiet": {
@@ -392,48 +434,6 @@
         "total": 159,
         "missing": 7,
         "rate": 0.044
-      }
-    },
-    "bok": {
-      "이슈분석·심층연구": {
-        "total": 23,
-        "missing": 4,
-        "rate": 0.174
-      },
-      "경제전망보고서": {
-        "total": 25,
-        "missing": 24,
-        "rate": 0.96
-      },
-      "조사연구자료": {
-        "total": 412,
-        "missing": 402,
-        "rate": 0.976
-      },
-      "BOK 이슈노트": {
-        "total": 218,
-        "missing": 23,
-        "rate": 0.106
-      },
-      "국제경제이슈": {
-        "total": 3,
-        "missing": 3,
-        "rate": 1.0
-      },
-      "경제상황 평가": {
-        "total": 24,
-        "missing": 0,
-        "rate": 0.0
-      },
-      "지역경제보고서": {
-        "total": 19,
-        "missing": 19,
-        "rate": 1.0
-      },
-      "주력산업 모니터링 보고서": {
-        "total": 8,
-        "missing": 8,
-        "rate": 1.0
       }
     },
     "kli": {
@@ -524,10 +524,10 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 312490,
-    "abstracts_gzip": 3533555,
+    "reports_gzip": 312611,
+    "abstracts_gzip": 3535702,
     "abstracts_shards_gzip": {
-      "bok": 307484,
+      "bok": 309631,
       "kdi": 897045,
       "keis": 257856,
       "kiet": 738062,
@@ -535,11 +535,11 @@
     }
   },
   "recommend": {
-    "judged": 3540,
+    "judged": 3541,
     "picked": 387,
     "unjudged": 2,
     "profile_version": "5a624049",
     "title_only": 974,
-    "at": "2026-11-27T15:00:57+09:00"
+    "at": "2026-11-29T17:58:07+09:00"
   }
 }

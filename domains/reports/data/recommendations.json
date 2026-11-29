@@ -34433,5 +34433,14 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-11-27T15:00:57+09:00"
+ },
+ "bok-11067182": {
+  "pick": false,
+  "axis": "",
+  "why": "반도체 호황 소득분배·지출 파급. 고용 아닌 거시 분배",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-11-29T17:58:07+09:00"
  }
 }
