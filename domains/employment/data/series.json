@@ -85443,5 +85443,530 @@
       }
     ],
     "collected_at": "2026-11-09T15:04:28.440122+09:00"
+  },
+  {
+    "id": "est-2026-10-entered-total",
+    "source": "est",
+    "series": "entered",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 1031.0,
+    "unit": "천명",
+    "yoy": 216.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-entry_rate-total",
+    "source": "est",
+    "series": "entry_rate",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 5.3,
+    "unit": "%",
+    "yoy": 1.1,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-exit_rate-total",
+    "source": "est",
+    "series": "exit_rate",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 5.2,
+    "unit": "%",
+    "yoy": 0.9,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-exited-total",
+    "source": "est",
+    "series": "exited",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 1004.0,
+    "unit": "천명",
+    "yoy": 188.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-B",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "B",
+    "period": "2026-10",
+    "value": 11.0,
+    "unit": "천명",
+    "yoy": -0.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-C",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "C",
+    "period": "2026-10",
+    "value": 3785.0,
+    "unit": "천명",
+    "yoy": 31.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-D",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "D",
+    "period": "2026-10",
+    "value": 68.0,
+    "unit": "천명",
+    "yoy": 1.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-E",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "E",
+    "period": "2026-10",
+    "value": 128.0,
+    "unit": "천명",
+    "yoy": -0.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-F",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "F",
+    "period": "2026-10",
+    "value": 1388.0,
+    "unit": "천명",
+    "yoy": -0.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-G",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "G",
+    "period": "2026-10",
+    "value": 2220.0,
+    "unit": "천명",
+    "yoy": -13.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-H",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "H",
+    "period": "2026-10",
+    "value": 805.0,
+    "unit": "천명",
+    "yoy": 7.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-I",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "I",
+    "period": "2026-10",
+    "value": 1246.0,
+    "unit": "천명",
+    "yoy": 9.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-J",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "J",
+    "period": "2026-10",
+    "value": 783.0,
+    "unit": "천명",
+    "yoy": -2.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-K",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "K",
+    "period": "2026-10",
+    "value": 901.0,
+    "unit": "천명",
+    "yoy": 30.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-L",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "L",
+    "period": "2026-10",
+    "value": 476.0,
+    "unit": "천명",
+    "yoy": 17.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-M",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "M",
+    "period": "2026-10",
+    "value": 1380.0,
+    "unit": "천명",
+    "yoy": 23.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-N",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "N",
+    "period": "2026-10",
+    "value": 1332.0,
+    "unit": "천명",
+    "yoy": 14.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-O",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "O",
+    "period": "2026-10",
+    "value": 1002.0,
+    "unit": "천명",
+    "yoy": 0.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-P",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "P",
+    "period": "2026-10",
+    "value": 1640.0,
+    "unit": "천명",
+    "yoy": 10.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-Q",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "Q",
+    "period": "2026-10",
+    "value": 2757.0,
+    "unit": "천명",
+    "yoy": 110.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-R",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "R",
+    "period": "2026-10",
+    "value": 328.0,
+    "unit": "천명",
+    "yoy": -5.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-industry-S",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "S",
+    "period": "2026-10",
+    "value": 532.0,
+    "unit": "천명",
+    "yoy": 7.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-headcount-total",
+    "source": "est",
+    "series": "headcount",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 20784.0,
+    "unit": "천명",
+    "yoy": 238.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-regular-total",
+    "source": "est",
+    "series": "regular",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 17308.0,
+    "unit": "천명",
+    "yoy": 67.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
+  },
+  {
+    "id": "est-2026-10-temporary-total",
+    "source": "est",
+    "series": "temporary",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-10",
+    "value": 2098.0,
+    "unit": "천명",
+    "yoy": 157.0,
+    "status": "잠정",
+    "released_at": "2026-11-30",
+    "release_url": "https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=20328",
+    "attachments": [
+      {
+        "type": "hwpx",
+        "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20261102084&bbs_seq=20328&bbs_id=12&file_ext=hwpx"
+      }
+    ],
+    "collected_at": "2026-11-30T21:40:00.516467+09:00"
   }
 ]

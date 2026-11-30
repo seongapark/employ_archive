@@ -34451,5 +34451,23 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-11-30T10:11:48+09:00"
+ },
+ "keis-11374": {
+  "pick": true,
+  "axis": "청년 고용",
+  "why": "청년패널로 '쉬었음' 규모·경로 직접 분석",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-11-30T21:37:45+09:00"
+ },
+ "bok-11067181": {
+  "pick": false,
+  "axis": "",
+  "why": "AI 수출·공급망 파급 분석. 취업유발 수치만 부수적, 고용이 결과변수 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-11-30T21:37:45+09:00"
  }
 }

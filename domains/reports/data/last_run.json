@@ -1,14 +1,14 @@
 {
-  "at": "2026-11-30T10:11:33+09:00",
+  "at": "2026-11-30T21:37:30+09:00",
   "boards": {
     "kli-research": {
-      "ok": true,
-      "parsed": 10,
+      "ok": false,
+      "parsed": 0,
       "added": 0,
       "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
-      "error": null,
+      "error": "Failed to perform, curl: (6) Could not resolve host: www.kli.re.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
       "total": 310
     },
     "kli-review": {
@@ -104,8 +104,8 @@
     "keis-issue": {
       "ok": true,
       "parsed": 50,
-      "added": 1,
-      "details": 1,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": true,
       "skipped_old": 0,
       "error": null,
@@ -113,13 +113,13 @@
     },
     "keis-trend": {
       "ok": true,
-      "parsed": 50,
-      "added": 0,
-      "details": 0,
-      "reached_cutoff": false,
+      "parsed": 100,
+      "added": 1,
+      "details": 1,
+      "reached_cutoff": true,
       "skipped_old": 0,
       "error": null,
-      "total": 53
+      "total": 54
     },
     "keis-region": {
       "ok": true,
@@ -313,13 +313,13 @@
     },
     "bok-issue": {
       "ok": true,
-      "parsed": 23,
-      "added": 0,
-      "details": 0,
+      "parsed": 24,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 23
+      "total": 24
     },
     "bok-research": {
       "ok": true,
@@ -333,9 +333,14 @@
     }
   },
   "unregistered": [],
-  "reports": 3544,
+  "reports": 3546,
   "abstract_missing": {
     "keis": {
+      "고용동향브리프": {
+        "total": 54,
+        "missing": 0,
+        "rate": 0.0
+      },
       "고용이슈": {
         "total": 22,
         "missing": 0,
@@ -345,11 +350,6 @@
         "total": 39,
         "missing": 39,
         "rate": 1.0
-      },
-      "고용동향브리프": {
-        "total": 53,
-        "missing": 0,
-        "rate": 0.0
       },
       "지역산업과 고용": {
         "total": 21,
@@ -395,15 +395,15 @@
       }
     },
     "bok": {
+      "이슈분석·심층연구": {
+        "total": 24,
+        "missing": 4,
+        "rate": 0.167
+      },
       "BOK 이슈노트": {
         "total": 219,
         "missing": 23,
         "rate": 0.105
-      },
-      "이슈분석·심층연구": {
-        "total": 23,
-        "missing": 4,
-        "rate": 0.174
       },
       "경제전망보고서": {
         "total": 25,
@@ -524,22 +524,22 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 312785,
-    "abstracts_gzip": 3536568,
+    "reports_gzip": 312943,
+    "abstracts_gzip": 3538164,
     "abstracts_shards_gzip": {
-      "bok": 309631,
+      "bok": 311103,
       "kdi": 897045,
-      "keis": 258722,
+      "keis": 258846,
       "kiet": 738062,
       "kli": 1333108
     }
   },
   "recommend": {
-    "judged": 3542,
-    "picked": 388,
+    "judged": 3544,
+    "picked": 389,
     "unjudged": 2,
     "profile_version": "5a624049",
     "title_only": 974,
-    "at": "2026-11-30T10:11:48+09:00"
+    "at": "2026-11-30T21:37:45+09:00"
   }
 }

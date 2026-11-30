@@ -1,5 +1,21 @@
 [
  {
+  "id": "keis-11374",
+  "org": "keis",
+  "board": "keis-trend",
+  "series": "고용동향브리프",
+  "title": "고용동향브리프 2026년 제9호",
+  "authors": [],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.keis.or.kr/keis/ko/proj/118/pblc/detail.do?categoryIdx=126&pubIdx=11374",
+  "file_url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20261130062934492.pdf&path=pblc&fn=2026+%EC%A0%9C9%ED%98%B8+%EA%B3%A0%EC%9A%A9%EB%8F%99%ED%96%A5%EB%B8%8C%EB%A6%AC%ED%94%84.pdf&sn=11374&fsn=22829&ty=P",
+  "matched": [
+   "일자리정책"
+  ]
+ },
+ {
   "id": "keis-11373",
   "org": "keis",
   "board": "keis-issue",
@@ -48,6 +64,24 @@
   "pages": 146,
   "landing_url": "https://www.kdi.re.kr/research/reportView?pub_no=19298",
   "file_url": "https://www.kdi.re.kr/file/download?atch_no=IL4qGA6olFauBiZKqxlkeQ%3D%3D",
+  "matched": [
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "bok-11067181",
+  "org": "bok",
+  "board": "bok-issue",
+  "series": "이슈분석·심층연구",
+  "title": "[26.11월 중장기 심층연구] AI 확산과 글로벌 실물 공급망 변화: 우리나라의 위치와 경제적 영향",
+  "authors": [
+   "경제연구원 미시제도연구실"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/B0000368/view.do?nttId=11067181&searchCnd=1&searchKwd=&depth2=201157&depth3=201140&date=&sdate=&edate=&sort=1&pageUnit=100&depth=201140&pageIndex=1&programType=newsData&menuNo=201140&oldMenuNo=201140",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/1a95f9db2bfb45e6bbfb6a7f9a96b3de/1/c86df14864f444a4bd662b612659e85c.pdf",
   "matched": [
    "일자리정책"
   ]
