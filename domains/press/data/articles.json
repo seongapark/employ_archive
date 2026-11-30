@@ -11906,6 +11906,24 @@
     ]
    },
    {
+    "title": "육아휴직급여 월 50만원 '제멋대로' 사립대병원",
+    "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237634",
+    "press": "labortoday.co.kr",
+    "pub": "2026-11-10 06:34",
+    "cites": false,
+    "judged": true,
+    "why": "사립대병원 육아휴직급여 차별 실태",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "사립대병원",
+     "육아휴직급여",
+     "제멋대"
+    ]
+   },
+   {
     "title": "청년고용 '암울' 고용보험 가입자 '최장기 감소세'",
     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237643",
     "press": "labortoday.co.kr",
@@ -11925,24 +11943,6 @@
      "암울",
      "청년고용",
      "최장기"
-    ]
-   },
-   {
-    "title": "육아휴직급여 월 50만원 '제멋대로' 사립대병원",
-    "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237634",
-    "press": "labortoday.co.kr",
-    "pub": "2026-11-10 06:34",
-    "cites": false,
-    "judged": true,
-    "why": "사립대병원 육아휴직급여 차별 실태",
-    "hits": [],
-    "tone": [],
-    "stance": "부정",
-    "focus": "",
-    "kw": [
-     "사립대병원",
-     "육아휴직급여",
-     "제멋대"
     ]
    },
    {
@@ -13734,23 +13734,25 @@
     ]
    },
    {
-    "title": "200만원씩 써도 아깝지 않다?…불황 모르는 '이 업종' 정체",
+    "title": "스카우트 제안 '톱2'로 올라선 K뷰티…IT 인재까지 끌어들인다",
     "url": "https://www.hankyung.com/article/2026112476161",
     "press": "한국경제",
     "pub": "2026-11-24 17:24",
-    "cites": true,
+    "cites": false,
     "judged": true,
-    "why": "화학제품 제조업 가입자 증가 수치 인용",
+    "why": "K뷰티 인재 스카우트 산업분석, 세부업종 수치만 끌어씀",
     "hits": [],
     "tone": [],
     "stance": "긍정",
-    "focus": "언급",
+    "focus": "",
     "kw": [
-     "모르",
-     "불황",
-     "아깝",
-     "업종",
-     "정체"
+     "IT",
+     "끌어들인",
+     "뷰티",
+     "스카우트",
+     "올라선",
+     "인재",
+     "제안"
     ]
    },
    {
