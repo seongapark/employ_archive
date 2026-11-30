@@ -1,5 +1,24 @@
 [
  {
+  "id": "keis-11373",
+  "org": "keis",
+  "board": "keis-issue",
+  "series": "고용이슈",
+  "title": "[계간] 2026 가을호 고용이슈",
+  "authors": [],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.keis.or.kr/keis/ko/proj/117/pblc/detail.do?categoryIdx=130&pubIdx=11373",
+  "file_url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20261129053850756.pdf&path=pblc&fn=%5B%EA%B3%A0%EC%9A%A9%EC%9D%B4%EC%8A%88%5D+2026%EB%85%84+%EA%B0%80%EC%9D%84%ED%98%B8%28%EC%B2%AD%EB%85%84+%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5%EC%9D%98+%EB%B3%80%ED%99%94%EC%99%80+%EA%B3%BC%EC%A0%9C%29.pdf&sn=11373&fsn=22813&ty=P",
+  "matched": [
+   "임금",
+   "고용서비스",
+   "고용보험",
+   "일자리정책"
+  ]
+ },
+ {
   "id": "kdi-19322",
   "org": "kdi",
   "board": "kdi-trends",
