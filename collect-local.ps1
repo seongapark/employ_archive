@@ -204,6 +204,10 @@ Step "reports 초록"     @("-m", "domains.reports.pipeline.enrich")
 Step "reports 빌드"     @("-m", "domains.reports.pipeline.build")
 Step "reports 추천판정" @("-m", "domains.reports.pipeline.recommend")
 Step "forecast 수집"    @("-m", "domains.forecast.pipeline.collect")
+# 새 회차의 근거 문장. 2026-09-02 설계는 이 도구를 사람이 돌리게 남겼는데, 구독 토큰으로
+# 키 문제가 풀린 뒤에도 연결을 안 해 9월 이후 회차 근거가 전부 비었다(2026-12-01 발견).
+# 최근 14일 회차만 본다 — 다 찬 회차는 모델을 안 부르고, 실패해도 수치 커밋은 그대로 간다.
+Step "forecast 근거"    @("-m", "tools.rationales", "--since-days", "14")
 Step "employment 수집"  @("-m", "domains.employment.pipeline.collect")
 
 # **수집이 실패해도 여기까지 온다.** 부분 성공을 버리지 않는다.

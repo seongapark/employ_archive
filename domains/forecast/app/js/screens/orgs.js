@@ -27,7 +27,8 @@ export function renderList(ctx) {
         <svg style="margin-left:auto;flex:none;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#98a2b3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
       </button>`;
   }).join('');
-  return `<div style="display:flex;flex-direction:column;gap:6px;padding:12px 16px;">${items}</div>`;
+  const exportBtn = `<a href="#/brief" class="card" style="display:flex;align-items:center;justify-content:center;gap:6px;padding:10px 14px;min-height:44px;font-size:14px;font-weight:700;color:#23508f;text-decoration:none;">보고서 추출</a>`;
+  return `<div style="display:flex;flex-direction:column;gap:6px;padding:12px 16px;">${exportBtn}${items}</div>`;
 }
 
 export function render(el, ctx) {

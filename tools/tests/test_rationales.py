@@ -333,7 +333,7 @@ def test_main_runs_end_to_end_with_patched_sources(tmp_path, monkeypatch):
 def test_main_forwards_only_and_refresh_to_run(monkeypatch):
     captured = {}
 
-    def fake_run(data_dir, *, sources=None, select=None, only=None, refresh=()):
+    def fake_run(data_dir, *, sources=None, select=None, only=None, refresh=(), since=None):
         captured["only"] = only
         captured["refresh"] = refresh
         return rationales.Report()
@@ -465,3 +465,13 @@ def test_수치가_없는_회차는_묻지_않는다(tmp_path, monkeypatch):
 def test_forecasts_를_못_읽으면_거르지_않는다(tmp_path):
     """이 파일을 못 읽는 것이 근거 수집을 막을 이유는 아니다."""
     assert rationales.covered_rounds(tmp_path) is None
+
+
+def test_since_skips_older_issues_without_asking(tmp_path):
+    """매일 수집은 최근 회차만 본다 — 일부만 찬 옛 회차를 회차마다 다시 묻지 않는다."""
+    def _boom(*a, **k):
+        raise AssertionError("기간 밖 회차인데 모델을 불렀다")
+
+    rep = rationales.run(tmp_path, sources={"kdi": lambda: [_listed()]},
+                         select=_boom, since=date(2026, 9, 1))
+    assert rep.saved == 0 and rep.failures == []
