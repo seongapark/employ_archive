@@ -1,5 +1,39 @@
 [
  {
+  "id": "bok-11067281",
+  "org": "bok",
+  "board": "bok-research",
+  "series": "조사연구자료",
+  "title": "최근 메모리 반도체 호황의 경기지역 파급 양상과 특징",
+  "authors": [
+   "경기본부"
+  ],
+  "published": "2026-12-01",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11067281&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/750aed834b56464b82937d9d50cd9e6d/1/9602793f73b2433b841f2dea0eff92b4.hwp",
+  "matched": []
+ },
+ {
+  "id": "bok-11067249",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-32호] 최근 북한 시장의 물가·환율 급등 배경과 시사점",
+  "authors": [
+   "경제안보연구실"
+  ],
+  "published": "2026-12-01",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/40d5c87762264aa1b1c7e2bace889f1e/1/a3193c81fbe54f4ca4ad3dfbc73459e2.pdf",
+  "matched": [
+   "임금"
+  ]
+ },
+ {
   "id": "keis-11374",
   "org": "keis",
   "board": "keis-trend",

@@ -8378,5 +8378,25 @@
     "abstract_tried": true,
     "abstract_note": "내려받기 실패: HTTP Error 410: Gone",
     "collected_at": "2026-11-25T15:00:55+09:00"
+  },
+  {
+    "id": "bok-11067281",
+    "org": "bok",
+    "board": "bok-research",
+    "series": "조사연구자료",
+    "title": "최근 메모리 반도체 호황의 경기지역 파급 양상과 특징",
+    "authors": [
+      "경기본부"
+    ],
+    "published": "2026-12-01",
+    "date_precision": "day",
+    "pages": null,
+    "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11067281&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+    "file_url": "https://www.bok.or.kr/fileSrc/portal/750aed834b56464b82937d9d50cd9e6d/1/9602793f73b2433b841f2dea0eff92b4.hwp",
+    "abstract": null,
+    "toc": [],
+    "abstract_tried": true,
+    "abstract_note": "텍스트가 없는 스캔본",
+    "collected_at": "2026-12-01T20:20:04+09:00"
   }
 ]

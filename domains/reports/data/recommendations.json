@@ -34469,5 +34469,23 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-11-30T21:37:45+09:00"
+ },
+ "bok-11067281": {
+  "pick": false,
+  "axis": "",
+  "why": "반도체 호황의 경기지역 경기 파급, 고용 분석 아님",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-01T20:20:18+09:00"
+ },
+ "bok-11067249": {
+  "pick": false,
+  "axis": "",
+  "why": "북한 물가·환율 급등 배경, 통화 영역",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-01T20:20:18+09:00"
  }
 }
