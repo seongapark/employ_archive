@@ -1,12 +1,13 @@
 import { render as home } from './screens/home.js';
 import { render as org } from './screens/org.js';
+import { render as orgs } from './screens/orgs.js';
 import { render as compare } from './screens/compare.js';
 import { render as timeline } from './screens/timeline.js';
 import { render as upcoming } from './screens/upcoming.js';
 import { loadJson } from '../core/shell.js';
 import { defaultYear } from './data.js';
 
-const screens = { home, org, compare, timeline, upcoming };
+const screens = { home, org, orgs, compare, timeline, upcoming };
 
 // 헤더 날짜는 '수집기가 마지막으로 돈 날'(last_run.json 의 run_at)이다.
 // 레코드의 collected_at 최댓값이 아니다 — 그것은 '데이터가 마지막으로 바뀐 날'
@@ -31,7 +32,7 @@ function parseRoute(hash) {
       return { name: 'home', params: {} };
     }
   }
-  if (h === '/org') return { name: 'org-redirect', params: {} };
+  if (h === '/org') return { name: 'orgs', params: {} };
   if (h === '/compare') return { name: 'compare', params: {} };
   if (h === '/timeline') return { name: 'timeline', params: {} };
   if (h === '/upcoming') return { name: 'upcoming', params: {} };
@@ -40,7 +41,7 @@ function parseRoute(hash) {
 
 function setActiveTab(tabbarEl, routeName) {
   // 발표 예정 일정표는 타임라인의 아래층이다 — 거기서 타임라인 탭이 꺼지면 나가는 길을 잃는다.
-  const tabName = routeName === 'org-redirect' ? 'org' : routeName === 'upcoming' ? 'timeline' : routeName;
+  const tabName = routeName === 'orgs' ? 'org' : routeName === 'upcoming' ? 'timeline' : routeName;
   tabbarEl.querySelectorAll('.tab').forEach(tab => {
     tab.classList.toggle('tab--active', tab.dataset.route === tabName);
   });
@@ -134,26 +135,8 @@ async function boot() {
     location.hash = hash;
   }
 
-  function findFirstOrgWithData() {
-    for (const o of ctx.orgs) {
-      if (ctx.records.some(r => r.org === o.org)) return o.org;
-    }
-    if (ctx.records.length) return ctx.records[0].org;
-    return null;
-  }
-
   function route() {
     const parsed = parseRoute(location.hash);
-
-    if (parsed.name === 'org-redirect') {
-      const firstOrg = findFirstOrgWithData();
-      if (firstOrg) {
-        location.hash = `#/org/${encodeURIComponent(firstOrg)}`;
-      } else {
-        location.hash = '#/';
-      }
-      return; // hashchange가 다시 route()를 호출한다
-    }
 
     ctx.params = parsed.params;
     setActiveTab(tabbarEl, parsed.name);

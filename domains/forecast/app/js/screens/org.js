@@ -370,7 +370,7 @@ function wireBack(el, ctx) {
     if (window.history.length > 1) {
       window.history.back();
     } else {
-      ctx.navigate('#/');
+      ctx.navigate('#/org');
     }
   });
 }
