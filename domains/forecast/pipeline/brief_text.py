@@ -21,11 +21,16 @@ STYLE_EXAMPLE = """○ (노동연) 2027년 2.7~3.1% 성장 전망, 반도체 중
 PROMPT = """너는 고용노동부 미래고용분석과 보고서 작성자다. 아래 기관 전망 보고서 원문에서
 두 문장을 개조식으로 쓴다.
 
-growth: "○ ({short}) {year}년 {gdp}% 성장 전망," 뒤에 붙일 성장 요인 구절. 무엇이 성장을 이끄는지(또는 제약하는지).
-employment: "▸" 뒤에 붙일 고용 요인 구절. 고용이 왜 그렇게 전망되는지, 부문·계층 언급이 있으면 포함.
+growth: "○ ({short}) {year}년 {gdp}% 성장 전망," 뒤에 붙일 성장 요인 구절.
+  수요 부문(수출·설비투자·소비·건설투자) 가운데 무엇이 성장을 이끄는지(또는 제약하는지)를 쓴다.
+  끝은 "~이 성장세 견인" 또는 "~ 확대 예상" 꼴.
+employment: "▸" 뒤에 붙일 고용 요인 구절.
+  어느 산업(제조업·서비스업·건설업 등)·어떤 수요(소비 등) 때문에 고용이 그렇게 전망되는지.
+  계층(청년·여성·고령층) 부진이나 제약이 원문에 있으면 "다만 ~ 지속" 꼴로 덧붙인다.
+  끝은 "~ 예상" 꼴.
 
 규칙:
-- 명사형 종결(~예상, ~지속, ~제한적, ~견인). 한 구절 60자 안팎.
+- 명사형 종결. 한 구절 35~55자. 부차적인 내용(물가·정책 등)은 빼고 핵심 요인 둘 정도만.
 - 원문에 있는 내용만. 원문에 없는 숫자를 쓰지 않는다. 숫자는 가급적 쓰지 않는다.
 - 기관명·연도·성장률 수치는 이미 앞에 있으니 반복하지 않는다.
 - 원문에 해당 내용이 없으면 빈 문자열.
@@ -91,7 +96,7 @@ def headline(blocks: list[str], year: int, call=None) -> str:
     call = call or llm_select._call_cli
     joined = "\n".join(blocks)
     try:
-        t = call(HEADLINE_PROMPT.format(year=year, blocks=joined)).strip().strip('"')
+        t = call(HEADLINE_PROMPT.format(year=year, blocks=joined)).strip().strip('"').lstrip('□ ').strip()
     except Exception:
         return ""
     return t if _numbers_ok(t, joined + f" {year} {year - 1} {year % 100} {(year - 1) % 100}") else ""

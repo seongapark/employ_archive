@@ -24,7 +24,16 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 KST = timezone(timedelta(hours=9))
 # Gmail 한도는 25MB 지만 base64 로 1.37배 불어난다. 넘치는 원본은 본문 링크로.
 ATTACH_BUDGET = 17 * 1024 * 1024
-SUMMARY_PAGES = 12   # 문장 초안에 주는 원본 앞쪽(요약·전망 문장은 앞쪽에 있다)
+SUMMARY_PAGES = 6    # 문장 초안에 주는 원본 앞쪽(요약·성장 전망은 앞쪽에 있다)
+EMP_PAGES = 6        # 그리고 고용 서술이 많은 쪽. KDI 본편은 176쪽이라 앞쪽엔 고용 얘기가 거의 없다(실측).
+
+
+def pick_pages(pages: list[str]) -> list[str]:
+    head = pages[:SUMMARY_PAGES]
+    rest = sorted(range(SUMMARY_PAGES, len(pages)),
+                  key=lambda i: -(pages[i].count("취업자") * 2 + pages[i].count("고용")))
+    emp = sorted(i for i in rest[:EMP_PAGES] if pages[i].count("취업자") + pages[i].count("고용") >= 3)
+    return head + [pages[i] for i in emp]
 
 
 def unseal(token: str, key_b64: str) -> str:
@@ -57,7 +66,7 @@ def build(orgs: list[str], today=None, call=None):
         pages = None
         if data:
             try:
-                pages = pdf.page_texts(data)[:SUMMARY_PAGES]
+                pages = pick_pages(pdf.page_texts(data))
             except Exception:
                 pages = None
         ph = brief_text.org_phrases(ed, year, rationales, pages, call=call)

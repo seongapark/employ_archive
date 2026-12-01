@@ -56,3 +56,10 @@ def test_unseal_reads_what_the_worker_sealed():
     import base64
     key = base64.b64encode(b"k" * 32).decode()
     assert unseal("AAAAAAAAAAAAAAAAgS6bxrXKdRREbChk8m9Z2y5dh2tTaJQjuME=", key) == "a@korea.kr"
+
+
+def test_pick_pages_adds_employment_heavy_pages_from_deep_in_the_report():
+    from domains.forecast.pipeline.brief_send import pick_pages
+    pages = ["요약"] * 6 + ["물가"] * 50 + ["취업자 취업자 고용 고용"] + ["물가"] * 50
+    got = pick_pages(pages)
+    assert got[:6] == ["요약"] * 6 and got[6:] == ["취업자 취업자 고용 고용"]
