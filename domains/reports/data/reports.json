@@ -1,5 +1,61 @@
 [
  {
+  "id": "kiet-1188",
+  "org": "kiet",
+  "board": "kiet-report",
+  "series": "연구보고서",
+  "title": "글로벌 공급망 재편 대응을 위한 아세안 주요국 및 인도와의 반도체산업 협력 방안 연구",
+  "authors": [
+   "박병열",
+   "경희권",
+   "강지현",
+   "김정현",
+   "김지훈"
+  ],
+  "published": "2026-12-31",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/reportView?report_no=1188&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "인력수급"
+  ]
+ },
+ {
+  "id": "bok-11067354",
+  "org": "bok",
+  "board": "bok-research",
+  "series": "조사연구자료",
+  "title": "최근의 충북지역 고용 상황 평가",
+  "authors": [
+   "충북본부"
+  ],
+  "published": "2026-12-02",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11067354&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/dd11b25a41d647639530a572a30c3823/1/c8a8d72690ed4877911ed5636c1e7da8.pdf",
+  "matched": [
+   "지역고용"
+  ]
+ },
+ {
+  "id": "bok-11067301",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-33호] 우리 경제의 잠재성장률 재추정",
+  "authors": [
+   "모형전망팀"
+  ],
+  "published": "2026-12-02",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/217699720170429fb24fec9ac302edb0/1/307ddc6b2f8a4728b7ea1d74542427d7.pdf",
+  "matched": []
+ },
+ {
   "id": "bok-11067281",
   "org": "bok",
   "board": "bok-research",
