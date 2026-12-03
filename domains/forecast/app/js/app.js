@@ -1,13 +1,14 @@
 import { render as home } from './screens/home.js';
 import { render as org } from './screens/org.js';
 import { render as orgs } from './screens/orgs.js';
+import { render as brief } from './screens/brief.js';
 import { render as compare } from './screens/compare.js';
 import { render as timeline } from './screens/timeline.js';
 import { render as upcoming } from './screens/upcoming.js';
 import { loadJson } from '../core/shell.js';
 import { defaultYear } from './data.js';
 
-const screens = { home, org, orgs, compare, timeline, upcoming };
+const screens = { home, org, orgs, brief, compare, timeline, upcoming };
 
 // 헤더 날짜는 '수집기가 마지막으로 돈 날'(last_run.json 의 run_at)이다.
 // 레코드의 collected_at 최댓값이 아니다 — 그것은 '데이터가 마지막으로 바뀐 날'
@@ -33,6 +34,7 @@ function parseRoute(hash) {
     }
   }
   if (h === '/org') return { name: 'orgs', params: {} };
+  if (h === '/brief') return { name: 'brief', params: {} };
   if (h === '/compare') return { name: 'compare', params: {} };
   if (h === '/timeline') return { name: 'timeline', params: {} };
   if (h === '/upcoming') return { name: 'upcoming', params: {} };
@@ -41,7 +43,7 @@ function parseRoute(hash) {
 
 function setActiveTab(tabbarEl, routeName) {
   // 발표 예정 일정표는 타임라인의 아래층이다 — 거기서 타임라인 탭이 꺼지면 나가는 길을 잃는다.
-  const tabName = routeName === 'orgs' ? 'org' : routeName === 'upcoming' ? 'timeline' : routeName;
+  const tabName = routeName === 'orgs' || routeName === 'brief' ? 'org' : routeName === 'upcoming' ? 'timeline' : routeName;
   tabbarEl.querySelectorAll('.tab').forEach(tab => {
     tab.classList.toggle('tab--active', tab.dataset.route === tabName);
   });
@@ -53,6 +55,7 @@ function setActiveTab(tabbarEl, routeName) {
 export function headerTitleFor(routeName) {
   if (routeName === 'timeline') return '최근 발표';
   if (routeName === 'upcoming') return '발표 예정';
+  if (routeName === 'brief') return '보고서 추출';
   return '고용전망';
 }
 

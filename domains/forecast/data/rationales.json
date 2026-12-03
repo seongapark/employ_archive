@@ -1807,6 +1807,19 @@
     "warnings": []
   },
   {
+    "org": "BOK",
+    "published_at": "2026-05-28",
+    "indicator": "gdp_growth",
+    "text": "하반기를 보면, 3/4분기에는 글로벌 에너지 수급불균형이 지속되는 가운데 누적된 고유가 충격으로 경제 전반의 비용압력이 증대되고 일부 산업의 생산차질도 나타나면서 성장률이 둔화 될 것으로 보인다.",
+    "tags": [
+      "글로벌경기",
+      "유가"
+    ],
+    "source_url": "https://www.bok.or.kr/fileSrc/portal/411de844aef442e7ad07896b7bbe2eef/1/4e0f66601a6a4f95ac4164f9286de537.pdf",
+    "source_page": 40,
+    "warnings": []
+  },
+  {
     "org": "OECD",
     "published_at": "2026-06-03",
     "indicator": "cpi",
@@ -1983,6 +1996,92 @@
     ],
     "source_url": "https://www.bok.or.kr/fileSrc/portal/dfe965a8e38a4e4b9fd1a6989a7ee18e/1/d8feb2de24a34fe38ef9db25182c8b05.pdf",
     "source_page": 11,
+    "warnings": []
+  },
+  {
+    "org": "KDI",
+    "published_at": "2026-11-18",
+    "indicator": "cpi",
+    "text": "소비자물가는 국제유가 하락으로 2026년(2.7%)보다 낮은 2.4% 상승할 전망",
+    "tags": [
+      "유가"
+    ],
+    "source_url": "https://www.kdi.re.kr/file/download?atch_no=QU5arlX0ntkwyotuEGuROg%3D%3D",
+    "source_page": 3,
+    "warnings": []
+  },
+  {
+    "org": "KDI",
+    "published_at": "2026-11-18",
+    "indicator": "emp_change",
+    "text": "고용 여건 개선으로 취업자 수는 2026년(12만명)보다 확대된 20만명 정도 증가할 전망",
+    "tags": [],
+    "source_url": "https://www.kdi.re.kr/file/download?atch_no=QU5arlX0ntkwyotuEGuROg%3D%3D",
+    "source_page": 3,
+    "warnings": []
+  },
+  {
+    "org": "KDI",
+    "published_at": "2026-11-18",
+    "indicator": "gdp_growth",
+    "text": "우리 경제는 반도체 호황에 따른 수출과 설비투자 호조가 지속되며 2026년(3.8%)에 이어 2027년에도 3.9%의 높은 성장률을 기록할 전망",
+    "tags": [
+      "수출",
+      "설비투자"
+    ],
+    "source_url": "https://www.kdi.re.kr/file/download?atch_no=QU5arlX0ntkwyotuEGuROg%3D%3D",
+    "source_page": 1,
+    "warnings": []
+  },
+  {
+    "org": "KIET",
+    "published_at": "2026-11-23",
+    "indicator": "gdp_growth",
+    "text": "2027년 국내경제는 지정학적 리스크 및 통상 환경의 대외 불확실성에도 불구하고, 글로벌 AI 인프라 투자 확대에 따른 반도체 중심의 수출 호조세가 지속되고 확장적 재정 기조와 수출의 내수 파급효과가 점차 가시화되겠으나, 수출 증가세 둔화와 업종별 회복 격차 등의 영향으로 성장률은 2026년 3.7%에서 2027년 3.5%로 소폭 낮아질 전망",
+    "tags": [
+      "수출",
+      "글로벌경기",
+      "통상정책",
+      "내수",
+      "재정정책"
+    ],
+    "source_url": "https://www.kiet.re.kr/common/file/userDownload?atch_no=mjdG9JpK6dEp%2Baa9oj%2FldQ%3D%3D",
+    "source_page": 37,
+    "warnings": []
+  },
+  {
+    "org": "BOK",
+    "published_at": "2026-11-26",
+    "indicator": "cpi",
+    "text": "소비자물가는 비용충격의 전이가 지속되고 수요압력도 점차 확대됨에 따라 금년 2.7%, 내년 2.4% 상승할 전망이다.",
+    "tags": [],
+    "source_url": "https://www.bok.or.kr/fileSrc/portal/19fa4013163b4708bcfc115cedc0fc7e/1/89cb308abe754433b1d184614fd191cf.pdf",
+    "source_page": 37,
+    "warnings": []
+  },
+  {
+    "org": "BOK",
+    "published_at": "2026-11-26",
+    "indicator": "emp_change",
+    "text": "고용은 향후 경기개선의 영향이 IT부문에서 여타부문으로 점차 파급되면서 민간 고용을 중심으로 회복세를 보일 전망이다.",
+    "tags": [],
+    "source_url": "https://www.bok.or.kr/fileSrc/portal/19fa4013163b4708bcfc115cedc0fc7e/1/89cb308abe754433b1d184614fd191cf.pdf",
+    "source_page": 10,
+    "warnings": [
+      "모델이 댄 쪽번호 39 이(가) 실제 10 쪽과 달라 고쳤다"
+    ]
+  },
+  {
+    "org": "BOK",
+    "published_at": "2026-11-26",
+    "indicator": "gdp_growth",
+    "text": "내년에도 견조한 AI투자수요를 기반으로 수출과 투자가 높은 증가세를 지속하고, 소비도 소득여건 개선, 재정지출 확대 등으로 회복세가 점차 강화될 전망이다.",
+    "tags": [
+      "수출",
+      "재정정책"
+    ],
+    "source_url": "https://www.bok.or.kr/fileSrc/portal/19fa4013163b4708bcfc115cedc0fc7e/1/89cb308abe754433b1d184614fd191cf.pdf",
+    "source_page": 8,
     "warnings": []
   }
 ]

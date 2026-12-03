@@ -1,0 +1,135 @@
+"""보고서 추출 실행 — GitHub Actions(forecast-brief.yml)가 부른다.
+
+    python -m domains.forecast.pipeline.brief_send --orgs BOK,KDI --to <봉인된 주소>
+    python -m domains.forecast.pipeline.brief_send --orgs BOK,KDI --out brief.hwpx   # 메일 없이 파일만
+
+환경: REPORT_KEY(봉인 해제), GMAIL_USER·GMAIL_APP_PASSWORD(발송), JUDGE_PROVIDER=cli·
+CLAUDE_CODE_OAUTH_TOKEN(문장 초안). 설계: docs/superpowers/specs/2026-12-01-전망보고서추출-design.md
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import json
+import os
+import smtplib
+import sys
+from datetime import datetime, timedelta, timezone
+from email.message import EmailMessage
+from pathlib import Path
+
+from . import brief, brief_hwpx, brief_text, http, pdf
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+KST = timezone(timedelta(hours=9))
+# Gmail 한도는 25MB 지만 base64 로 1.37배 불어난다. 넘치는 원본은 본문 링크로.
+ATTACH_BUDGET = 17 * 1024 * 1024
+SUMMARY_PAGES = 6    # 문장 초안에 주는 원본 앞쪽(요약·성장 전망은 앞쪽에 있다)
+EMP_PAGES = 6        # 그리고 고용 서술이 많은 쪽. KDI 본편은 176쪽이라 앞쪽엔 고용 얘기가 거의 없다(실측).
+
+
+def pick_pages(pages: list[str]) -> list[str]:
+    head = pages[:SUMMARY_PAGES]
+    rest = sorted(range(SUMMARY_PAGES, len(pages)),
+                  key=lambda i: -(pages[i].count("취업자") * 2 + pages[i].count("고용")))
+    emp = sorted(i for i in rest[:EMP_PAGES] if pages[i].count("취업자") + pages[i].count("고용") >= 3)
+    return head + [pages[i] for i in emp]
+
+
+def unseal(token: str, key_b64: str) -> str:
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    raw = base64.b64decode(token)
+    return AESGCM(base64.b64decode(key_b64)).decrypt(raw[:12], raw[12:], None).decode()
+
+
+def fetch_pdf(url: str) -> bytes | None:
+    if not url:
+        return None
+    try:
+        r = http.get(url)
+    except Exception as exc:
+        print(f"!! 원본 못 받음 {url}: {exc}")
+        return None
+    return r.content if r.content[:5] == b"%PDF-" else None
+
+
+def build(orgs: list[str], today=None, call=None):
+    today = today or datetime.now(KST).date()
+    records = json.loads((DATA / "forecasts.json").read_text(encoding="utf-8"))
+    rationales = json.loads((DATA / "rationales.json").read_text(encoding="utf-8"))
+    year = brief.target_year(today)
+    eds = [e for e in (brief.latest_edition(records, o) for o in orgs) if e]
+    pdfs, blocks = {}, []
+    for ed in eds:
+        data = fetch_pdf(ed.source_url)
+        pdfs[ed.org] = data
+        pages = None
+        if data:
+            try:
+                pages = pick_pages(pdf.page_texts(data))
+            except Exception:
+                pages = None
+        ph = brief_text.org_phrases(ed, year, rationales, pages, call=call)
+        blocks.append({"org": ed.org, "short": brief.SHORT.get(ed.org, ed.org),
+                       "full": brief.FULL.get(ed.org, ed.org),
+                       "gdp": brief.fmt("gdp_growth", ed.value("gdp_growth", year)),
+                       "growth": ph["growth"], "employment_line": brief.employment_line(ed, year),
+                       "employment": ph["employment"], "source": ph["source"]})
+    summary = [f"({b['short']}) {year}년 {b['gdp']}% 성장, {b['growth']} / {b['employment_line']} / {b['employment']}"
+               for b in blocks]
+    content = {"year": year, "date": f"'{today.year % 100}. {today.month}. {today.day}.",
+               "headline": brief_text.headline(summary, year, call=call),
+               "table": brief.table(eds, year), "blocks": blocks}
+    return content, eds, pdfs
+
+
+def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
+    msg = EmailMessage()
+    msg["Subject"] = f"주요 기관의 {content['year']}년 경제 및 고용 전망 ({content['date'].strip()})"
+    msg["From"] = os.environ["GMAIL_USER"]
+    msg["To"] = to
+    lines = ["고용데이터아카이브 보고서 추출입니다.", "",
+             "□ 총평은 초안입니다. 확인 후 고쳐 쓰세요."]
+    if any(b["source"] != "llm" for b in content["blocks"]):
+        lines.append("일부 기관 문장은 초안 생성에 실패해 원문 근거 문장을 그대로 넣었습니다.")
+    lines += ["", "기관 원본 보고서:"]
+    msg.add_attachment(hwpx, maintype="application", subtype="octet-stream",
+                       filename=f"주요기관_{content['year']}년_경제및고용전망.hwpx")
+    used = 0
+    for ed in eds:
+        data, name = pdfs.get(ed.org), brief.attachment_name(ed)
+        if data and used + len(data) <= ATTACH_BUDGET:
+            msg.add_attachment(data, maintype="application", subtype="pdf", filename=name)
+            used += len(data)
+            lines.append(f"- {name} (첨부)")
+        else:
+            lines.append(f"- {name}: {ed.source_url}")
+    lines += ["", "https://seongapark.github.io/employ_archive/forecast/"]
+    msg.set_content("\n".join(lines))
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
+        s.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
+        s.send_message(msg)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--orgs", required=True)
+    ap.add_argument("--to")
+    ap.add_argument("--out")
+    a = ap.parse_args(argv)
+    orgs = [o for o in a.orgs.split(",") if o][:3]
+    content, eds, pdfs = build(orgs)
+    hwpx = brief_hwpx.build(content)
+    if a.out:
+        Path(a.out).write_bytes(hwpx)
+        Path(a.out).with_suffix(".json").write_text(json.dumps(content, ensure_ascii=False, indent=1), encoding="utf-8")
+    if a.to:
+        to = unseal(a.to, os.environ["REPORT_KEY"])
+        print(f"::add-mask::{to}")
+        mail(to, content, hwpx, eds, pdfs)
+        print("보냄")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

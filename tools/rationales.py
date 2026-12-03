@@ -26,7 +26,7 @@ from __future__ import annotations
 import argparse
 import sys
 from dataclasses import dataclass, field
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 import json
@@ -73,7 +73,7 @@ def covered_rounds(data_dir) -> set[tuple[str, date]] | None:
     return {(r["org"], date.fromisoformat(r["published_at"])) for r in rows}
 
 
-def run(data_dir, *, sources=None, select=None, only=None, refresh=()) -> Report:
+def run(data_dir, *, sources=None, select=None, only=None, refresh=(), since=None) -> Report:
     """근거를 새로 뽑아 rationales.json 에 병합한다.
 
     refresh 는 (org, published_at, indicator) 키의 모음이다 — "이번 실행이
@@ -114,6 +114,10 @@ def run(data_dir, *, sources=None, select=None, only=None, refresh=()) -> Report
             rep.failures.append(f"{name} 목록: {type(exc).__name__}: {exc}")
             continue
         for listed in listed_all:
+            # since: 매일 수집(collect-local.ps1)이 최근 회차만 보게 한다. 일부만 찬 옛 회차를
+            # 회차마다 다시 묻지 않으려는 것이다 — 옛 회차 재시도는 사람이 since 없이 돌린다.
+            if since is not None and listed.published_at < since:
+                continue
             # 이미 그 회차의 지표가 다 차 있으면 모델을 부르지 않는다.
             # 지금까지는 회차 수만큼 다 묻고 merge 단계에서 버렸다 — 51회차
             # 짜리 BOK 이면 그만큼이 통째로 헛돈 API 호출이었다. refresh
@@ -268,6 +272,9 @@ def main(argv: list[str] | None = None) -> int:
              "그대로 남는다). <기관>은 Rationale.org 표기(BOK·KDI·KEIS·"
              "KLI·KIET·OECD)로 적는다 — --only 의 소스키와는 다른 이름 "
              "공간이다. 예: --refresh KDI:2026-08-19:emp_change")
+    parser.add_argument(
+        "--since-days", type=int, default=None, metavar="N",
+        help="발표일이 최근 N일 안인 회차만 본다(매일 수집용)")
     args = parser.parse_args(argv)
 
     unknown = [name for name in (args.only or []) if name not in SOURCES]
@@ -281,7 +288,8 @@ def main(argv: list[str] | None = None) -> int:
         print(f"--refresh 를 읽지 못했다: {exc}")
         return 1
 
-    rep = run(DATA_DIR, only=args.only, refresh=refresh)
+    since = date.today() - timedelta(days=args.since_days) if args.since_days else None
+    rep = run(DATA_DIR, only=args.only, refresh=refresh, since=since)
 
     for line in rep.lines:
         print(line)

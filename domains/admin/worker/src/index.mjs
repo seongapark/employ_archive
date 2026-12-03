@@ -98,6 +98,51 @@ async function 주인등록(request, env) {
   return json({ ok: true }, env);
 }
 
+
+// 전망 보고서 추출 — 검사만 하고 실제 일은 GitHub Actions(forecast-brief.yml)가 한다.
+// 관리자 비밀번호(METRICS_TOKEN)를 같이 쓴다: 공개 사이트라 잠금이 없으면 누구나
+// 아무 주소로 메일을 쏘게 할 수 있다. 설계: docs/superpowers/specs/2026-12-01-전망보고서추출-design.md
+const 기관목록 = new Set(['BOK', 'KDI', 'KLI', 'MOEF', 'KIET', 'IMF', 'OECD', 'KEIS']);
+const 메일모양 = /^[^\s@,;]{1,64}@[^\s@,;]{1,190}\.[A-Za-z]{2,}$/;
+
+// 메일 주소를 AES-GCM 으로 봉인해 넘긴다. 저장소가 공개라 workflow_dispatch 입력은
+// 실행 화면에서 누구나 본다 — 맨 주소를 넘기면 받는 사람 주소가 공개된다.
+// 키(REPORT_KEY, base64 32바이트)는 워커와 Actions 시크릿에 같은 값을 둔다.
+// 형식: base64(iv 12바이트 ‖ 암호문+태그) — forecast/pipeline/brief_send.py 가 푼다.
+async function 봉인(text, keyB64) {
+  const raw = Uint8Array.from(atob(keyB64), c => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey('raw', raw, 'AES-GCM', false, ['encrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(text)));
+  const all = new Uint8Array(iv.length + ct.length);
+  all.set(iv); all.set(ct, iv.length);
+  return btoa(String.fromCharCode(...all));
+}
+
+async function 보고서(request, env, fetcher = fetch) {
+  if (!인증됨(request, env)) return json({ 오류: '인증' }, env, 401);
+  let body = null;
+  try { body = JSON.parse(await request.text()); } catch { return json({ 오류: '잘못된 요청' }, env, 400); }
+  const orgs = Array.isArray(body?.orgs) ? [...new Set(body.orgs)] : [];
+  const email = typeof body?.email === 'string' ? body.email.trim() : '';
+  if (!orgs.length || orgs.length > 3 || !orgs.every(o => 기관목록.has(o)))
+    return json({ 오류: '기관은 1~3개' }, env, 400);
+  if (!메일모양.test(email)) return json({ 오류: '메일 주소' }, env, 400);
+  if (!env.GH_DISPATCH_TOKEN || !env.REPORT_KEY) return json({ 오류: '발송 설정 안 됨' }, env, 503);
+  const r = await fetcher(
+    'https://api.github.com/repos/seongapark/employ_archive/actions/workflows/forecast-brief.yml/dispatches', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, accept: 'application/vnd.github+json',
+                 'user-agent': 'employ-archive-worker', 'content-type': 'application/json' },
+      body: JSON.stringify({ ref: 'main', inputs: { orgs: orgs.join(','), to: await 봉인(email, env.REPORT_KEY) } }),
+    });
+  if (r.status !== 204) {
+    console.error('dispatch 실패', r.status, await r.text());
+    return json({ 오류: '발송 요청 실패' }, env, 502);
+  }
+  return json({ ok: true }, env);
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -108,6 +153,8 @@ export default {
       return 집계(request, env, url);
     if (url.pathname === '/api/owner' && request.method === 'POST')
       return 주인등록(request, env);
+    if (url.pathname === '/api/report' && request.method === 'POST')
+      return 보고서(request, env, env.__fetch ?? fetch);
     return json({ 오류: '없는 경로' }, env, 404);
   },
 };

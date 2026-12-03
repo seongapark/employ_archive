@@ -1,0 +1,48 @@
+name: forecast-brief
+
+# 전망 앱 「보고서 추출」 → 워커(/api/report) → 여기. 데이터를 커밋하지 않는다.
+# 받는 주소는 워커가 봉인해서 넘긴다(공개 저장소라 입력이 실행 화면에 보인다).
+# 설계: docs/superpowers/specs/2026-12-01-전망보고서추출-design.md
+on:
+  workflow_dispatch:
+    inputs:
+      orgs:
+        description: "기관 코드, 쉼표로 1~3개 (BOK,KDI,KLI)"
+        required: true
+      to:
+        description: "봉인된 받는 주소 (워커가 만든다)"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: forecast-brief
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: 보고서 만들고 보내기
+        env:
+          PYTHONIOENCODING: utf-8
+          JUDGE_PROVIDER: cli
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          REPORT_KEY: ${{ secrets.REPORT_KEY }}
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          ORGS: ${{ inputs.orgs }}
+          TO: ${{ inputs.to }}
+        # 입력을 셸에 직접 끼우지 않고 환경변수로 넘긴다(주입 방지).
+        run: python -m domains.forecast.pipeline.brief_send --orgs "$ORGS" --to "$TO"
