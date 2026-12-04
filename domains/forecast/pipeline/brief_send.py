@@ -84,9 +84,12 @@ def build(orgs: list[str], today=None, call=None):
 
 
 def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
+    # 붙여넣기에 섞인 공백·줄바꿈을 걷는다 — 앱 비밀번호는 16자 영문
+    user = os.environ["GMAIL_USER"].strip()
+    pw = "".join(os.environ["GMAIL_APP_PASSWORD"].split())
     msg = EmailMessage()
     msg["Subject"] = f"주요 기관의 {content['year']}년 경제 및 고용 전망 ({content['date'].strip()})"
-    msg["From"] = os.environ["GMAIL_USER"]
+    msg["From"] = user
     msg["To"] = to
     lines = ["고용데이터아카이브 보고서 추출입니다.", "",
              "□ 총평은 초안입니다. 확인 후 고쳐 쓰세요."]
@@ -110,7 +113,13 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     for data, name in attach:
         msg.add_attachment(data, maintype="application", subtype="pdf", filename=name)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
-        s.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
+        try:
+            s.login(user, pw)
+        except smtplib.SMTPException:
+            # 값은 찍지 않고 모양만 — 시크릿을 잘못 넣었는지 가려낸다
+            print(f"Gmail 로그인 실패: 주소 {len(user)}자 ascii={user.isascii()} gmail={user.endswith('@gmail.com')}, "
+                  f"비밀번호 {len(pw)}자 ascii={pw.isascii()} alpha={pw.isalpha()}", file=sys.stderr)
+            raise
         s.send_message(msg)
 
 
