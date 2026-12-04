@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T10:01:25.265683+09:00",
+  "run_at": "2026-12-04T15:02:13.181547+09:00",
   "collectors": {
     "oecd": {
       "ok": true,
@@ -64,6 +64,8 @@
   },
   "conflicts": [],
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "announce: OECD 공지일 못 읽음 — Blocked: 봇 차단(Cloudflare 챌린지): https://www.oecd.org/en/about/news.html"
+  ],
   "blocked": {}
 }

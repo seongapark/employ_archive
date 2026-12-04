@@ -595,6 +595,24 @@
   ]
  },
  {
+  "id": "kli-10325",
+  "org": "kli",
+  "board": "kli-review",
+  "series": "노동리뷰",
+  "title": "노동리뷰 2026년 11월호(통권 제260호)",
+  "authors": [
+   "동향분석실"
+  ],
+  "published": "2026-11-10",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/prdclView.es?pblct_sn=10325&mid=a10103010000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_prdcl=노동리뷰",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=CA822559A88AB58649258EC300090EF0_1.pdf&fileNameOrg=노동리뷰_2026년 11월호.pdf&filePath1=jsphome/DATA/pblctList/issue/CA822559A88AB58649258EC300090EF0",
+  "matched": [
+   "노사관계"
+  ]
+ },
+ {
   "id": "bok-11066446",
   "org": "bok",
   "board": "bok-research",

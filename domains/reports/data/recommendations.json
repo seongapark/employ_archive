@@ -34532,5 +34532,14 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-04T10:01:24+09:00"
+ },
+ "kli-10325": {
+  "pick": false,
+  "axis": "",
+  "why": "월간 간행물 통상 호수, 제목만 있어 분석 대상·방법 불명",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-04T15:02:12+09:00"
  }
 }
