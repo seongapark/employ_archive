@@ -36,7 +36,7 @@ def test_employment_line_matches_sample():
 def test_table_dash_for_indicator_org_never_publishes_blank_for_missing():
     kdi = brief.latest_edition([rec("KDI", "gdp_growth", 2027, 3.9, pub="2026-11-18")], "KDI")
     kli = brief.latest_edition([rec("KLI", "emp_change", 2026, 12, pub="2026-08-06")], "KLI")
-    t = brief.table([kdi, kli], 2027)
+    t = brief.table([kdi, kli], 2025, 2027)
     assert t["headers"] == ["KDI('26.11)", "노동연('26.8)"]
     assert t["years"] == ["'25년", "'26년", "'27년"]
     emp_rate = dict(t["rows"])["고용률(%)"]
@@ -97,11 +97,13 @@ def test_mail_builds_body_and_attachments_without_smtp(monkeypatch):
     assert '<a href="u">한국은행_경제전망보고서_2026-11-26.pdf (첨부)</a>' in page
 
 
-def test_table_span_ends_at_chosen_year():
+def test_table_runs_from_chosen_start_to_end_year_at_most_three():
     ed = brief.latest_edition(BOK, "BOK")
-    t = brief.table([ed], 2027, span=2)
+    t = brief.table([ed], 2026, 2027)
     assert t["years"] == ["'26년", "'27년"]
     assert t["rows"][0][1] == ["3.9", "4.1"]
+    assert brief.table([ed], 2025, 2026)["rows"][0][1] == ["1.1", "3.9"]
+    assert brief.table([ed], 2020, 2027)["years"] == ["'25년", "'26년", "'27년"]
 
 
 def test_build_uses_saved_source_pages_and_numbers_only_without_korea_text(tmp_path, monkeypatch):

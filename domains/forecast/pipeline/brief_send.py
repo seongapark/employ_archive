@@ -57,7 +57,8 @@ def fetch_pdf(url: str) -> bytes | None:
     return r.content if r.content[:5] == b"%PDF-" else None
 
 
-def build(orgs: list[str], today=None, call=None, year: int | None = None, span: int = brief.MAX_SPAN):
+def build(orgs: list[str], today=None, call=None, year: int | None = None,
+          start: int | None = None, end: int | None = None):
     today = today or datetime.now(KST).date()
     records = json.loads((DATA / "forecasts.json").read_text(encoding="utf-8"))
     rationales = json.loads((DATA / "rationales.json").read_text(encoding="utf-8"))
@@ -83,7 +84,7 @@ def build(orgs: list[str], today=None, call=None, year: int | None = None, span:
                for b in blocks]
     content = {"year": year, "date": f"'{today.year % 100}. {today.month}. {today.day}.",
                "headline": brief_text.headline(summary, year, call=call),
-               "table": brief.table(eds, year, span), "blocks": blocks}
+               "table": brief.table(eds, start or (end or year) - brief.MAX_SPAN + 1, end or year), "blocks": blocks}
     return content, eds, pdfs
 
 
@@ -170,14 +171,14 @@ def main(argv=None) -> int:
     ap.add_argument("--orgs", required=True)
     ap.add_argument("--to")
     ap.add_argument("--out")
-    # 워커가 빈 문자열을 넘길 수 있다 — 비면 기본값(보내는 날 기준 연도, 3개년)
+    # 워커가 빈 문자열을 넘길 수 있다 — 비면 기본값(보내는 날 기준 연도, 표는 그 연도까지 3개년)
     ap.add_argument("--year", default="")
-    ap.add_argument("--span", default="")
+    ap.add_argument("--start", default="")
+    ap.add_argument("--end", default="")
     a = ap.parse_args(argv)
     orgs = [o for o in a.orgs.split(",") if o][:3]
-    year = int(a.year) if a.year.strip() else None
-    span = min(max(int(a.span), 1), brief.MAX_SPAN) if a.span.strip() else brief.MAX_SPAN
-    content, eds, pdfs = build(orgs, year=year, span=span)
+    num = lambda v: int(v) if v.strip() else None
+    content, eds, pdfs = build(orgs, year=num(a.year), start=num(a.start), end=num(a.end))
     hwpx = brief_hwpx.build(content)
     if a.out:
         Path(a.out).write_bytes(hwpx)

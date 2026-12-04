@@ -45,18 +45,18 @@ test('GitHub 이 거절하면 502', async () => {
   assert.equal((await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr' }), env)).status, 502);
 });
 
-test('기준 연도·표 연도 수를 넘기고, 안 고르면 빈 문자열', async () => {
+test('기준 연도·표 시작/끝 연도를 넘기고, 안 고르면 빈 문자열', async () => {
   const { env, calls } = 환경();
-  await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr', year: 2026, span: 2 }), env);
+  await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr', year: 2026, start: 2025, end: 2026 }), env);
   await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr' }), env);
   const [a, b] = calls.map(c => JSON.parse(c.init.body).inputs);
-  assert.equal(a.year, '2026'); assert.equal(a.span, '2');
-  assert.equal(b.year, ''); assert.equal(b.span, '');
+  assert.equal(a.year, '2026'); assert.equal(a.start, '2025'); assert.equal(a.end, '2026');
+  assert.equal(b.year, ''); assert.equal(b.start, ''); assert.equal(b.end, '');
 });
 
-test('연도·표 연도 수가 범위 밖이면 400', async () => {
+test('연도가 범위 밖이거나 표 연도가 뒤집히거나 3개년을 넘으면 400', async () => {
   const { env, calls } = 환경();
-  for (const extra of [{ year: 1999 }, { year: '2027년' }, { span: 4 }, { span: 0 }])
+  for (const extra of [{ year: 1999 }, { year: '2027년' }, { end: 2041 }, { start: 2027, end: 2026 }, { start: 2024, end: 2027 }])
     assert.equal((await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr', ...extra }), env)).status, 400);
   assert.equal(calls.length, 0);
 });

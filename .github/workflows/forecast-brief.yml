@@ -16,8 +16,12 @@ on:
         description: "보고서 기준 연도 (비우면 보내는 날 기준: 10월부터 다음 해)"
         required: false
         default: ""
-      span:
-        description: "표에 넣을 연도 수 1~3 (비우면 3)"
+      start:
+        description: "표 시작 연도 (비우면 끝 연도까지 3개년)"
+        required: false
+        default: ""
+      end:
+        description: "표 끝 연도 (비우면 기준 연도)"
         required: false
         default: ""
 
@@ -53,6 +57,7 @@ jobs:
           ORGS: ${{ inputs.orgs }}
           TO: ${{ inputs.to }}
           YEAR: ${{ inputs.year }}
-          SPAN: ${{ inputs.span }}
+          START: ${{ inputs.start }}
+          END: ${{ inputs.end }}
         # 입력을 셸에 직접 끼우지 않고 환경변수로 넘긴다(주입 방지).
-        run: python -m domains.forecast.pipeline.brief_send --orgs "$ORGS" --to "$TO" --year "$YEAR" --span "$SPAN"
+        run: python -m domains.forecast.pipeline.brief_send --orgs "$ORGS" --to "$TO" --year "$YEAR" --start "$START" --end "$END"

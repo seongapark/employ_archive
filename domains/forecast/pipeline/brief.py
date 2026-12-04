@@ -85,9 +85,9 @@ def header(ed: Edition) -> str:
 MAX_SPAN = 3   # 양식 표가 기관마다 3칸이다
 
 
-def table(editions: list[Edition], year: int, span: int = MAX_SPAN) -> dict:
-    """표에 넣을 값. 기준 연도까지 span 개 연도(작성자가 고른다)."""
-    years = list(range(year - span + 1, year + 1))
+def table(editions: list[Edition], start: int, end: int) -> dict:
+    """표에 넣을 값. 작성자가 고른 시작~끝 연도(최대 MAX_SPAN 개 — 넘치면 끝 연도 쪽을 남긴다)."""
+    years = list(range(max(min(start, end), end - MAX_SPAN + 1), end + 1))
     return {
         "headers": [header(e) for e in editions],
         "years": [f"'{y % 100:02d}년" for y in years],
