@@ -93,19 +93,22 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     if any(b["source"] != "llm" for b in content["blocks"]):
         lines.append("일부 기관 문장은 초안 생성에 실패해 원문 근거 문장을 그대로 넣었습니다.")
     lines += ["", "기관 원본 보고서:"]
-    msg.add_attachment(hwpx, maintype="application", subtype="octet-stream",
-                       filename=f"주요기관_{content['year']}년_경제및고용전망.hwpx")
-    used = 0
+    attach, used = [], 0
     for ed in eds:
         data, name = pdfs.get(ed.org), brief.attachment_name(ed)
         if data and used + len(data) <= ATTACH_BUDGET:
-            msg.add_attachment(data, maintype="application", subtype="pdf", filename=name)
+            attach.append((data, name))
             used += len(data)
             lines.append(f"- {name} (첨부)")
         else:
             lines.append(f"- {name}: {ed.source_url}")
     lines += ["", "https://seongapark.github.io/employ_archive/forecast/"]
+    # 본문 먼저 — 첨부 뒤에 set_content 하면 multipart 라 TypeError
     msg.set_content("\n".join(lines))
+    msg.add_attachment(hwpx, maintype="application", subtype="octet-stream",
+                       filename=f"주요기관_{content['year']}년_경제및고용전망.hwpx")
+    for data, name in attach:
+        msg.add_attachment(data, maintype="application", subtype="pdf", filename=name)
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         s.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
         s.send_message(msg)

@@ -63,3 +63,27 @@ def test_pick_pages_adds_employment_heavy_pages_from_deep_in_the_report():
     pages = ["요약"] * 6 + ["물가"] * 50 + ["취업자 취업자 고용 고용"] + ["물가"] * 50
     got = pick_pages(pages)
     assert got[:6] == ["요약"] * 6 and got[6:] == ["취업자 취업자 고용 고용"]
+
+
+def test_mail_builds_body_and_attachments_without_smtp(monkeypatch):
+    # 12/4 첫 시험 발송이 첨부 뒤 set_content 로 TypeError — 메시지 조립을 끝까지 돌려 본다.
+    from domains.forecast.pipeline import brief_send
+    sent = []
+
+    class FakeSMTP:
+        def __init__(self, *a): pass
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+        def login(self, *a): pass
+        def send_message(self, m): sent.append(m)
+
+    monkeypatch.setattr(brief_send.smtplib, "SMTP_SSL", FakeSMTP)
+    monkeypatch.setenv("GMAIL_USER", "me@gmail.com")
+    monkeypatch.setenv("GMAIL_APP_PASSWORD", "x")
+    eds = [brief.latest_edition(BOK, "BOK")]
+    content = {"year": 2027, "date": "'26. 12. 4.", "blocks": [{"source": "llm"}]}
+    brief_send.mail("a@korea.kr", content, b"PK", eds, {"BOK": b"%PDF-1"})
+    m = sent[0]
+    names = [p.get_filename() for p in m.iter_attachments()]
+    assert names == ["주요기관_2027년_경제및고용전망.hwpx", "한국은행_경제전망보고서_2026-11-26.pdf"]
+    assert "(첨부)" in m.get_body().get_content()
