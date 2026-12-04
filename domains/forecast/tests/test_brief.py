@@ -26,7 +26,9 @@ def test_latest_edition_takes_newest_round_and_annual_only():
 
 def test_employment_line_matches_sample():
     ed = brief.latest_edition(BOK, "BOK")
-    assert brief.employment_line(ed, 2027) == (
+    line = brief.employment_line(ed, 2027)
+    assert line.startswith("**(고용)** 2027년 취업자는 **20만 명 증가**")
+    assert brief.plain(line) == (
         "(고용) 2027년 취업자는 20만 명 증가하여 2026년(+13만명)보다 증가폭 확대 전망, "
         "고용률은 63.0%(+0.2%p), 실업률은 2.8% 전망")
 

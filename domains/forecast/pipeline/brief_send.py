@@ -71,11 +71,12 @@ def build(orgs: list[str], today=None, call=None):
                 pages = None
         ph = brief_text.org_phrases(ed, year, rationales, pages, call=call)
         blocks.append({"org": ed.org, "short": brief.SHORT.get(ed.org, ed.org),
+                       "label": brief.LABEL.get(ed.org, brief.SHORT.get(ed.org, ed.org)),
                        "full": brief.FULL.get(ed.org, ed.org),
                        "gdp": brief.fmt("gdp_growth", ed.value("gdp_growth", year)),
                        "growth": ph["growth"], "employment_line": brief.employment_line(ed, year),
                        "employment": ph["employment"], "source": ph["source"]})
-    summary = [f"({b['short']}) {year}년 {b['gdp']}% 성장, {b['growth']} / {b['employment_line']} / {b['employment']}"
+    summary = [f"({b['short']}) {year}년 {b['gdp']}% 성장, {brief.plain(b['growth'])} / {brief.plain(b['employment_line'])} / {brief.plain(b['employment'])}"
                for b in blocks]
     content = {"year": year, "date": f"'{today.year % 100}. {today.month}. {today.day}.",
                "headline": brief_text.headline(summary, year, call=call),

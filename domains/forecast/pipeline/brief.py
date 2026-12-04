@@ -13,6 +13,8 @@ ROWS = [("gdp_growth", "경제성장률(%)"), ("emp_change", "취업자증가(�
         ("emp_rate", "고용률(%)"), ("unemp_rate", "실업률(%)")]
 
 # 보고서 표기(과 견본 기준). orgs.json 의 short_ko 는 앱 화면용이라 따로 둔다.
+# 보고서 ㅇ 줄 기관 표기 — 과 원본은 한은만 정식 이름으로 쓴다
+LABEL = {"BOK": "한국은행"}
 SHORT = {"BOK": "한은", "KDI": "KDI", "KLI": "노동연", "MOEF": "기재부", "KIET": "산업연",
          "IMF": "IMF", "OECD": "OECD", "KEIS": "고용정보원"}
 FULL = {"BOK": "한국은행", "KDI": "한국개발연구원", "KLI": "한국노동연구원", "MOEF": "기획재정부",
@@ -87,30 +89,35 @@ def table(editions: list[Edition], year: int) -> dict:
 
 
 def employment_line(ed: Edition, year: int) -> str:
-    """'- (고용)' 줄. 수치만으로 조립한다 — 생성하지 않는다. 취업자 전망이 없으면 빈 문자열."""
+    """'- (고용)' 줄. 수치만으로 조립한다 — 생성하지 않는다. 취업자 전망이 없으면 빈 문자열.
+    과 원본처럼 핵심어를 **굵게** 표시한다(hwpx 가 굵은 글자로 바꾼다, 글로 쓸 때는 plain())."""
     now, prev = ed.value("emp_change", year), ed.value("emp_change", year - 1)
     if now is None:
         return ""
-    s = f"(고용) {year}년 취업자는 {fmt('emp_change', now)}만 명 증가하여 "
+    s = f"**(고용)** {year}년 취업자는 **{fmt('emp_change', now)}만 명 증가**하여 "
     if prev is not None:
         d = now - prev
         trend = "증가폭 확대" if d >= 1 else "증가폭 축소" if d <= -1 else "비슷한 수준"
-        s += f"{year - 1}년(+{fmt('emp_change', prev)}만명)보다 {trend} 전망"
+        s += f"{year - 1}년(+{fmt('emp_change', prev)}만명)보다 **{trend}** 전망"
     else:
         s += "증가 전망"
     tail = []
     rate, rate_prev = ed.value("emp_rate", year), ed.value("emp_rate", year - 1)
     if rate is not None:
-        t = f"고용률은 {rate:.1f}%"
+        t = f"**고용률**은 **{rate:.1f}%**"
         if rate_prev is not None:
             t += f"({rate - rate_prev:+.1f}%p)"
         tail.append(t)
     un = ed.value("unemp_rate", year)
     if un is not None:
-        tail.append(f"실업률은 {un:.1f}%")
+        tail.append(f"**실업률**은 **{un:.1f}%**")
     if tail:
         s += ", " + ", ".join(tail) + " 전망"
     return s
+
+
+def plain(text: str) -> str:
+    return text.replace("**", "")
 
 
 def attachment_name(ed: Edition) -> str:

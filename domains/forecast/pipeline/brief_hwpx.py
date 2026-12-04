@@ -1,12 +1,15 @@
 """보고서 내용(brief_send.build 의 content)을 hwpx 로.
 
-양식은 domains/forecast/report/template.hwpx 한 벌이다 — 3기관판(표 10열, 기관 블록 셋).
-기관이 적으면 표 열과 블록을 지워 맞춘다. 칸 글은 {{자리}} 를 바꿔 넣는다.
-양식을 바꿀 때 지켜야 할 것: 머리 1행은 기관마다 [이름, 빈칸, 빈칸] 세 칸, 블록 문단은
-{{Bk_SHORT}}·{{Bk_EMP}}·{{Bk_FACTOR}} 를 품는다(k=1..3).
+양식 domains/forecast/report/template.hwpx 는 과 원본 1쪽에서 make_template.py 로 만든 3기관판이다.
+기관이 적으면 표에서 가운데 기관 묶음부터 지운다 — 오른쪽 끝 칸의 테두리와 기관마다 '27년
+취업자 칸의 노란 바탕을 그대로 두기 위해서다. 표 칸은 자리 순서대로 값을 넣는다.
+
+글 자리 {{B1_GROWTH}} 같은 run 은 값의 **굵게** 표시와 (+13만명) 같은 괄호 수치를 보고
+여러 run 으로 쪼갠다. 글자 모양 번호(STYLE)는 원본 header.xml 의 것이다.
 """
 from __future__ import annotations
 
+import copy
 import io
 import re
 import zipfile
@@ -18,74 +21,102 @@ from lxml import etree
 TEMPLATE = Path(__file__).resolve().parent.parent / "report" / "template.hwpx"
 HP = "http://www.hancom.co.kr/hwpml/2011/paragraph"
 NS = {"hp": HP}
-CENTER_PARA = "9"   # 양식 header.xml 의 가운데 정렬 문단 모양
-LABEL_W = 10400
+# (보통, 굵게, 괄호 수치) 글자 모양
+STYLE = {"HEADLINE": ("116", "121", "116")}
+BODY = ("90", "125", "100")
+SMALL = re.compile(r"(\([+\-−][^)]*\))")
 
 
 def _q(tag):
     return f"{{{HP}}}{tag}"
 
 
-def _shrink_table(root, n: int) -> None:
-    tbl = next(t for t in root.iter(_q("tbl")) if "{{H1}}" in "".join(t.itertext()))   # 맨 앞 표는 제목 띠
+def _cell_text(tc, text: str) -> None:
+    p = tc.find(".//hp:p", NS)
+    runs = p.findall("hp:run", NS)
+    for r in runs[1:]:
+        p.remove(r)
+    t = runs[0].find("hp:t", NS)
+    if t is None:
+        t = etree.SubElement(runs[0], _q("t"))
+    t.text = text
+
+
+def _fill_table(root, table: dict) -> None:
+    tbl = next(t for t in root.iter(_q("tbl")) if t.get("rowCnt") == "6")
+    n = len(table["headers"])
     rows = tbl.findall("hp:tr", NS)
-    label_w = LABEL_W   # '취업자증가(만명)' 이 한 줄에 들어가는 폭
     total = int(tbl.find("hp:sz", NS).get("width"))
-    for tr in rows:
-        tr.find("hp:tc/hp:cellSz", NS).set("width", str(label_w))
-    keep = 3 * n
-    col_w = (total - label_w) // keep
-    for ri, tr in enumerate(rows):
+    label_w = int(rows[0].find("hp:tc/hp:cellSz", NS).get("width"))
+    keep = list(range(n - 1)) + [2]   # 기관 묶음 번호(0..2): 가운데부터 지운다
+    col_w = (total - label_w) // (3 * n)
+    last_w = total - label_w - col_w * (3 * n - 1)
+
+    head = rows[0].findall("hp:tc", NS)[1:]
+    for k, tc in enumerate(head):
+        if k not in keep:
+            rows[0].remove(tc)
+    for i, (k, tc) in enumerate(zip(keep, [head[k] for k in keep])):
+        tc.find("hp:cellAddr", NS).set("colAddr", str(1 + 3 * i))
+        tc.find("hp:cellSz", NS).set("width", str(col_w * 2 + (last_w if i == n - 1 else col_w)))
+        _cell_text(tc, table["headers"][i])
+
+    for ri, tr in enumerate(rows[1:], 1):
         cells = tr.findall("hp:tc", NS)
-        for tc in cells[1 + keep:]:
-            tr.remove(tc)
-        data = cells[1:1 + keep]
-        if ri == 0:   # 기관 머리: 세 칸을 하나로
-            for k in range(n):
-                first, rest = data[3 * k], data[3 * k + 1:3 * k + 3]
-                first.find("hp:cellSpan", NS).set("colSpan", "3")
-                first.find("hp:cellSz", NS).set("width", str(col_w * 3))
-                first.find("hp:cellAddr", NS).set("colAddr", str(1 + 3 * k))
-                for tc in rest:
-                    tr.remove(tc)
-        else:
-            for ci, tc in enumerate(data):
-                tc.find("hp:cellSz", NS).set("width", str(col_w))
-                tc.find("hp:cellAddr", NS).set("colAddr", str(1 + ci))
-                for p in tc.iter(_q("p")):
-                    p.set("paraPrIDRef", CENTER_PARA)
-    tbl.set("colCnt", str(1 + keep))
+        data = cells if ri == 1 else cells[1:]   # 1행은 머리 칸이 rowSpan 이라 칸 수가 하나 적다
+        kept = [tc for j, tc in enumerate(data) if j // 3 in keep]
+        for tc in data:
+            if tc not in kept:
+                tr.remove(tc)
+        values = table["years"] * n if ri == 1 else table["rows"][ri - 2][1]
+        for j, tc in enumerate(kept):
+            tc.find("hp:cellAddr", NS).set("colAddr", str(1 + j))
+            tc.find("hp:cellSz", NS).set("width", str(last_w if j == len(kept) - 1 else col_w))
+            _cell_text(tc, values[j])
+    tbl.set("colCnt", str(1 + 3 * n))
 
 
-def _drop_blocks(root, n: int) -> None:
+def _drop_blocks(root, n: int, vals: dict) -> None:
     for p in list(root.iter(_q("p"))):
-        text = "".join(p.itertext())
-        m = re.search(r"\{\{B(\d)_", text)
-        if m and int(m.group(1)) > n:
+        keys = re.findall(r"\{\{(B(\d)_\w+)\}\}", "".join(p.itertext()))
+        if not keys:
+            continue
+        if int(keys[0][1]) > n or all(not vals.get(k) for k, _ in keys if not k.endswith("_LABEL")):
             p.getparent().remove(p)
 
 
-def _drop_empty(root, empty: set) -> None:
-    # 내용이 빈 블록 줄('- (고용)' 줄이 없는 기관 등)은 부호만 남지 않게 문단째 지운다.
-    for p in list(root.iter(_q("p"))):
-        keys = re.findall(r"\{\{(\w+)\}\}", "".join(p.itertext()))
-        if keys and all(k in empty for k in keys) and keys[0].startswith("B"):
-            p.getparent().remove(p)
+def _segments(text: str):
+    """'**굵게** 보통(+1만명)' → [(굵게?, 괄호?, 글)]"""
+    out = []
+    for i, part in enumerate(re.split(r"\*\*", text)):
+        for piece in SMALL.split(part):
+            if piece:
+                out.append((i % 2 == 1, bool(SMALL.fullmatch(piece)), piece))
+    return out
+
+
+def _rich(root, vals: dict) -> None:
+    for run in list(root.iter(_q("run"))):
+        t = run.find("hp:t", NS)
+        m = re.fullmatch(r"\{\{(\w+)\}\}", (t.text or "") if t is not None else "")
+        if not m or m.group(1).endswith("_LABEL") or m.group(1) in ("YEAR", "DATE"):
+            continue
+        normal, bold, small = STYLE.get(m.group(1), BODY)
+        parent, at = run.getparent(), run.getparent().index(run)
+        parent.remove(run)
+        for i, (b, s, piece) in enumerate(_segments(vals.get(m.group(1), ""))):
+            r = copy.deepcopy(run)
+            r.set("charPrIDRef", bold if b else small if s else normal)
+            r.find("hp:t", NS).text = piece
+            parent.insert(at + i, r)
 
 
 def _values(content: dict) -> dict:
-    t = content["table"]
     v = {"YEAR": str(content["year"]), "DATE": content["date"], "HEADLINE": content["headline"]}
-    for i, h in enumerate(t["headers"], 1):
-        v[f"H{i}"] = h
-    for i, y in enumerate(t["years"], 1):
-        v[f"Y{i}"] = y
-    for r, (_, cells) in enumerate(t["rows"], 1):
-        for c, x in enumerate(cells, 1):
-            v[f"R{r}C{c}"] = x
     for k, b in enumerate(content["blocks"], 1):
-        v[f"B{k}_SHORT"] = b["short"]
-        v[f"B{k}_GROWTH"] = f"{content['year']}년 {b['gdp']}% 성장 전망, {b['growth']}".rstrip(", ") if b["gdp"] else b["growth"]
+        v[f"B{k}_LABEL"] = b.get("label") or b["short"]
+        head = f"**{content['year']}년 {b['gdp']}% 성장** 전망" if b["gdp"] else ""
+        v[f"B{k}_GROWTH"] = ", ".join(x for x in (head, b["growth"]) if x)
         v[f"B{k}_EMP"] = b["employment_line"]
         v[f"B{k}_FACTOR"] = b["employment"]
     return v
@@ -95,10 +126,13 @@ def build(content: dict, template: Path = TEMPLATE) -> bytes:
     n = len(content["blocks"])
     src = zipfile.ZipFile(template)
     root = etree.fromstring(src.read("Contents/section0.xml"))
-    _shrink_table(root, n)
-    _drop_blocks(root, n)
     vals = _values(content)
-    _drop_empty(root, {k for k, v in vals.items() if not v})
+    _fill_table(root, content["table"])
+    _drop_blocks(root, n, vals)
+    _rich(root, vals)
+    for p in root.iter(_q("p")):   # 글이 바뀐 문단의 줄 배치 캐시는 한글이 다시 계산하게 지운다
+        for ls in p.findall("hp:linesegarray", NS):
+            p.remove(ls)
     xml = etree.tostring(root, xml_declaration=True, encoding="UTF-8", standalone=True).decode("utf-8")
     xml = re.sub(r"\{\{(\w+)\}\}", lambda m: escape(vals.get(m.group(1), "")), xml)
     out = io.BytesIO()
