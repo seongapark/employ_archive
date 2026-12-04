@@ -208,12 +208,15 @@ Step "forecast 수집"    @("-m", "domains.forecast.pipeline.collect")
 # 키 문제가 풀린 뒤에도 연결을 안 해 9월 이후 회차 근거가 전부 비었다(2026-12-01 발견).
 # 최근 14일 회차만 본다 — 다 찬 회차는 모델을 안 부르고, 실패해도 수치 커밋은 그대로 간다.
 Step "forecast 근거"    @("-m", "tools.rationales", "--since-days", "14")
+# 보고서 추출용 원본 보관. 추출은 GitHub(해외)에서 돌아 고용정보원·기재부를 못 받으므로
+# 기관별 최신 회차 본문을 여기서 읽어 두고 PDF 는 릴리스에 올린다(2026-12-04). 받은 것은 다시 안 받는다.
+Step "forecast 원본"    @("-m", "tools.forecast_sources")
 Step "employment 수집"  @("-m", "domains.employment.pipeline.collect")
 
 # **수집이 실패해도 여기까지 온다.** 부분 성공을 버리지 않는다.
 Write-Host ""
 Write-Host "=== push ==="
-git add domains/reports/data/ domains/reports/sources/ domains/forecast/data/ domains/employment/data/
+git add domains/reports/data/ domains/reports/sources/ domains/forecast/data/ domains/forecast/sources/ domains/employment/data/
 git diff --cached --quiet
 if ($LASTEXITCODE -ne 0) {
     [void](Native { git commit -m ("data: local collect " + (Get-Date -Format "yyyy-MM-dd")) })

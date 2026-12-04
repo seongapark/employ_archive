@@ -102,3 +102,32 @@ def test_table_span_ends_at_chosen_year():
     t = brief.table([ed], 2027, span=2)
     assert t["years"] == ["'26년", "'27년"]
     assert t["rows"][0][1] == ["3.9", "4.1"]
+
+
+def test_build_uses_saved_source_pages_and_numbers_only_without_korea_text(tmp_path, monkeypatch):
+    # 보관본이 있으면 그 본문을 AI 에게 주고, 한국 서술 없는 회차(빈 pages, 근거 없음)는 문장을 안 만든다.
+    import gzip
+    import json
+    from domains.forecast.pipeline import brief_send
+    data = tmp_path / "data"
+    data.mkdir()
+    recs = BOK + [rec("IMF", "gdp_growth", 2027, 2.8, pub="2026-10-13")]
+    (data / "forecasts.json").write_text(json.dumps(recs), encoding="utf-8")
+    (data / "rationales.json").write_text("[]", encoding="utf-8")
+    src = tmp_path / "sources"
+    src.mkdir()
+    for org, pub, pages in [("BOK", "2026-11-26", ["반도체 수출 호조로 성장 확대"]), ("IMF", "2026-10-13", [])]:
+        (src / f"{org}_{pub}.json.gz").write_bytes(gzip.compress(json.dumps({"url": "u", "pages": pages, "asset": None}).encode()))
+    monkeypatch.setattr(brief_send, "DATA", data)
+    monkeypatch.setattr(brief, "SOURCES_DIR", src)
+    monkeypatch.setattr(brief_send, "fetch_pdf", lambda url: None)
+    seen = []
+
+    def call(prompt):
+        seen.append(prompt)
+        return '{"growth": "**반도체 수출** 호조", "employment": ""}' if "growth" in prompt else "총평"
+
+    content, _, _ = brief_send.build(["BOK", "IMF"], today=date(2026, 12, 4), call=call)
+    bok, imf = content["blocks"]
+    assert bok["growth"] == "**반도체 수출** 호조" and "반도체 수출 호조로 성장 확대" in seen[0]
+    assert imf["source"] == "none" and imf["growth"] == "" and imf["gdp"] == "2.8"
