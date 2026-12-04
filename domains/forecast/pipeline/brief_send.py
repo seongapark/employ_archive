@@ -87,7 +87,11 @@ def build(orgs: list[str], today=None, call=None):
 def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     # 붙여넣기에 섞인 공백·줄바꿈을 걷는다 — 앱 비밀번호는 16자 영문
     user = os.environ["GMAIL_USER"].strip()
-    pw = "".join(os.environ["GMAIL_APP_PASSWORD"].split())
+    raw = os.environ["GMAIL_APP_PASSWORD"]
+    pw = "".join(c for c in raw if c.isascii() and c.isalpha())   # 앱 비밀번호는 영문 16자뿐 — 따옴표 등 섞인 것을 걷는다
+    junk = sorted({c for c in raw if not (c.isascii() and c.isalpha())} - {" "})
+    if junk:
+        print(f"앱 비밀번호에서 글자가 아닌 것을 뺐습니다: {[hex(ord(c)) for c in junk]}", file=sys.stderr)
     msg = EmailMessage()
     msg["Subject"] = f"주요 기관의 {content['year']}년 경제 및 고용 전망 ({content['date'].strip()})"
     msg["From"] = user
