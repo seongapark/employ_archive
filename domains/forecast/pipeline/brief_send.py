@@ -22,7 +22,7 @@ from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
 
-from . import brief, brief_hwpx, brief_text, http, pdf
+from . import brief, brief_hwpx, brief_text, http
 
 DATA = Path(__file__).resolve().parent.parent / "data"
 KST = timezone(timedelta(hours=9))
@@ -65,14 +65,13 @@ def build(orgs: list[str], today=None, call=None, year: int | None = None, span:
     eds = [e for e in (brief.latest_edition(records, o) for o in orgs) if e]
     pdfs, blocks = {}, []
     for ed in eds:
-        data = fetch_pdf(ed.source_url)
-        pdfs[ed.org] = data
-        pages = None
-        if data:
-            try:
-                pages = pick_pages(pdf.page_texts(data))
-            except Exception:
-                pages = None
+        # 이 PC 가 받아 둔 보관본만 쓴다(tools/forecast_sources.py). 해외 러너는 고용정보원·기재부를
+        # 못 받고, 원본 전체를 주면 OECD 중간전망·IMF 처럼 한국 서술이 없는 보고서에서 다른 나라
+        # 얘기를 한국 근거로 쓴다. 보관본 본문은 근거 수집과 같은 규칙으로 읽은 쪽들이다.
+        cache = brief.source_cache(ed.org, ed.published_at) or {}
+        pages = pick_pages(cache["pages"]) if cache.get("pages") else None
+        data = fetch_pdf(brief.SOURCES_RELEASE + cache["asset"]) if cache.get("asset") else None
+        pdfs[ed.org] = data or fetch_pdf(ed.source_url)
         ph = brief_text.org_phrases(ed, year, rationales, pages, call=call)
         blocks.append({"org": ed.org, "short": brief.SHORT.get(ed.org, ed.org),
                        "label": brief.LABEL.get(ed.org, brief.SHORT.get(ed.org, ed.org)),
@@ -132,8 +131,11 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     msg["To"] = to
     lines = ["고용데이터아카이브 보고서 추출입니다.", "",
              "□ 총평은 초안입니다. 확인 후 고쳐 쓰세요."]
-    if any(b["source"] != "llm" for b in content["blocks"]):
+    if any(b["source"] == "rationale" for b in content["blocks"]):
         lines.append("일부 기관 문장은 초안 생성에 실패해 원문 근거 문장을 그대로 넣었습니다.")
+    bare = [b["short"] for b in content["blocks"] if b["source"] == "none"]
+    if bare:
+        lines.append(f"{'·'.join(bare)}: 보고서에 한국 서술이 없어(또는 원본 보관 전이라) 수치만 넣었습니다.")
     lines += ["", "기관 원본 보고서:"]
     attach, used = [], 0
     for ed in eds:

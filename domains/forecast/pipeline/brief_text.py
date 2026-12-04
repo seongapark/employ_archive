@@ -78,8 +78,8 @@ def org_phrases(ed: brief.Edition, year: int, rationales: list[dict],
     source = "\n".join(r["text"] for r in mine)
     if pages:
         source += "\n\n" + "\n".join(pages)[:30000]
-    if not source.strip():
-        return fallback
+    if not source.strip():   # 근거도 보관 본문도 없다 — 한국 서술이 없는 회차. 수치만 나간다
+        return {"growth": "", "employment": "", "source": "none"}
     gdp = brief.fmt("gdp_growth", ed.value("gdp_growth", year))
     try:
         out = _parse(call(PROMPT.format(short=brief.SHORT.get(ed.org, ed.org), year=year, gdp=gdp,

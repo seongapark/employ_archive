@@ -6,8 +6,11 @@ docs/superpowers/specs/2026-12-01-전망보고서추출-design.md
 """
 from __future__ import annotations
 
+import gzip
+import json
 from dataclasses import dataclass, field
 from datetime import date
+from pathlib import Path
 
 ROWS = [("gdp_growth", "경제성장률(%)"), ("emp_change", "취업자증가(만명)"),
         ("emp_rate", "고용률(%)"), ("unemp_rate", "실업률(%)")]
@@ -118,6 +121,22 @@ def employment_line(ed: Edition, year: int) -> str:
     if tail:
         s += ", " + ", ".join(tail) + " 전망"
     return s
+
+
+# 원본 보관본 — 이 PC 가 tools/forecast_sources.py 로 만든다. 보고서 추출은 해외에서 돌아
+# 국내 사이트를 못 받으므로 이것만 쓴다.
+SOURCES_DIR = Path(__file__).resolve().parent.parent / "sources"
+SOURCES_RELEASE = "https://github.com/seongapark/employ_archive/releases/download/forecast-sources/"
+
+
+def source_cache_path(org: str, published_at: str) -> Path:
+    return SOURCES_DIR / f"{org}_{published_at}.json.gz"
+
+
+def source_cache(org: str, published_at: str) -> dict | None:
+    """{"url", "pages", "asset"} — pages 가 비면 한국 서술이 없는 회차(IMF, OECD 중간전망)."""
+    p = source_cache_path(org, published_at)
+    return json.loads(gzip.decompress(p.read_bytes())) if p.exists() else None
 
 
 def plain(text: str) -> str:
