@@ -44,3 +44,19 @@ test('GitHub 이 거절하면 502', async () => {
   const { env } = 환경(422);
   assert.equal((await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr' }), env)).status, 502);
 });
+
+test('기준 연도·표 연도 수를 넘기고, 안 고르면 빈 문자열', async () => {
+  const { env, calls } = 환경();
+  await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr', year: 2026, span: 2 }), env);
+  await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr' }), env);
+  const [a, b] = calls.map(c => JSON.parse(c.init.body).inputs);
+  assert.equal(a.year, '2026'); assert.equal(a.span, '2');
+  assert.equal(b.year, ''); assert.equal(b.span, '');
+});
+
+test('연도·표 연도 수가 범위 밖이면 400', async () => {
+  const { env, calls } = 환경();
+  for (const extra of [{ year: 1999 }, { year: '2027년' }, { span: 4 }, { span: 0 }])
+    assert.equal((await worker.fetch(요청({ orgs: ['BOK'], email: 'a@b.kr', ...extra }), env)).status, 400);
+  assert.equal(calls.length, 0);
+});

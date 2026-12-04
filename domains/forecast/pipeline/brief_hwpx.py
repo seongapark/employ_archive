@@ -1,7 +1,7 @@
 """보고서 내용(brief_send.build 의 content)을 hwpx 로.
 
 양식 domains/forecast/report/template.hwpx 는 과 원본 1쪽에서 make_template.py 로 만든 3기관판이다.
-기관이 적으면 표에서 가운데 기관 묶음부터 지운다 — 오른쪽 끝 칸의 테두리와 기관마다 '27년
+기관이 적으면 표에서 가운데 기관 묶음부터, 연도가 적으면 묶음 앞쪽 칸부터 지운다 — 오른쪽 끝 칸의 테두리와 기관마다 '27년
 취업자 칸의 노란 바탕을 그대로 두기 위해서다. 표 칸은 자리 순서대로 값을 넣는다.
 
 글 자리 {{B1_GROWTH}} 같은 run 은 값의 **굵게** 표시와 (+13만명) 같은 괄호 수치를 보고
@@ -44,27 +44,29 @@ def _cell_text(tc, text: str) -> None:
 
 def _fill_table(root, table: dict) -> None:
     tbl = next(t for t in root.iter(_q("tbl")) if t.get("rowCnt") == "6")
-    n = len(table["headers"])
+    n, m = len(table["headers"]), len(table["years"])   # 기관 수, 기관마다 연도 칸 수(1~3)
     rows = tbl.findall("hp:tr", NS)
     total = int(tbl.find("hp:sz", NS).get("width"))
     label_w = int(rows[0].find("hp:tc/hp:cellSz", NS).get("width"))
     keep = list(range(n - 1)) + [2]   # 기관 묶음 번호(0..2): 가운데부터 지운다
-    col_w = (total - label_w) // (3 * n)
-    last_w = total - label_w - col_w * (3 * n - 1)
+    col_w = (total - label_w) // (m * n)
+    last_w = total - label_w - col_w * (m * n - 1)
 
     head = rows[0].findall("hp:tc", NS)[1:]
     for k, tc in enumerate(head):
         if k not in keep:
             rows[0].remove(tc)
     for i, (k, tc) in enumerate(zip(keep, [head[k] for k in keep])):
-        tc.find("hp:cellAddr", NS).set("colAddr", str(1 + 3 * i))
-        tc.find("hp:cellSz", NS).set("width", str(col_w * 2 + (last_w if i == n - 1 else col_w)))
+        tc.find("hp:cellAddr", NS).set("colAddr", str(1 + m * i))
+        tc.find("hp:cellSpan", NS).set("colSpan", str(m))
+        tc.find("hp:cellSz", NS).set("width", str(col_w * (m - 1) + (last_w if i == n - 1 else col_w)))
         _cell_text(tc, table["headers"][i])
 
     for ri, tr in enumerate(rows[1:], 1):
         cells = tr.findall("hp:tc", NS)
         data = cells if ri == 1 else cells[1:]   # 1행은 머리 칸이 rowSpan 이라 칸 수가 하나 적다
-        kept = [tc for j, tc in enumerate(data) if j // 3 in keep]
+        # 묶음마다 뒤쪽 m 칸을 남긴다 — 기준 연도 칸(노란 취업자 칸)이 묶음 끝에 있다
+        kept = [tc for j, tc in enumerate(data) if j // 3 in keep and j % 3 >= 3 - m]
         for tc in data:
             if tc not in kept:
                 tr.remove(tc)
@@ -73,7 +75,7 @@ def _fill_table(root, table: dict) -> None:
             tc.find("hp:cellAddr", NS).set("colAddr", str(1 + j))
             tc.find("hp:cellSz", NS).set("width", str(last_w if j == len(kept) - 1 else col_w))
             _cell_text(tc, values[j])
-    tbl.set("colCnt", str(1 + 3 * n))
+    tbl.set("colCnt", str(1 + m * n))
 
 
 def _drop_blocks(root, n: int, vals: dict) -> None:

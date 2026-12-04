@@ -79,8 +79,12 @@ def header(ed: Edition) -> str:
     return f"{SHORT.get(ed.org, ed.org)}('{ed.published_at[2:4]}.{int(ed.published_at[5:7])})"
 
 
-def table(editions: list[Edition], year: int) -> dict:
-    years = [year - 2, year - 1, year]
+MAX_SPAN = 3   # 양식 표가 기관마다 3칸이다
+
+
+def table(editions: list[Edition], year: int, span: int = MAX_SPAN) -> dict:
+    """표에 넣을 값. 기준 연도까지 span 개 연도(작성자가 고른다)."""
+    years = list(range(year - span + 1, year + 1))
     return {
         "headers": [header(e) for e in editions],
         "years": [f"'{y % 100:02d}년" for y in years],

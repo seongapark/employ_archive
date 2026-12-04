@@ -128,13 +128,18 @@ async function 보고서(request, env, fetcher = fetch) {
   if (!orgs.length || orgs.length > 3 || !orgs.every(o => 기관목록.has(o)))
     return json({ 오류: '기관은 1~3개' }, env, 400);
   if (!메일모양.test(email)) return json({ 오류: '메일 주소' }, env, 400);
+  // 기준 연도·표 연도 수는 고르지 않으면 빈 문자열 — 실행 쪽이 기본값(보내는 날 기준, 3개년)을 쓴다
+  const year = body?.year == null || body.year === '' ? '' : Number(body.year);
+  const span = body?.span == null || body.span === '' ? '' : Number(body.span);
+  if (year !== '' && !(Number.isInteger(year) && year >= 2020 && year <= 2040)) return json({ 오류: '연도' }, env, 400);
+  if (span !== '' && !(Number.isInteger(span) && span >= 1 && span <= 3)) return json({ 오류: '표 연도 수는 1~3' }, env, 400);
   if (!env.GH_DISPATCH_TOKEN || !env.REPORT_KEY) return json({ 오류: '발송 설정 안 됨' }, env, 503);
   const r = await fetcher(
     'https://api.github.com/repos/seongapark/employ_archive/actions/workflows/forecast-brief.yml/dispatches', {
       method: 'POST',
       headers: { authorization: `Bearer ${env.GH_DISPATCH_TOKEN}`, accept: 'application/vnd.github+json',
                  'user-agent': 'employ-archive-worker', 'content-type': 'application/json' },
-      body: JSON.stringify({ ref: 'main', inputs: { orgs: orgs.join(','), to: await 봉인(email, env.REPORT_KEY) } }),
+      body: JSON.stringify({ ref: 'main', inputs: { orgs: orgs.join(','), to: await 봉인(email, env.REPORT_KEY), year: String(year), span: String(span) } }),
     });
   if (r.status !== 204) {
     console.error('dispatch 실패', r.status, await r.text());

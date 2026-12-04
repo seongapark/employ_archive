@@ -9,6 +9,7 @@ CLAUDE_CODE_OAUTH_TOKEN(문장 초안). 설계: docs/superpowers/specs/2026-12-0
 from __future__ import annotations
 
 import argparse
+import html
 import base64
 import json
 import os
@@ -56,11 +57,11 @@ def fetch_pdf(url: str) -> bytes | None:
     return r.content if r.content[:5] == b"%PDF-" else None
 
 
-def build(orgs: list[str], today=None, call=None):
+def build(orgs: list[str], today=None, call=None, year: int | None = None, span: int = brief.MAX_SPAN):
     today = today or datetime.now(KST).date()
     records = json.loads((DATA / "forecasts.json").read_text(encoding="utf-8"))
     rationales = json.loads((DATA / "rationales.json").read_text(encoding="utf-8"))
-    year = brief.target_year(today)
+    year = year or brief.target_year(today)
     eds = [e for e in (brief.latest_edition(records, o) for o in orgs) if e]
     pdfs, blocks = {}, []
     for ed in eds:
@@ -83,7 +84,7 @@ def build(orgs: list[str], today=None, call=None):
                for b in blocks]
     content = {"year": year, "date": f"'{today.year % 100}. {today.month}. {today.day}.",
                "headline": brief_text.headline(summary, year, call=call),
-               "table": brief.table(eds, year), "blocks": blocks}
+               "table": brief.table(eds, year, span), "blocks": blocks}
     return content, eds, pdfs
 
 
@@ -95,6 +96,26 @@ def _attachment(data: bytes, subtype: str, name: str) -> MIMEApplication:
     part.set_param("name", enc)
     part.add_header("Content-Disposition", f'attachment; filename="{enc}"')
     return part
+
+
+APP_URL = "https://seongapark.github.io/employ_archive/forecast/"
+
+
+def _html(lines: list[str], eds) -> str:
+    """글 본문과 같은 내용에 링크를 건 HTML. 긴 다운로드 주소(% 인코딩)는 메일 앱 자동 링크가
+    중간에 끊기도 해서 파일 이름에 직접 건다."""
+    urls = [ed.source_url for ed in eds if ed.source_url]
+    out = []
+    for line in lines:
+        url = next((u for u in urls if line.endswith(": " + u)), None)
+        if url:
+            label = line[2:-len(url) - 2]
+            out.append(f'- <a href="{html.escape(url)}">{html.escape(label)}</a>')
+        elif line == APP_URL:
+            out.append(f'<a href="{APP_URL}">고용데이터아카이브 고용전망</a>')
+        else:
+            out.append(html.escape(line))
+    return "<div>" + "<br>".join(out) + "</div>"
 
 
 def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
@@ -120,11 +141,14 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
         if data and used + len(data) <= ATTACH_BUDGET:
             attach.append((data, name))
             used += len(data)
-            lines.append(f"- {name} (첨부)")
+            lines.append(f"- {name} (첨부): {ed.source_url}")
         else:
             lines.append(f"- {name}: {ed.source_url}")
-    lines += ["", "https://seongapark.github.io/employ_archive/forecast/"]
-    msg.attach(MIMEText("\n".join(lines), "plain", "utf-8"))
+    lines += ["", APP_URL]
+    body = MIMEMultipart("alternative")   # 글 + HTML(링크) — 메일 앱이 고른다
+    body.attach(MIMEText("\n".join(lines), "plain", "utf-8"))
+    body.attach(MIMEText(_html(lines, eds), "html", "utf-8"))
+    msg.attach(body)
     msg.attach(_attachment(hwpx, "octet-stream", f"주요기관_{content['year']}년_경제및고용전망.hwpx"))
     for data, name in attach:
         msg.attach(_attachment(data, "pdf", name))
@@ -144,9 +168,14 @@ def main(argv=None) -> int:
     ap.add_argument("--orgs", required=True)
     ap.add_argument("--to")
     ap.add_argument("--out")
+    # 워커가 빈 문자열을 넘길 수 있다 — 비면 기본값(보내는 날 기준 연도, 3개년)
+    ap.add_argument("--year", default="")
+    ap.add_argument("--span", default="")
     a = ap.parse_args(argv)
     orgs = [o for o in a.orgs.split(",") if o][:3]
-    content, eds, pdfs = build(orgs)
+    year = int(a.year) if a.year.strip() else None
+    span = min(max(int(a.span), 1), brief.MAX_SPAN) if a.span.strip() else brief.MAX_SPAN
+    content, eds, pdfs = build(orgs, year=year, span=span)
     hwpx = brief_hwpx.build(content)
     if a.out:
         Path(a.out).write_bytes(hwpx)

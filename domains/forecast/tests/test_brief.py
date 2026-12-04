@@ -92,4 +92,13 @@ def test_mail_builds_body_and_attachments_without_smtp(monkeypatch):
     m = email.message_from_string(wire, policy=email.policy.default)
     names = [p.get_filename() for p in m.iter_attachments()]
     assert names == ["주요기관_2027년_경제및고용전망.hwpx", "한국은행_경제전망보고서_2026-11-26.pdf"]
-    assert "(첨부)" in m.get_body().get_content()
+    assert "(첨부)" in m.get_body(("plain",)).get_content()
+    page = m.get_body(("html",)).get_content()
+    assert '<a href="u">한국은행_경제전망보고서_2026-11-26.pdf (첨부)</a>' in page
+
+
+def test_table_span_ends_at_chosen_year():
+    ed = brief.latest_edition(BOK, "BOK")
+    t = brief.table([ed], 2027, span=2)
+    assert t["years"] == ["'26년", "'27년"]
+    assert t["rows"][0][1] == ["3.9", "4.1"]

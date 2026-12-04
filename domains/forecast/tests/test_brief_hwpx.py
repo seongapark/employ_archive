@@ -51,3 +51,13 @@ def test_empty_employment_line_drops_paragraph():
 
 def test_three_orgs_keeps_full_table():
     assert 'colCnt="10"' in section(3)
+
+
+def test_two_years_keeps_target_year_column_per_org():
+    c = content(2)
+    c["table"]["years"] = ["'26년", "'27년"]
+    c["table"]["rows"] = [(lbl, [f"{lbl}{i}" for i in range(4)]) for lbl in "abcd"]
+    s = zipfile.ZipFile(io.BytesIO(brief_hwpx.build(c))).read("Contents/section0.xml").decode("utf-8")
+    assert 'colCnt="5"' in s and s.count('colSpan="2"') == 2
+    assert s.count('borderFillIDRef="40"') == 1 and 'borderFillIDRef="41"' in s   # 기관마다 노란 칸 하나
+    assert re.findall(r">(a\d)<", s) == ["a0", "a1", "a2", "a3"]
