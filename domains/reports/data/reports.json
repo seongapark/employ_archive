@@ -684,6 +684,52 @@
   ]
  },
  {
+  "id": "kdi-e19376",
+  "org": "kdi",
+  "board": "kdi-etc",
+  "series": "기타보고서",
+  "title": "기술 발전과 경직적 노동시장의 변화",
+  "authors": [
+   "정수환",
+   "김혜진",
+   "박진성",
+   "이환웅"
+  ],
+  "published": "2026-11-03",
+  "date_precision": "day",
+  "pages": 127,
+  "landing_url": "https://www.kdi.re.kr/research/reportEtcView?pub_no=19376",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=ZzgNjYOcAAGDt6MAIG3SCQ%3D%3D",
+  "matched": [
+   "청년고용",
+   "임금",
+   "고용보험",
+   "지역고용",
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kdi-e19374",
+  "org": "kdi",
+  "board": "kdi-etc",
+  "series": "기타보고서",
+  "title": "인공지능 위험과 대응방안",
+  "authors": [
+   "김정욱",
+   "김민정",
+   "박슬지",
+   "김다은",
+   "곽준호",
+   "서용원"
+  ],
+  "published": "2026-11-03",
+  "date_precision": "day",
+  "pages": 255,
+  "landing_url": "https://www.kdi.re.kr/research/reportEtcView?pub_no=19374",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=9VKYJJSn%2Bg0xSUqh73EubA%3D%3D",
+  "matched": []
+ },
+ {
   "id": "kdi-19304",
   "org": "kdi",
   "board": "kdi-trends",

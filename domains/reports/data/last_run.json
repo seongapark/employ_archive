@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T15:46:22+09:00",
+  "at": "2026-12-04T10:00:45+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -243,13 +243,13 @@
     },
     "kdi-etc": {
       "ok": true,
-      "parsed": 1,
-      "added": 0,
-      "details": 0,
+      "parsed": 3,
+      "added": 2,
+      "details": 2,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 5
+      "total": 7
     },
     "bok-intl": {
       "ok": true,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3551,
+  "reports": 3553,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -458,9 +458,9 @@
         "rate": 0.364
       },
       "기타보고서": {
-        "total": 5,
+        "total": 7,
         "missing": 1,
-        "rate": 0.2
+        "rate": 0.143
       },
       "KDI FOCUS": {
         "total": 344,
@@ -524,22 +524,22 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 313552,
-    "abstracts_gzip": 3541283,
+    "reports_gzip": 313748,
+    "abstracts_gzip": 3546404,
     "abstracts_shards_gzip": {
       "bok": 312868,
-      "kdi": 897045,
+      "kdi": 902166,
       "keis": 258846,
       "kiet": 739416,
       "kli": 1333108
     }
   },
   "recommend": {
-    "judged": 3549,
-    "picked": 389,
+    "judged": 3551,
+    "picked": 390,
     "unjudged": 2,
     "profile_version": "5a624049",
     "title_only": 976,
-    "at": "2026-12-02T16:46:59+09:00"
+    "at": "2026-12-04T10:01:24+09:00"
   }
 }
