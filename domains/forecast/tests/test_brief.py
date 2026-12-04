@@ -85,7 +85,11 @@ def test_mail_builds_body_and_attachments_without_smtp(monkeypatch):
     eds = [brief.latest_edition(BOK, "BOK")]
     content = {"year": 2027, "date": "'26. 12. 4.", "blocks": [{"source": "llm"}]}
     brief_send.mail("a@korea.kr", content, b"PK", eds, {"BOK": b"%PDF-1"})
-    m = sent[0]
+    import email
+    import email.policy
+    wire = sent[0].as_string()
+    assert "filename*" not in wire and 'filename="=?utf-8?b?' in wire   # 쪼갠 RFC 2231 이 아니라 한 덩어리
+    m = email.message_from_string(wire, policy=email.policy.default)
     names = [p.get_filename() for p in m.iter_attachments()]
     assert names == ["주요기관_2027년_경제및고용전망.hwpx", "한국은행_경제전망보고서_2026-11-26.pdf"]
     assert "(첨부)" in m.get_body().get_content()

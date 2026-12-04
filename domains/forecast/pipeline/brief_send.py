@@ -15,7 +15,10 @@ import os
 import smtplib
 import sys
 from datetime import datetime, timedelta, timezone
-from email.message import EmailMessage
+from email.header import Header
+from email.mime.application import MIMEApplication
+from email.mime.multipart import MIMEMultipart
+from email.mime.text import MIMEText
 from pathlib import Path
 
 from . import brief, brief_hwpx, brief_text, http, pdf
@@ -84,6 +87,16 @@ def build(orgs: list[str], today=None, call=None):
     return content, eds, pdfs
 
 
+def _attachment(data: bytes, subtype: str, name: str) -> MIMEApplication:
+    """한글 파일명을 RFC 2047 한 덩어리로 넣는다. EmailMessage 기본(RFC 2231)은 긴 이름을
+    filename*0*·*1*·*2* 로 쪼개는데, 이를 못 잇는 메일 앱은 끝 조각의 확장자(.hwpx)를 잃는다(12/4)."""
+    part = MIMEApplication(data, subtype)
+    enc = Header(name, "utf-8").encode(maxlinelen=10000)
+    part.set_param("name", enc)
+    part.add_header("Content-Disposition", f'attachment; filename="{enc}"')
+    return part
+
+
 def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     # 붙여넣기에 섞인 공백·줄바꿈을 걷는다 — 앱 비밀번호는 16자 영문
     user = os.environ["GMAIL_USER"].strip()
@@ -92,8 +105,8 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
     junk = sorted({c for c in raw if not (c.isascii() and c.isalpha())} - {" "})
     if junk:
         print(f"앱 비밀번호에서 글자가 아닌 것을 뺐습니다: {[hex(ord(c)) for c in junk]}", file=sys.stderr)
-    msg = EmailMessage()
-    msg["Subject"] = f"주요 기관의 {content['year']}년 경제 및 고용 전망 ({content['date'].strip()})"
+    msg = MIMEMultipart()
+    msg["Subject"] = Header(f"주요 기관의 {content['year']}년 경제 및 고용 전망 ({content['date'].strip()})", "utf-8")
     msg["From"] = user
     msg["To"] = to
     lines = ["고용데이터아카이브 보고서 추출입니다.", "",
@@ -111,12 +124,10 @@ def mail(to: str, content: dict, hwpx: bytes, eds, pdfs) -> None:
         else:
             lines.append(f"- {name}: {ed.source_url}")
     lines += ["", "https://seongapark.github.io/employ_archive/forecast/"]
-    # 본문 먼저 — 첨부 뒤에 set_content 하면 multipart 라 TypeError
-    msg.set_content("\n".join(lines))
-    msg.add_attachment(hwpx, maintype="application", subtype="octet-stream",
-                       filename=f"주요기관_{content['year']}년_경제및고용전망.hwpx")
+    msg.attach(MIMEText("\n".join(lines), "plain", "utf-8"))
+    msg.attach(_attachment(hwpx, "octet-stream", f"주요기관_{content['year']}년_경제및고용전망.hwpx"))
     for data, name in attach:
-        msg.add_attachment(data, maintype="application", subtype="pdf", filename=name)
+        msg.attach(_attachment(data, "pdf", name))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as s:
         try:
             s.login(user, pw)
