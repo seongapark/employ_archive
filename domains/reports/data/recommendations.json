@@ -34541,5 +34541,23 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-04T15:02:12+09:00"
+ },
+ "kdi-19347": {
+  "pick": false,
+  "axis": "",
+  "why": "근로시간 상한 규제 개선 제언, 저자 측정 분석 불명확",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-07T15:00:57+09:00"
+ },
+ "kdi-19303": {
+  "pick": true,
+  "axis": "임금·근로조건",
+  "why": "근로시간 현황·추이와 국제비교 직접 분석",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-07T15:00:57+09:00"
  }
 }

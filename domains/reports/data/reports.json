@@ -748,6 +748,44 @@
   "matched": []
  },
  {
+  "id": "kdi-19347",
+  "org": "kdi",
+  "board": "kdi-focus",
+  "series": "KDI FOCUS",
+  "title": "근로시간 상한 규제, 어떻게 개선할까?",
+  "authors": [
+   "김민섭"
+  ],
+  "published": "2026-11-03",
+  "date_precision": "day",
+  "pages": 12,
+  "landing_url": "https://www.kdi.re.kr/research/focusView?pub_no=19347",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=fXCOYDgfJcoZkxHcxaLGIw%3D%3D",
+  "matched": [
+   "근로시간"
+  ]
+ },
+ {
+  "id": "kdi-19303",
+  "org": "kdi",
+  "board": "kdi-report",
+  "series": "연구보고서",
+  "title": "인구감소시대의 근로시간 정책",
+  "authors": [
+   "김민섭"
+  ],
+  "published": "2026-11-03",
+  "date_precision": "day",
+  "pages": 198,
+  "landing_url": "https://www.kdi.re.kr/research/reportView?pub_no=19303",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=Rtvv7emXv5Vb33MiD9yTQg%3D%3D",
+  "matched": [
+   "여성고용",
+   "근로시간",
+   "일자리정책"
+  ]
+ },
+ {
   "id": "kdi-19304",
   "org": "kdi",
   "board": "kdi-trends",

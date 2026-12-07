@@ -8617,6 +8617,26 @@
     "collected_at": "2026-11-03T15:00:27+09:00"
   },
   {
+    "id": "kdi-19347",
+    "org": "kdi",
+    "board": "kdi-focus",
+    "series": "KDI FOCUS",
+    "title": "근로시간 상한 규제, 어떻게 개선할까?",
+    "authors": [
+      "김민섭"
+    ],
+    "published": "2026-11-03",
+    "date_precision": "day",
+    "pages": 12,
+    "landing_url": "https://www.kdi.re.kr/research/focusView?pub_no=19347",
+    "file_url": "https://www.kdi.re.kr/file/download?atch_no=fXCOYDgfJcoZkxHcxaLGIw%3D%3D",
+    "abstract": "근로시간 상한 규제, 어떻게 개선할까?",
+    "toc": [],
+    "abstract_tried": false,
+    "abstract_note": null,
+    "collected_at": "2026-12-07T15:00:30+09:00"
+  },
+  {
     "id": "kdi-6320",
     "org": "kdi",
     "board": "kdi-focus",
