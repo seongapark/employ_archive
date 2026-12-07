@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-07T15:00:58.569989+09:00",
+  "run_at": "2026-12-07T17:05:06.927934+09:00",
   "collectors": {
     "oecd": {
-      "ok": true,
-      "fetched": 8,
+      "ok": false,
+      "fetched": 0,
       "added": 0
     },
     "oecd_interim": {
@@ -64,7 +64,8 @@
   },
   "conflicts": [],
   "errors": [
-    "watch: OECD 2026-12-04 회차가 없다 — 기재부 보도참고 「[보도참고] 경제협력개발기구, 12월 경제전망 발표」"
+    "watch: OECD 2026-12-04 회차가 없다 — 기재부 보도참고 「[보도참고] 경제협력개발기구, 12월 경제전망 발표」",
+    "oecd: ValueError: Economic Outlook 120 의 발표일을 모른다 — oecd.EDITIONS 에 추가할 것"
   ],
   "warnings": [],
   "blocked": {}
