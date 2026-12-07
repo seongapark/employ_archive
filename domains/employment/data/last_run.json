@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-04T15:10:03.398487+09:00",
+  "run_at": "2026-12-07T10:04:18.863929+09:00",
   "collectors": {
     "eaps": {
       "ok": true,
@@ -10,9 +10,9 @@
     },
     "est": {
       "ok": true,
-      "fetched": 916,
-      "added": 0,
-      "updated": 0,
+      "fetched": 918,
+      "added": 2,
+      "updated": 23,
       "rejected": 0
     },
     "ei": {
