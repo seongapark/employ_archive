@@ -34559,5 +34559,14 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-07T15:00:57+09:00"
+ },
+ "kdi-19348": {
+  "pick": false,
+  "axis": "",
+  "why": "거시 경기동향 정기호, 고용은 배경 언급",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-08T15:00:54+09:00"
  }
 }
