@@ -39,6 +39,58 @@
   ]
  },
  {
+  "id": "kli-10326",
+  "org": "kli",
+  "board": "kli-brief",
+  "series": "고용노동브리프",
+  "title": "KLI Insight 2026-03호 - 2026년 노동시장 평가와 2027년 노동시장 전망",
+  "authors": [
+   "동향분석실"
+  ],
+  "published": "2026-12-10",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/issuePaperView.es?pblct_sn=10326&mid=a10104010000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_prdcl=KLI고용노동브리프",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=C09BF4B44D21D41D49258EC8000D0447_1.pdf&fileNameOrg=KLI Insight 2026-03호.pdf&filePath1=jsphome/DATA/pblctList/issue/C09BF4B44D21D41D49258EC8000D0447",
+  "matched": [
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kli-10326",
+  "org": "kli",
+  "board": "kli-research",
+  "series": "연구보고서",
+  "title": "KLI Insight 2026-03호 - 2026년 노동시장 평가와 2027년 노동시장 전망",
+  "authors": [
+   "동향분석실"
+  ],
+  "published": "2026-12-10",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/rschRptpView.es?pblct_sn=10326&mid=a10102060000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_rsch_fld_no=",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=C09BF4B44D21D41D49258EC8000D0447_1.pdf&fileNameOrg=KLI Insight 2026-03호.pdf&filePath1=jsphome/DATA/pblctList/issue/C09BF4B44D21D41D49258EC8000D0447",
+  "matched": [
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kiet-is875",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "피지컬 AI 기반의 산업단지 제조 AX 전략",
+  "authors": [
+   "이준영"
+  ],
+  "published": "2026-12-09",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=875&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
   "id": "bok-11067354",
   "org": "bok",
   "board": "bok-research",
@@ -104,6 +156,27 @@
   "file_url": "https://www.bok.or.kr/fileSrc/portal/40d5c87762264aa1b1c7e2bace889f1e/1/a3193c81fbe54f4ca4ad3dfbc73459e2.pdf",
   "matched": [
    "임금"
+  ]
+ },
+ {
+  "id": "keis-11375",
+  "org": "keis",
+  "board": "keis-transition",
+  "series": "산업일자리 전환 지도",
+  "title": "자동차 부품 제조업 산업일자리 전환 지도(2026년 상반기 기준)",
+  "authors": [
+   "김수현",
+   "노대영"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.keis.or.kr/keis/ko/proj/120/pblc/detail.do?categoryIdx=321&pubIdx=11375",
+  "file_url": "https://www.keis.or.kr/keis/ko/cmmn/download.do?dn=20261209021424627.pdf&path=pblc&fn=%EC%9E%90%EB%8F%99%EC%B0%A8+%EB%B6%80%ED%92%88+%EC%A0%9C%EC%A1%B0%EC%97%85+%EC%82%B0%EC%97%85%EC%9D%BC%EC%9E%90%EB%A6%AC+%EC%A0%84%ED%99%98+%EC%A7%80%EB%8F%84_2026%EB%85%84+%EC%83%81%EB%B0%98%EA%B8%B0+%EA%B8%B0%EC%A4%80.pdf&sn=11375&fsn=22840&ty=P",
+  "matched": [
+   "산업별고용",
+   "일자리정책",
+   "노동전환"
   ]
  },
  {

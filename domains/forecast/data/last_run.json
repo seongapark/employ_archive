@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-08T15:00:55.295924+09:00",
+  "run_at": "2026-12-10T10:57:30.457708+09:00",
   "collectors": {
     "oecd": {
       "ok": false,
@@ -9,7 +9,8 @@
     "oecd_interim": {
       "ok": false,
       "fetched": 0,
-      "added": 0
+      "added": 0,
+      "blocked": true
     },
     "imf": {
       "ok": true,
@@ -33,8 +34,8 @@
     },
     "kli": {
       "ok": true,
-      "fetched": 0,
-      "added": 0
+      "fetched": 18,
+      "added": 18
     },
     "kiet": {
       "ok": true,
@@ -64,10 +65,13 @@
   },
   "conflicts": [],
   "errors": [
-    "oecd: ValueError: Economic Outlook 120 의 발표일을 모른다 — oecd.EDITIONS 에 추가할 것",
-    "oecd_interim: HTTPError: HTTP Error 404: ",
+    "oecd: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None))",
     "watch: OECD 2026-12-04 회차가 없다 — 기재부 보도참고 「[보도참고] 경제협력개발기구, 12월 경제전망 발표」"
   ],
-  "warnings": [],
-  "blocked": {}
+  "warnings": [
+    "oecd_interim: 봇 차단 0일째(유예 7일) — 봇 차단(Cloudflare 챌린지): https://www.oecd.org/en/topics/sub-issues/economic-outlook.html"
+  ],
+  "blocked": {
+    "oecd_interim": "2026-12-10"
+  }
 }

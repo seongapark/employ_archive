@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-08T15:00:41+09:00",
+  "at": "2026-12-10T10:55:43+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
-      "parsed": 10,
-      "added": 0,
-      "details": 0,
+      "parsed": 20,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 310
+      "total": 311
     },
     "kli-review": {
       "ok": true,
@@ -43,13 +43,13 @@
     },
     "kli-brief": {
       "ok": true,
-      "parsed": 10,
-      "added": 0,
-      "details": 0,
-      "reached_cutoff": false,
+      "parsed": 20,
+      "added": 1,
+      "details": 1,
+      "reached_cutoff": true,
       "skipped_old": 0,
       "error": null,
-      "total": 13
+      "total": 14
     },
     "kli-wage": {
       "ok": true,
@@ -133,13 +133,13 @@
     },
     "keis-transition": {
       "ok": true,
-      "parsed": 5,
-      "added": 0,
-      "details": 0,
+      "parsed": 6,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 5
+      "total": 6
     },
     "kiet-report": {
       "ok": true,
@@ -183,13 +183,13 @@
     },
     "kiet-issue": {
       "ok": true,
-      "parsed": 30,
-      "added": 0,
-      "details": 0,
+      "parsed": 60,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 128
+      "total": 129
     },
     "kiet-economy": {
       "ok": true,
@@ -233,9 +233,9 @@
     },
     "kdi-trends": {
       "ok": true,
-      "parsed": 24,
-      "added": 1,
-      "details": 1,
+      "parsed": 12,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3557,
+  "reports": 3561,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -342,7 +342,7 @@
         "rate": 0.044
       },
       "i-KIET": {
-        "total": 128,
+        "total": 129,
         "missing": 0,
         "rate": 0.0
       },
@@ -394,6 +394,48 @@
         "rate": 0.13
       }
     },
+    "kli": {
+      "고용노동브리프": {
+        "total": 14,
+        "missing": 14,
+        "rate": 1.0
+      },
+      "연구보고서": {
+        "total": 311,
+        "missing": 70,
+        "rate": 0.225
+      },
+      "고용영향평가브리프": {
+        "total": 35,
+        "missing": 35,
+        "rate": 1.0
+      },
+      "국제노동브리프": {
+        "total": 53,
+        "missing": 53,
+        "rate": 1.0
+      },
+      "노동리뷰": {
+        "total": 71,
+        "missing": 71,
+        "rate": 1.0
+      },
+      "패널브리프": {
+        "total": 12,
+        "missing": 12,
+        "rate": 1.0
+      },
+      "노동정책연구": {
+        "total": 23,
+        "missing": 23,
+        "rate": 1.0
+      },
+      "임금정보브리프": {
+        "total": 49,
+        "missing": 49,
+        "rate": 1.0
+      }
+    },
     "bok": {
       "조사연구자료": {
         "total": 414,
@@ -437,6 +479,11 @@
       }
     },
     "keis": {
+      "산업일자리 전환 지도": {
+        "total": 6,
+        "missing": 0,
+        "rate": 0.0
+      },
       "고용동향브리프": {
         "total": 54,
         "missing": 0,
@@ -461,58 +508,11 @@
         "total": 318,
         "missing": 0,
         "rate": 0.0
-      },
-      "산업일자리 전환 지도": {
-        "total": 5,
-        "missing": 0,
-        "rate": 0.0
-      }
-    },
-    "kli": {
-      "고용영향평가브리프": {
-        "total": 35,
-        "missing": 35,
-        "rate": 1.0
-      },
-      "고용노동브리프": {
-        "total": 13,
-        "missing": 13,
-        "rate": 1.0
-      },
-      "연구보고서": {
-        "total": 310,
-        "missing": 69,
-        "rate": 0.223
-      },
-      "국제노동브리프": {
-        "total": 53,
-        "missing": 53,
-        "rate": 1.0
-      },
-      "노동리뷰": {
-        "total": 71,
-        "missing": 71,
-        "rate": 1.0
-      },
-      "패널브리프": {
-        "total": 12,
-        "missing": 12,
-        "rate": 1.0
-      },
-      "노동정책연구": {
-        "total": 23,
-        "missing": 23,
-        "rate": 1.0
-      },
-      "임금정보브리프": {
-        "total": 49,
-        "missing": 49,
-        "rate": 1.0
       }
     }
   },
   "abstract_missing_why": {
-    "요약 섹션 없음": 576,
+    "요약 섹션 없음": 578,
     "텍스트가 없는 스캔본": 317,
     "원문 없음": 50,
     "내려받기 실패: Failed to perform, curl: (6) Could not resolve host: www.bok.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.": 13,
@@ -524,22 +524,23 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 313988,
-    "abstracts_gzip": 3549503,
+    "reports_gzip": 314364,
+    "abstracts_gzip": 3551135,
     "abstracts_shards_gzip": {
       "bok": 312868,
       "kdi": 904969,
-      "keis": 258846,
-      "kiet": 739416,
-      "kli": 1333404
+      "keis": 259369,
+      "kiet": 740492,
+      "kli": 1333437
     }
   },
   "recommend": {
     "judged": 3555,
     "picked": 391,
-    "unjudged": 2,
+    "unjudged": 6,
     "profile_version": "5a624049",
     "title_only": 977,
-    "at": "2026-12-08T15:00:54+09:00"
+    "at": "2026-12-10T10:57:25+09:00",
+    "error": "ValueError: claude -p 가 1 로 끝났다: {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"a13bbbbd-4e22-41eb-b548-1a4ce34b8d09\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_token"
   }
 }

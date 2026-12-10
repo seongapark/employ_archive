@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-08T15:09:35.573692+09:00",
+  "run_at": "2026-12-10T11:18:28.051271+09:00",
   "collectors": {
     "eaps": {
-      "ok": true,
-      "fetched": 1679,
+      "ok": false,
+      "fetched": 0,
       "added": 0,
       "updated": 0,
       "rejected": 0
@@ -24,7 +24,9 @@
     }
   },
   "conflicts": [],
-  "errors": [],
+  "errors": [
+    "eaps: ChunkedEncodingError: (\"Connection broken: ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None)\", ConnectionResetError(10054, '현재 연결은 원격 호스트에 의해 강제로 끊겼습니다', None, 10054, None))"
+  ],
   "releases": {
     "eaps": {
       "months": 92,
