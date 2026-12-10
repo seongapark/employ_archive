@@ -75,6 +75,22 @@
   ]
  },
  {
+  "id": "bok-11067656",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-34호] 기업저축 관점에서 본 최근 경상수지 흑자 평가",
+  "authors": [
+   "국제무역팀"
+  ],
+  "published": "2026-12-10",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/f0095bee1c2f44fa91eb797af2dd13e0/1/b2d16b66d1724885bde37c95523f6ae9.pdf",
+  "matched": []
+ },
+ {
   "id": "kiet-is875",
   "org": "kiet",
   "board": "kiet-issue",

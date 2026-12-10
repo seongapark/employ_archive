@@ -1,11 +1,11 @@
 {
-  "at": "2026-12-10T10:55:43+09:00",
+  "at": "2026-12-10T15:00:42+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
-      "parsed": 20,
-      "added": 1,
-      "details": 1,
+      "parsed": 10,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -43,10 +43,10 @@
     },
     "kli-brief": {
       "ok": true,
-      "parsed": 20,
-      "added": 1,
-      "details": 1,
-      "reached_cutoff": true,
+      "parsed": 10,
+      "added": 0,
+      "details": 0,
+      "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
       "total": 14
@@ -134,8 +134,8 @@
     "keis-transition": {
       "ok": true,
       "parsed": 6,
-      "added": 1,
-      "details": 1,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -183,9 +183,9 @@
     },
     "kiet-issue": {
       "ok": true,
-      "parsed": 60,
-      "added": 1,
-      "details": 1,
+      "parsed": 30,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -303,13 +303,13 @@
     },
     "bok-note": {
       "ok": true,
-      "parsed": 100,
-      "added": 0,
-      "details": 0,
+      "parsed": 200,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 221
+      "total": 222
     },
     "bok-issue": {
       "ok": true,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3561,
+  "reports": 3562,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -437,15 +437,15 @@
       }
     },
     "bok": {
+      "BOK 이슈노트": {
+        "total": 222,
+        "missing": 23,
+        "rate": 0.104
+      },
       "조사연구자료": {
         "total": 414,
         "missing": 404,
         "rate": 0.976
-      },
-      "BOK 이슈노트": {
-        "total": 221,
-        "missing": 23,
-        "rate": 0.104
       },
       "이슈분석·심층연구": {
         "total": 24,
@@ -524,10 +524,10 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 314364,
-    "abstracts_gzip": 3551135,
+    "reports_gzip": 314497,
+    "abstracts_gzip": 3552019,
     "abstracts_shards_gzip": {
-      "bok": 312868,
+      "bok": 313752,
       "kdi": 904969,
       "keis": 259369,
       "kiet": 740492,
@@ -535,12 +535,11 @@
     }
   },
   "recommend": {
-    "judged": 3555,
-    "picked": 391,
-    "unjudged": 6,
+    "judged": 3559,
+    "picked": 392,
+    "unjudged": 3,
     "profile_version": "5a624049",
-    "title_only": 977,
-    "at": "2026-12-10T10:57:25+09:00",
-    "error": "ValueError: claude -p 가 1 로 끝났다: {\"duration_api_ms\":0,\"stop_reason\":\"stop_sequence\",\"session_id\":\"a13bbbbd-4e22-41eb-b548-1a4ce34b8d09\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_token"
+    "title_only": 978,
+    "at": "2026-12-10T15:01:11+09:00"
   }
 }

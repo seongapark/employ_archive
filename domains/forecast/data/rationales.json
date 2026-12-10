@@ -2083,5 +2083,31 @@
     "source_url": "https://www.bok.or.kr/fileSrc/portal/19fa4013163b4708bcfc115cedc0fc7e/1/89cb308abe754433b1d184614fd191cf.pdf",
     "source_page": 8,
     "warnings": []
+  },
+  {
+    "org": "KLI",
+    "published_at": "2026-12-10",
+    "indicator": "emp_change",
+    "text": "이는 반도체 호황의 효과가 내수로 점차 파급되면서 민간소비와 반도체 이외 부문이 완만하게 회복될 것이라는 판단에 따른 것이다.",
+    "tags": [
+      "내수"
+    ],
+    "source_url": "https://www.kli.re.kr/kliFileDownload?fileName=C09BF4B44D21D41D49258EC8000D0447_1.pdf&fileNameOrg=KLI Insight 2026-03호.pdf&filePath1=jsphome/DATA/pblctList/issue/C09BF4B44D21D41D49258EC8000D0447",
+    "source_page": 11,
+    "warnings": []
+  },
+  {
+    "org": "KLI",
+    "published_at": "2026-12-10",
+    "indicator": "emp_rate",
+    "text": "이 정도의 개선도 반도체 호황에 따른 소득 증가가 내년 중 민간소비와 관련 고용으로 어느 정도 이어진다고 보았기에 나온 수치다.",
+    "tags": [
+      "내수"
+    ],
+    "source_url": "https://www.kli.re.kr/kliFileDownload?fileName=C09BF4B44D21D41D49258EC8000D0447_1.pdf&fileNameOrg=KLI Insight 2026-03호.pdf&filePath1=jsphome/DATA/pblctList/issue/C09BF4B44D21D41D49258EC8000D0447",
+    "source_page": 11,
+    "warnings": [
+      "모델이 댄 쪽번호 12 이(가) 실제 11 쪽과 달라 고쳤다"
+    ]
   }
 ]

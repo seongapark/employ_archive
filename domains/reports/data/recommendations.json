@@ -34568,5 +34568,41 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-08T15:00:54+09:00"
+ },
+ "kli-10326": {
+  "pick": false,
+  "axis": "",
+  "why": "1번과 동일 간행물, 정기 전망",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-10T15:01:11+09:00"
+ },
+ "bok-11067656": {
+  "pick": false,
+  "axis": "",
+  "why": "기업저축·경상수지, 고용 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-10T15:01:11+09:00"
+ },
+ "kiet-is875": {
+  "pick": false,
+  "axis": "",
+  "why": "제조 AI 전환 산업정책 제언",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-10T15:01:11+09:00"
+ },
+ "keis-11375": {
+  "pick": true,
+  "axis": "노동전환",
+  "why": "자동차부품 고용·일자리이동 실측",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-10T15:01:11+09:00"
  }
 }
