@@ -39,6 +39,22 @@
   ]
  },
  {
+  "id": "bok-11067666",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-35호] 국내 AI 공급망: 반도체 집중과 응용 부문의 확대",
+  "authors": [
+   "고용연구팀"
+  ],
+  "published": "2026-12-11",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/e4d4b0cbbe2e4cbebaa22da950d24d70/1/f0018cc74f584b87a10b84cbc93dcbdd.pdf",
+  "matched": []
+ },
+ {
   "id": "kli-10326",
   "org": "kli",
   "board": "kli-brief",

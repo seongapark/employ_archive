@@ -34604,5 +34604,14 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-10T15:01:11+09:00"
+ },
+ "bok-11067666": {
+  "pick": false,
+  "axis": "",
+  "why": "AI 공급망 기업 구조·시총·거래연계 분석, 고용 변수 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-11T15:01:19+09:00"
  }
 }

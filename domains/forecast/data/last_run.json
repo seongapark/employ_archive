@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T10:00:48.710650+09:00",
+  "run_at": "2026-12-11T15:01:20.335780+09:00",
   "collectors": {
     "oecd": {
       "ok": false,
@@ -43,12 +43,12 @@
       "added": 0
     },
     "keis": {
-      "ok": true,
+      "ok": false,
       "fetched": 0,
       "added": 0
     },
     "moef": {
-      "ok": true,
+      "ok": false,
       "fetched": 0,
       "added": 0
     },
@@ -66,11 +66,12 @@
   "conflicts": [],
   "errors": [
     "oecd: ValueError: Economic Outlook 120 의 발표일을 모른다 — oecd.EDITIONS 에 추가할 것",
+    "keis: Timeout: Failed to perform, curl: (28) Failed to connect to www.keis.or.kr:443 after 21260 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+    "moef: DNSError: Failed to perform, curl: (6) Could not resolve host: www.moef.go.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
     "watch: OECD 2026-12-04 회차가 없다 — 기재부 보도참고 「[보도참고] 경제협력개발기구, 12월 경제전망 발표」"
   ],
   "warnings": [
-    "oecd_interim: 봇 차단 0일째(유예 7일) — 봇 차단(Cloudflare 챌린지): https://www.oecd.org/en/topics/sub-issues/economic-outlook.html",
-    "announce: OECD 공지일 못 읽음 — Blocked: 봇 차단(Cloudflare 챌린지): https://www.oecd.org/en/about/news.html"
+    "oecd_interim: 봇 차단 0일째(유예 7일) — 봇 차단(Cloudflare 챌린지): https://www.oecd.org/en/topics/sub-issues/economic-outlook.html"
   ],
   "blocked": {
     "oecd_interim": "2026-12-11"
