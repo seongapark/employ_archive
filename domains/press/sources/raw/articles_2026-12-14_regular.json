@@ -6,43 +6,807 @@
   "2026-12-14",
   "2026-12-15"
  ],
- "collected_at": "2026-12-14 01:36",
+ "collected_at": "2026-12-14 17:30",
  "volume": {
-  "collected": 0,
-  "articles": 0,
-  "press": 0,
-  "queries": 3
+  "collected": 69,
+  "articles": 59,
+  "press": 50,
+  "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29825,
+   "api_total": 29888,
    "fetched": 100,
    "truncated": false,
-   "in_window": 0,
-   "relevant": 0,
-   "new": 0
+   "in_window": 63,
+   "relevant": 63,
+   "new": 52
   },
   {
    "query": "구직급여",
-   "api_total": 95632,
+   "api_total": 95672,
    "fetched": 100,
    "truncated": false,
-   "in_window": 0,
-   "relevant": 0,
-   "new": 0
+   "in_window": 40,
+   "relevant": 33,
+   "new": 9
   },
   {
    "query": "구인배수",
-   "api_total": 2745,
+   "api_total": 2762,
    "fetched": 100,
    "truncated": false,
-   "in_window": 0,
-   "relevant": 0,
+   "in_window": 17,
+   "relevant": 17,
+   "new": 0
+  },
+  {
+   "query": "제조업 고용보험",
+   "api_total": 18879,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 49,
+   "relevant": 48,
+   "new": 4
+  },
+  {
+   "query": "건설업 고용보험",
+   "api_total": 8599,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 42,
+   "relevant": 40,
+   "new": 4
+  },
+  {
+   "query": "비금속광물 고용보험",
+   "api_total": 175,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 18,
+   "relevant": 18,
+   "new": 0
+  },
+  {
+   "query": "전자·통신 고용보험",
+   "api_total": 3751,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 28,
+   "relevant": 28,
+   "new": 0
+  },
+  {
+   "query": "기계장비 고용보험",
+   "api_total": 1918,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 31,
+   "relevant": 31,
+   "new": 0
+  },
+  {
+   "query": "기타운송장비 고용보험",
+   "api_total": 2589,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 28,
+   "relevant": 28,
+   "new": 0
+  },
+  {
+   "query": "29세이하 고용보험",
+   "api_total": 4676,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 62,
+   "relevant": 62,
+   "new": 0
+  },
+  {
+   "query": "30대 고용보험",
+   "api_total": 8115,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 39,
+   "relevant": 39,
    "new": 0
   }
  ],
- "articles": [],
- "excluded": []
+ "articles": [
+  {
+   "title": "근로복지공단, 공공기관 브랜드평판 1위…장애인고용공단 2위",
+   "desc": "근로복지공단은 산재보험과 고용보험 관련 업무를 비롯해 근로자의 복지 증진과 재활 지원 등을... 건설업의 고용 특성을 고려한 사회안전망 구축과 근로환경 개선이 주요 역할이다. 이번 조사에서 평판지수가...",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513654",
+   "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513654",
+   "press": "pinpointnews.co.kr",
+   "pub": "2026-12-14 07:00",
+   "q": "건설업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "조희대 탄핵에 멈춰 선 연말 국회…189건 발 묶여 민생입법 비상",
+   "desc": "완화하는 고용보험법, 내수 침체로 어려움을 겪는 소상공인을 지원하기 위한 소상공인기본법 등이... 상장사 경영권 인수 시 일정 지분 이상을 공개매수하도록 의무화하는 자본시장법 개정안과 제조업의 인공지능(AI)...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004692418?sid=100",
+   "originallink": "https://www.sedaily.com/article/20126161?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-14 07:10",
+   "q": "제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI 시대 청년 일자리 위기...가톨릭교회의 진단은?",
+   "desc": "고용노동부에 따르면, 지난 10월 29세 이하 고용보험 상시가입자는 220만 3천 명으로 한 해 전보다 5만 4천 명 줄었습니다. 이는 2022년 9월부터 50개월 연속 감소한 것으로 역대 최장기 감소세입니다. 취업을 준비하는...",
+   "link": "https://news.cpbc.co.kr/article/1177658?division=NAVER",
+   "originallink": "https://news.cpbc.co.kr/article/1177658?division=NAVER",
+   "press": "news.cpbc.co.kr",
+   "pub": "2026-12-14 08:52",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "국가검진 흉부방사선검사, 내년부턴 50세 이상만…예외대상은?",
+   "desc": "후자는 청소 종사자, 건설업 관련 기능원, 용접원, 도장원, 기계장비 설치·정비원, 제조 단순 종사자 등이... ■실제 업무보다 고용보험 신고 직종이 중요 50세 미만 근로자는 자신의 직종이 고위험 직업군에 해당하는지...",
+   "link": "https://www.k-health.com/news/articleView.html?idxno=102840",
+   "originallink": "https://www.k-health.com/news/articleView.html?idxno=102840",
+   "press": "k-health.com",
+   "pub": "2026-12-14 10:12",
+   "q": "건설업 고용보험, 기계장비 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
+   "desc": "이투데이=세종=서병곤 기자 | 지난달 29세 이하 고용보험 5만2000명 감소…역대 최장 하락세 경신 전체 가입자는 27만8000명 증가…서비스·제조 늘고 건설은 40개월 감소 지난달 전체 고용보험 가입자가 11개월...",
+   "link": "https://www.etoday.co.kr/news/view/2660470",
+   "originallink": "https://www.etoday.co.kr/news/view/2660470",
+   "press": "이투데이",
+   "pub": "2026-12-14 12:00",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 11개월째 20만명대 증가…건설업은 40개월째 감소",
+   "desc": "11월 고용보험 상시가입자가 전년 대비 27만8000명 증가하며 11개월 연속 20만명대 후반 증가세를 이어갔다. 제조업은 4개월 연속 증가했지만 건설업은 40개월째 감소했고 청년층(29세 이하)의 고용 부진도...",
+   "link": "https://n.news.naver.com/mnews/article/008/0005454911?sid=101",
+   "originallink": "https://www.mt.co.kr/economy/2026/12/14/2026121410192151780",
+   "press": "머니투데이",
+   "pub": "2026-12-14 12:00",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "제조업 고용보험 가입자 4개월째 증가…건설업은 40개월째 감소 지속",
+   "desc": "지난달 제조업 고용보험 가입자가 4개월 연속 늘면서 증가폭이 1만 7000명으로 확대됐다. 전체 가입자는 11개월째 20만명 후반대 증가를 이어갔으나, 증가폭은 두 달 연속 줄었다. 건설업은 40개월 연속...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009343443?sid=101",
+   "originallink": "https://www.news1.kr/economy/employment-labor/6385818",
+   "press": "뉴스1",
+   "pub": "2026-12-14 12:00",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
+   "desc": "건설업 고용보험 가입자가 40개월 줄어든 가운데, 감소 폭도 소폭 확대된 것으로 나타났다. 그간 건설업과 더불어 지속적인 감소세를 이어가던 제조업 가입자는 반도체와 조선 업황 호조 등의 영향으로 4개월...",
+   "link": "https://www.newspim.com/news/view/20261214000556",
+   "originallink": "https://www.newspim.com/news/view/20261214000556",
+   "press": "뉴스핌",
+   "pub": "2026-12-14 12:00",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+   "desc": "고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어가고 있지만 29세 이하 청년층만 51개월째 감소하고 있다. 청년층 인구가 줄어든 데다 기업의 경력직 채용 선호와 인공지능(AI) 확산으로 20대에...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014381542?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261214_0003907711",
+   "press": "뉴시스",
+   "pub": "2026-12-14 12:00",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 청년 가입자 51개월째 감소…“AI 확산에 신입이 할 일 줄어”",
+   "desc": "지난달 고용보험 가입자가 1년 전보다 27만8000명 늘었지만 29세 이하 청년층 가입자는 51개월 연속 감소했다. 전체 가입자 증가분의 70%가량은 60세 이상 고령층이 차지했다. 정부는 청년층 고용보험 가입자...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002736704?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10968516?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-14 12:01",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "“AI 확산에 신입 일감 줄어”…청년 고용보험 가입자 5만2000명 감소",
+   "desc": "지난달 29세 이하 고용보험 가입자가 5만2000명 줄어든 가운데 감소분의 절반가량은 실제 고용 감소에 따른 것으로 풀이된다. 고용노동부가 14일 발표한 '2026년 11월 고용행정 통계로 본 노동시장 동향'에...",
+   "link": "https://n.news.naver.com/mnews/article/030/0003496565?sid=100",
+   "originallink": "https://www.etnews.com/20261214000217",
+   "press": "전자신문",
+   "pub": "2026-12-14 12:01",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 기계장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 27.8만명 늘었지만…증가는 서비스업과 고령층 몫",
+   "desc": "지난해 11월보다 늘어난 고용보험 가입자 10명 중 7명은 60세 이상으로, 고령층이 전체 가입자 증가세를 이끈 것으로 나타났다. 고용노동부는 14일 11월 고용행정 통계로 본 노동시장 동향을 발표했다. 11월 말...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003166107?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1726947/?sc=Naver",
+   "press": "dailian.co.kr",
+   "pub": "2026-12-14 12:01",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "제조업 고용 4개월째 증가…청년층은 인구 감소 넘어 수요 위축 우려",
+   "desc": "[사진=고용노동부] 지난달 제조업 고용보험 가입자가 4개월 연속 증가하고 증가 폭도 확대됐다. 반도체와 조선업 업황 호조가 관련 산업의 고용 개선으로 이어진 영향이다. 반면 서비스업은 전체 증가세를...",
+   "link": "https://www.ajunews.com/view/20261214110422738",
+   "originallink": "https://www.ajunews.com/view/20261214110422738",
+   "press": "아주경제",
+   "pub": "2026-12-14 12:02",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "반도체 효과 계속…제조업 고용보험 가입자 4개월째 증가",
+   "desc": "반도체 호황에 힘입어 제조업 고용보험 가입자가 4개월 연속 늘었다. 건설업은 40개월 연속 감소했고 청년층 고용도 51개월째 내리막길을 걷고 있다. 삼성전자 반도체 생산시설. (사진=삼성전자) 고용노동부가...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006424926?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02309126645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub": "2026-12-14 12:03",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 일자리 한파 51개월째…고용 증가 70%는 60대 몫",
+   "desc": "29세 이하 청년 고용보험 상시가입자 수가 4년 3개월 연속 감소했습니다. 고용노동부가 오늘(14일) 내놓은 '2026년 11월 고용행정 통계로 본 노동시장 동향'에 따르면 지난달 고용보험 상시가입자는...",
+   "link": "https://n.news.naver.com/mnews/article/374/0000549194?sid=101",
+   "originallink": "https://biz.sbs.co.kr/article_hub/20000352577?division=NAVER",
+   "press": "biz.sbs.co.kr",
+   "pub": "2026-12-14 12:05",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI 확산에 채용시장 '한파'…청년 고용보험 가입자 51개월째 감소",
+   "desc": "6%↑ 【 청년일보 】 29세 이하 청년층의 고용보험 가입자가 51개월 연속 감소하며 역대 최장 감소 기록을 이어갔다. 청년 인구 감소와 기업의 경력직 선호에 더해 인공지능(AI) 확산으로 저연차 인력의 채용...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231178",
+   "originallink": "https://www.youthdaily.co.kr/news/article.html?no=231178",
+   "press": "청년일보",
+   "pub": "2026-12-14 12:08",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI 확산·경력직 선호에 청년 고용 위축… 29세 이하 고용보험 가입자 5...",
+   "desc": "34세 이하 고용보험 가입자 감소 폭 넉 달째 확대 제조업 가입자 1만7500명 증가… 60세 이상은 2만2000명 늘어 인공지능(AI) 확산과 기업의 경력직 채용 선호 속에 청년층 고용 부진이 장기화하고 있다. 29세...",
+   "link": "https://n.news.naver.com/mnews/article/366/0001211484?sid=102",
+   "originallink": "https://biz.chosun.com/topics/topics_social/2026/12/14/7BEKYYTVCNFJXGYBUQ6YBQX5MM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선일보",
+   "pub": "2026-12-14 12:11",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월 연속 감소...\"경력직 선호·AI 확산 배경\"",
+   "desc": "29세 이하 청년층 고용보험 가입자가 51개월 연속 줄며 역대 최장 감소 기록을 이어갔다. 전체 가입자는 11개월째 25만명 이상 늘었지만, 증가분은 30대 이상에 몰렸고 특히 60세 이상에 집중됐다. 고용노동부가...",
+   "link": "https://theopiniontimes.news/%ec%b2%ad%eb%85%84-%ea%b3%a0%ec%9a%a9%eb%b3%b4%ed%97%98-%ea%b0%80%ec%9e%85%ec%9e%90-51%ea%b0%9c%ec%9b%94-%ec%97%b0%ec%86%8d-%ea%b0%90%ec%86%8c-%ea%b2%bd%eb%a0%a5%ec%a7%81-%ec%84%a0%ed%98%b8-ai/",
+   "originallink": "https://theopiniontimes.news/%ec%b2%ad%eb%85%84-%ea%b3%a0%ec%9a%a9%eb%b3%b4%ed%97%98-%ea%b0%80%ec%9e%85%ec%9e%90-51%ea%b0%9c%ec%9b%94-%ec%97%b0%ec%86%8d-%ea%b0%90%ec%86%8c-%ea%b2%bd%eb%a0%a5%ec%a7%81-%ec%84%a0%ed%98%b8-ai/",
+   "press": "theopiniontimes.news",
+   "pub": "2026-12-14 12:41",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "'고용보험 가입자 늘어도 청년 고용시장은 한파'... 청년 일자리, 51개월...",
+   "desc": "고용보험 가입자는 증가한 가운데 청년 일자리는 51개월 연속 하락하는 등 한파가 지속되고 있는 것으로 나타났다.(사진제공=연합뉴스)  고용보험 가입자 증가세가 지속되고 있지만 고령층 중심으로 고용이...",
+   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926657",
+   "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926657",
+   "press": "chungnamilbo.co.kr",
+   "pub": "2026-12-14 12:44",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "좁아지는 청년 취업문…고용보험 가입자 51개월째 감소",
+   "desc": "2026.10.26 ⓒ연합뉴스 전체 고용보험 가입자가 꾸준히 늘고 있지만 청년층의 고용 한파는 4년 넘게 이어지고 있다. 청년 인구가 줄어드는 데다 기업의 경력직 선호와 인공지능(AI) 확산으로 청년층이 설 자리가...",
+   "link": "https://www.goodnews1.com/news/articleView.html?idxno=467410",
+   "originallink": "https://www.goodnews1.com/news/articleView.html?idxno=467410",
+   "press": "goodnews1.com",
+   "pub": "2026-12-14 13:08",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI확산에…청년 고용보험 가입자 51개월 '최장' 연속 감소",
+   "desc": "고용노동부는 14일 '11월 고용행정 통계로 본 노동시장 동향'을 통해 29세 이하 고용보험 가입자는 219만1000명으로 1년 새 5만 2000명 줄었고, 34세 이하로 범위를 넓혀도 417만 2000명으로 2만명 줄었다고...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000657257?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490140.html",
+   "press": "news.tvchosun.com",
+   "pub": "2026-12-14 13:19",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년층 고용보험 가입자 51개월째 감소…건설업도 40개월 연속 내리막",
+   "desc": "전체 고용보험 가입자가 증가세를 이어가는 가운데 청년층 고용시장의 부진은 장기화하고 있는 것으로 나타났다. 건설업 역시 가입자 감소 폭이 확대되며 고용 한파가 지속됐다. 고용노동부가 14일 발표한...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636056",
+   "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=636056",
+   "press": "cbci.co.kr",
+   "pub": "2026-12-14 13:20",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 일자리 51개월 연속 감소…역대 최장기 한파, AI 확산 및 경력직 선...",
+   "desc": "고용노동부가 14일 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면, 29세 이하 고용보험 가입자는 219만1천여명으로 지난해 같은 기간보다 5만2천명 감소했다. 청년 일자리는 51개월 연속 줄어들면서 역대급...",
+   "link": "https://n.news.naver.com/mnews/article/088/0001045708?sid=101",
+   "originallink": "https://www.imaeil.com/page/view/2026121413105304744",
+   "press": "imaeil.com",
+   "pub": "2026-12-14 13:41",
+   "q": "고용보험 가입자, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 27만8000명 늘었지만…29세 이하 5만2000명 감소",
+   "desc": "지난달 고용보험 가입자가 27만8000명 늘었지만 29세 이하 청년층에서는 5만명 넘게 감소한 것으로 나타났다. 반면 60세 이상 가입자는 19만명 이상 증가하면서 전체 가입자 증가에도 연령별 고용 흐름은...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612141340492353de3f0aa1be_7",
+   "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612141340492353de3f0aa1be_7",
+   "press": "thepowernews.co.kr",
+   "pub": "2026-12-14 13:44",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "제조업 고용 넉 달째 증가…청년은 51개월째 감소",
+   "desc": "반도체와 조선업을 중심으로 제조업 고용보험 가입자가 넉 달 연속 늘었다. 그간 부진했던 자동차 제조업과 정보통신업도 9개월 만에 증가세로 돌아섰다. 반면 29세 이하 청년층의 가입자는 51개월 연속 줄며...",
+   "link": "https://n.news.naver.com/mnews/article/079/0004219913?sid=102",
+   "originallink": "https://www.nocutnews.co.kr/news/6621259?utm_source=naver&utm_medium=article&utm_campaign=20261214134801",
+   "press": "nocutnews.co.kr",
+   "pub": "2026-12-14 13:49",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 28만명 늘었지만…청년층은 51개월째 감소",
+   "desc": "고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어갔지만 29세 이하 청년층은 51개월째 감소했다. 청년 인구 감소에 더해 기업의 경력직 채용 선호와 인공지능(AI) 확산에 따른 신입 인력 수요...",
+   "link": "https://n.news.naver.com/mnews/article/277/0005856007?sid=101",
+   "originallink": "https://view.asiae.co.kr/article/2026121413520998411",
+   "press": "아시아경제",
+   "pub": "2026-12-14 13:52",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월째 감소…역대 최장 기록",
+   "desc": "29세 이하 청년층의 고용보험 가입자가 전년 동월 대비 51개월 연속 감소하며 역대 최장 감소 기록을 이어갔다. 청년 인구 감소뿐 아니라 기업의 경력직 선호와 인공지능(AI) 확산에 따른 신규 고용 수요...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195415?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2320596",
+   "press": "daejonilbo.com",
+   "pub": "2026-12-14 13:55",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "반도체·조선이 이끈 제조업 고용 회복…청년·건설업은 여전히 한파",
+   "desc": "제조업 고용보험 가입자가 4개월 연속 증가하고 증가폭도 확대된 가운데 자동차 제조업도 9개월 만에 증가세로 돌아섰다. 반면 청년층 고용보험 가입자는 5만명 넘게 줄었고 건설업은 40개월 연속 감소하는...",
+   "link": "https://www.metroseoul.co.kr/article/20261214500632",
+   "originallink": "https://www.metroseoul.co.kr/article/20261214500632",
+   "press": "metroseoul.co.kr",
+   "pub": "2026-12-14 13:56",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI에 밀리고 경력직에 치이고…청년 일자리의 위기",
+   "desc": "14일 고용노동부가 발표한 ‘11월 고용행정 통계로 본 노동시장 동향’에 따르면 지난달 29세 이하 고용보험 가입자는 219만1000명으로 전년 동월보다 5만2000명 감소했다. 51개월 연속 감소로 역대 최장 기록이다....",
+   "link": "https://n.news.naver.com/mnews/article/050/0000114507?sid=101",
+   "originallink": "https://magazine.hankyung.com/business/article/202612148437b",
+   "press": "한국경제",
+   "pub": "2026-12-14 14:02",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
+   "desc": "▲ 자료화면 29세 이하 청년층 고용보험 가입자가 전년 같은 달 대비 51개월 연속 감소하며 역대 최장 감소 기록을 이어갔습니다. 청년 인구 감소뿐 아니라 기업의 경력직 선호와 인공지능(AI) 확산으로 청년층에...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001410378?sid=101",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891883&plink=ORI&cooper=NAVER",
+   "press": "news.sbs.co.kr",
+   "pub": "2026-12-14 14:09",
+   "q": "고용보험 가입자, 고용보험 가입자, 구직급여, 구직급여, 제조업 고용보험, 제조업 고용보험, 건설업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 29세이하 고용보험, 30대 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "구직자 100명당 일자리 46개…구직급여 지급액 8598억원",
+   "desc": "구직급여를 받은 인원은 전년과 비슷했지만 지급액은 8.6% 늘어 8500억원을 넘어섰다. 고용노동부는 14일 발표한 '2026년 11월 고용행정 통계로 본 노동시장 동향'에서 지난달 고용24에 등록된 신규 구인인원이...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612141342253993de3f0aa1be_7",
+   "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612141342253993de3f0aa1be_7",
+   "press": "thepowernews.co.kr",
+   "pub": "2026-12-14 14:12",
+   "q": "구직급여, 구인배수",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 52개월째 ↓…AI확산 영향",
+   "desc": "노동부, 11월 고용행정 통계로 본 노동시장 동향 발표 청년층 고용보험 가입자가 51개월 연속 감소했다. 청년층 인구 감수에 기업의 경력직 채용 선호와 인공지능(AI) 확산으로 20대에 대한 고용 수요 자체가...",
+   "link": "https://n.news.naver.com/mnews/article/629/0000561434?sid=102",
+   "originallink": "https://news.tf.co.kr/read/life/2400745.htm",
+   "press": "news.tf.co.kr",
+   "pub": "2026-12-14 14:13",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "경력직 선호·AI 영향으로 청년 고용보험 가입자 계속 줄어",
+   "desc": "(사진=연합뉴스) 29세 이하 청년층 고용보험 가입자가 전년 같은달 대비 51개월 연속 감소하고 있다. 청년 인구 감소뿐 아니라 기업의 경력직 선호와 인공지능(AI) 확산으로 청년층에 대한 고용 수요 자체가 줄고...",
+   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126738",
+   "originallink": "https://www.delighti.co.kr/news/articleView.html?idxno=126738",
+   "press": "delighti.co.kr",
+   "pub": "2026-12-14 14:20",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "11월 고용보험 가입자 청년층만 줄어... 51개월 연속 감소",
+   "desc": "연령대별 고용보험 가입자 통계에서 청년층만 51개월째 감소하고 있어 심각한 청년 실업 문제를 보여주고 있다.고용노동부가 14일 발표한 '2026년 11월 고용행정 통계로 본 노동시장 동향'에 따르면 지난달...",
+   "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102762",
+   "originallink": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102762",
+   "press": "weeklytrade.co.kr",
+   "pub": "2026-12-14 14:20",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[그래픽] 제조업 고용보험 가입자 넉 달째 증가…청년층 51개월째↓",
+   "desc": "14일 고용노동부에 따르면 지난달 고용보험 상시가입자는 1593만4000명으로 1년 전보다 27만8000명(1.8%) 늘었다. 반도체·조선업 호조에 제조업 가입자는 1만7500명 증가해 4개월 연속 늘었고, 증가 폭도 매달...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014381872?sid=101",
+   "originallink": "https://www.newsis.com/view/NISI20261214_0002318666",
+   "press": "뉴시스",
+   "pub": "2026-12-14 14:29",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월째 감소 ‘역대 최장’…경력직 선호·AI 영...",
+   "desc": "29세 이하 청년층 고용보험 가입자가 51개월 연속 줄어들며 역대 최장 감소 기록을 이어갔다. 청년 인구 감소에 더해 기업의 경력직 선호와 인공지능(AI) 확산으로 저연차 인력에 대한 고용 수요가 줄고 있다는 게...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000136540?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261214580224",
+   "press": "kyeonggi.com",
+   "pub": "2026-12-14 14:30",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "\"고용시장 20대 인력 수요 감소\"…29세 이하 고용보험 51개월 연속 감소",
+   "desc": "29세 이하 청년층 고용보험 가입자 수가 51개월 연속 감소했다. 감소분의 50~60%가량이 청년층 인구 감소 영향으로 당분간 감소세가 지속될 것으로 예상되는 가운데, 노동당국은 경력직 채용, 인공지능(AI) 확산...",
+   "link": "https://n.news.naver.com/mnews/article/014/0005618822?sid=101",
+   "originallink": "https://www.fnnews.com/news/202612141410235494",
+   "press": "파이낸셜뉴스",
+   "pub": "2026-12-14 14:34",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월 연속 감소‥경력직 선호·AI 영향",
+   "desc": "29세 이하 청년층 고용보험 가입자가 51개월 연속 줄며 역대 최장기 감소 기록을 보였습니다. 고용노동부가 오늘 발표한 '2026년 11월 고용 행정 통계로 본 노동시장 동향'에 따르면, 지난달 말 기준 29세 이하...",
+   "link": "https://n.news.naver.com/mnews/article/214/0001541976?sid=102",
+   "originallink": "https://imnews.imbc.com/news/2026/society/article/10000387_36918.html",
+   "press": "imnews.imbc.com",
+   "pub": "2026-12-14 14:40",
+   "q": "고용보험 가입자, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "29세 이하 고용보험 가입자 51개월째 감소",
+   "desc": "29세 이하 고용보험 가입자가 51개월 연속 줄어 역대 최장 감소세를 이어갔다. 지난달 전체 고용보험 상시가입자는 1년 전보다 27만8000명 늘었지만, 29세 이하는 연령대별로 유일하게 감소했다. 고용노동부가...",
+   "link": "https://www.kbmaeil.com/article/20261214500430",
+   "originallink": "https://www.kbmaeil.com/article/20261214500430",
+   "press": "kbmaeil.com",
+   "pub": "2026-12-14 14:56",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "AI 전환기 '고용의 민낯'…청년만 비켜간 '일자리'",
+   "desc": "고용노동부가 14일 발표한 '2026년 11월 고용행정 통계로 본 노동시장 동향'에 따르면 지난달 고용보험 상시가입자는 1593만4000명으로 1년 전보다 27만8000명 늘어 11개월 연속 20만명대 후반 증가세를 이어갔습니다. 2026년...",
+   "link": "http://www.newstomato.com/ReadNews.aspx?no=1324070&inflow=N",
+   "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1324070&inflow=N",
+   "press": "뉴스토마토",
+   "pub": "2026-12-14 15:12",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년층 고용 찬바람...29세 이하 고용보험 가입자, 51개월째 내리막",
+   "desc": "29세 이하 청년층 고용보험 가입자가 51개월 연속 감소하며 역대 최장 감소를 기록했다. 청년 인구 감소뿐 아니라 기업의 경력직 선호와 인공지능(AI) 확산으로 청년층에 대한 고용 수요 자체가 줄고 있다는...",
+   "link": "https://n.news.naver.com/mnews/article/009/0005777563?sid=102",
+   "originallink": "https://www.mk.co.kr/article/12233650",
+   "press": "매일경제",
+   "pub": "2026-12-14 15:27",
+   "q": "고용보험 가입자, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "인공지능(AI) 확산, 청년 고용보험 수요에도 영향",
+   "desc": "고용노동부가 이날 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 가입자는 219만1천명으로 작년 11월보다 5만2천명 감소했다. 이는 51개월 연속 감소한 수치로, 역대 최장기 감소세다....",
+   "link": "https://n.news.naver.com/mnews/article/001/0016498072?sid=102",
+   "originallink": "https://www.yna.co.kr/view/PYH20261214139800013?input=1196m",
+   "press": "연합뉴스",
+   "pub": "2026-12-14 15:36",
+   "q": "고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용과 인공지능(AI)의 관계는?",
+   "desc": "고용노동부가 이날 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 가입자는 219만1천명으로 작년 11월보다 5만2천명 감소했다. 이는 51개월 연속 감소한 수치로, 역대 최장기...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016498084?sid=102",
+   "originallink": "https://www.yna.co.kr/view/PYH20261214140700013?input=1196m",
+   "press": "연합뉴스",
+   "pub": "2026-12-14 15:36",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용 한파 51개월째…60대 일자리만 는다",
+   "desc": "이정민 기자, 청년층 고용보험 가입자 수가 또 떨어졌다고요? [기자] 네, 고용노동부에 따르면 지난달 29세 이하 고용보험 상시가입자는 1년 전보다 5만2천명(-2.3%) 줄어든 219만1천명으로 집계됐습니다. 51개월 연속...",
+   "link": "https://n.news.naver.com/mnews/article/374/0000549258?sid=101",
+   "originallink": "https://biz.sbs.co.kr/article_hub/20000352640?division=NAVER",
+   "press": "biz.sbs.co.kr",
+   "pub": "2026-12-14 15:38",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "인공지능(AI) 확산, 청년 고용에도 영향",
+   "desc": "고용노동부가 이날 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 가입자는 219만1천명으로 작년 11월보다 5만2천명 감소했다. 이는 51개월 연속 감소한 수치로, 역대 최장기 감소세다....",
+   "link": "https://n.news.naver.com/mnews/article/001/0016498117?sid=102",
+   "originallink": "https://www.yna.co.kr/view/PYH20261214143400013?input=1196m",
+   "press": "연합뉴스",
+   "pub": "2026-12-14 15:45",
+   "q": "고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "51개월 연속 감소한 청년 고용보험 가입자",
+   "desc": "고용노동부가 이날 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 가입자는 219만1천명으로 작년 11월보다 5만2천명 감소했다. 이는 51개월 연속 감소한 수치로, 역대 최장기...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016498160?sid=102",
+   "originallink": "https://www.yna.co.kr/view/PYH20261214147500013?input=1196m",
+   "press": "연합뉴스",
+   "pub": "2026-12-14 15:57",
+   "q": "고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월 연속 감소",
+   "desc": "고용노동부가 이날 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 가입자는 219만1천명으로 작년 11월보다 5만2천명 감소했다. 이는 51개월 연속 감소한 수치로, 역대 최장기...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016498162?sid=102",
+   "originallink": "https://www.yna.co.kr/view/PYH20261214147600013?input=1196m",
+   "press": "연합뉴스",
+   "pub": "2026-12-14 15:57",
+   "q": "고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 고용보험 가입자, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 27만8000명 증가…청년층은 51개월 연속 감소",
+   "desc": "국내 고용보험 가입자가 증가세를 이어가고 있지만 고령층에 증가분이 집중되는 가운데 청년층 가입자는 4년 넘게 감소세를 지속하고 있는 것으로 나타났다. 고용노동부가 14일 발표한 '11월 고용행정 통계로 본...",
+   "link": "https://www.job-post.co.kr/news/articleView.html?idxno=245137",
+   "originallink": "https://www.job-post.co.kr/news/articleView.html?idxno=245137",
+   "press": "job-post.co.kr",
+   "pub": "2026-12-14 16:14",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "반도체·조선 호조에 제고업 고용 증가 폭↑…청년층 고용은 위축",
+   "desc": "인구 감소에 AI 도입 확산·경력직 고용 등 노동시장 변화 겹쳐…29세 이하 고용보험 가입자 5만 2천 명↓ 반도체와 조선 등 한국 주력 산업의 업황 호조에 힘입어 제조업 고용보험 가입자 증가 폭이 확대됐다. 그러나...",
+   "link": "https://kidd.co.kr/news/248479",
+   "originallink": "https://kidd.co.kr/news/248479",
+   "press": "kidd.co.kr",
+   "pub": "2026-12-14 16:36",
+   "q": "고용보험 가입자, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "29살 이하 청년 고용보험 가입 51달째 감소…노동부 “AI 확산 영향”",
+   "desc": "29살 이하 청년층 고용보험 가입자가 지난해 같은 달 대비 51개월째 연속 줄었다. 역대 가장 긴 감소 기록이다. 노동부는 청년 인구 감소에 더해 경력직 선호와 인공지능 확산이 청년층 고용 수요를 낮추고 있다고...",
+   "link": "https://n.news.naver.com/mnews/article/028/0002836789?sid=102",
+   "originallink": "https://www.hani.co.kr/arti/society/labor/1291929.html",
+   "press": "한겨레",
+   "pub": "2026-12-14 16:38",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "10월 중 영동지역 실물경제 ‘생산과 고용의 개선세 지속’",
+   "desc": "제조업 설비투자 기업경기짓수(BSI)는 전월대비 상승(+1p)했으나 산업기계 수입액은 전년동월대비 하락(-63.... 2%)했다. 고용보험 피보험자는 서비스업(+2.4%)을 중심으로 전년동월대비 증가(+1.3%)했다.",
+   "link": "https://n.news.naver.com/mnews/article/087/0001237786?sid=102",
+   "originallink": "https://www.kwnews.co.kr/article/20261214501334",
+   "press": "kwnews.co.kr",
+   "pub": "2026-12-14 16:48",
+   "q": "제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월째 감소…노동부 \"AI 확산에 주니어 일자리...",
+   "desc": "고용보험 가입자 수가 전체적으로는 늘었지만 29세 이하 청년층 가입자는 4년 넘게 줄고 있는 것으로 나타났다. 정부는 인구 감소와 함께 인공지능(AI) 확산에 따른 신입 채용 감소를 원인으로 꼽았다....",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889228",
+   "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=889228",
+   "press": "gokorea.kr",
+   "pub": "2026-12-14 16:52",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "월 500만 원 받아도 안심 못 한다…직장인들이 가장 무서워 하는 것",
+   "desc": "실업급여 가운데 구직급여를 받으려면 고용보험 가입 기간과 퇴직 사유, 재취업 활동 등 일정한 요건을 충족해야 한다. 경영상의 이유로 권고사직이나 희망퇴직을 한 근로자도 구체적인 퇴직 경위와 관련 요건에 따라...",
+   "link": "https://www.wikitree.co.kr/articles/1183130",
+   "originallink": "https://www.wikitree.co.kr/articles/1183130",
+   "press": "wikitree.co.kr",
+   "pub": "2026-12-14 17:00",
+   "q": "구직급여, 제조업 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자 27만8000명 늘었지만…증가분 70%는 60세 이상",
+   "desc": "[사진=연합뉴스] [뉴스투데이=장지우 기자] 고용보험 가입자가 11월에도 27만8000명 늘며 11개월 연속 20만 명대 후반의 증가세를 이어갔다. 제조업은 4개월 연속 증가하며 회복 흐름을 보였지만 건설업은...",
+   "link": "https://www.news2day.co.kr/article/20261214500195",
+   "originallink": "https://www.news2day.co.kr/article/20261214500195",
+   "press": "news2day.co.kr",
+   "pub": "2026-12-14 17:02",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "29세 이하 고용보험, 3년 만에 25만명 줄어",
+   "desc": "29세 이하 고용보험 가입자가 3년 만에 10% 넘게 줄며 51개월 연속 감소세를 이어갔다. 고용노동부가 14일 발표한 ‘2026년 11월 고용행정 통계로 본 노동시장 동향’에 따르면 지난달 말 기준 29세 이하...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004692666?sid=102",
+   "originallink": "https://www.sedaily.com/article/20126508?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-14 17:04",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[사설] 고용보험에서 청년 고용 위기 읽힌다",
+   "desc": "14일 발표분에서 올해 11월 고용보험 가입자가 27만8000명 증가한 것은 그런 의미로 해석할 수 있다. 올해 4월부터 이어진 월별 20만 명 후반대(26만~28만 명) 증가세와 비교하면 평균적인 흐름에 해당한다. 일정한 증가 폭을...",
+   "link": "https://www.joongdo.co.kr/web/view.php?key=20261214010004806",
+   "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261214010004806",
+   "press": "joongdo.co.kr",
+   "pub": "2026-12-14 17:04",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "천안·아산 수출 호조 속 사업장·고용도 회복세",
+   "desc": "제조업(-1.6%), 도매 및 소매업(-3.3%), 숙박 및 음식점업(-0.5%)도 감소했다. 아산 역시 건설업(-3.1... 지난 10월 천안의 고용보험 피보험자 수는 19만 7223명으로 전년 동월 대비 3.4% 증가했다. 아산도 12만 1170명에서...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195448?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2320597",
+   "press": "daejonilbo.com",
+   "pub": "2026-12-14 17:09",
+   "q": "제조업 고용보험, 건설업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "반도체·조선이 끌고 구인도 늘었다…제조업 고용 4개월째 '플러스'",
+   "desc": "고용보험 가입자가 4개월 연속 늘었고, 기업들의 구인 수요도 1년 전보다 20% 넘게 뛰었다. 노동부가 14일 내놓은 '11월 고용 행정 통계로 본 노동시장 동향'을 보면, 지난달 제조업 고용보험 가입자는 386만 4...",
+   "link": "https://www.m-economynews.com/news/article.html?no=74395",
+   "originallink": "https://www.m-economynews.com/news/article.html?no=74395",
+   "press": "m-economynews.com",
+   "pub": "2026-12-14 17:10",
+   "q": "고용보험 가입자, 구직급여, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "고용보험 가입자, 청년만 51개월째↓···건설업 40개월째↓",
+   "desc": "고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어가고 있지만 29세 이하 청년층만 51개월째 감소하고 있다. 건설업 가입자 수도 40개월 연속 감소 중이다. 고용노동부가 14일 발표한 '2026년 11월...",
+   "link": "https://www.koscaj.com/news/articleView.html?idxno=327992",
+   "originallink": "https://www.koscaj.com/news/articleView.html?idxno=327992",
+   "press": "대한전문건설신문",
+   "pub": "2026-12-14 17:28",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  }
+ ],
+ "excluded": [
+  {
+   "title": "[궁금한 건설세무 Q&A] (35) 건설업 고용·산재 보수총액신고와 확정정산",
+   "desc": "건설업 고용·산재보험은 왜 매달 고지되지 않나요? A. 개산보험료를 먼저 내고 1년 뒤 확정정산하는 구조이기 때문입니다. 건설업은 다른 업종과 달리 1년간 개산보험료를 납부하고, 1년 뒤 실제 발생한 인건비에 따라...",
+   "link": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53238",
+   "originallink": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53238",
+   "press": "kmecnews.co.kr",
+   "pub": "2026-12-14 05:36",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[월드 투데이] 1,200만 졸업생 시대 중국의 그늘 \"명문대 나와도 일자리...",
+   "desc": "근무환경과 급여, 기숙사 상태, 구내식당 수준 등을 분석한 뒤 이를 온라인에 공유하기 시작했다. 그러자 예상을 뛰어넘는 반응이 이어졌다. 대학 졸업자들까지 공장 일자리를 문의해왔고, 결국 두 사람은 구직자와 제조업...",
+   "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196237",
+   "originallink": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196237",
+   "press": "wikileaks-kr.org",
+   "pub": "2026-12-14 06:32",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "픽시프트·자식품안에, 방문간호 교육·인력 매칭 업무협약 체결",
+   "desc": "올해 1~9월 재가급여 공단부담금 8조 5183억 원 중 방문간호 비중도 0.7%에 그치고 있다. 서울 도봉구 소재... 픽시프트는 지난 7월 정식 출시 이후 구직 등록 간호사 6,000명을 넘어섰으며 최근 ‘2026 여성벤처...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612110174",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612110174",
+   "press": "sentv.co.kr",
+   "pub": "2026-12-14 09:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내가 희망퇴직의 대상이 된다면 [신철호의 실전 인생2막]",
+   "desc": "생애경력설계와 구직 전략을 세울 수 있다. 가까운 고용복지플러스센터나 지자체 일자리센터를 방문하면 우리 지역에서 내 나이와 경력으로 갈 수 있는 일자리가 어떤 것이 있고 급여가 어느 정도인지를 들을 수 있다....",
+   "link": "https://n.news.naver.com/mnews/article/009/0005777321?sid=102",
+   "originallink": "https://www.mk.co.kr/article/12233345",
+   "press": "매일경제",
+   "pub": "2026-12-14 09:27",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[生기업TALK] KB금융, 청년·취약계층에 미래의 희망 불어넣어 상생의 생...",
+   "desc": "건강보험급여채권 기반 의료기관 팩토링 사업화(KB국민카드 X 라젠카에이아이), 담보신탁 AI 에이전트... 청년 분야에서는 'KB굿잡 취업박람회'를 통해 청년 구직자와 우수 중소기업을 연결하며 청년 일자리 창출에...",
+   "link": "http://www.sisacast.kr/news/articleView.html?idxno=102580",
+   "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=102580",
+   "press": "sisacast.kr",
+   "pub": "2026-12-14 10:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 최저임금 월 223만원 월급 올라도 연금·보험료 부담",
+   "desc": "▶출산 지원 2000만원·첫 취업 청년 구직수당 月65만원=출산·양육 지원은 기존 첫만남이용권·부모급여·아동수당을 개편한다. 내년 7월 시행할 아이맞이지원금은 출생 순위와 지역에 따라 1000만~2000만원을 출생 후...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002736617?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10968596?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-14 11:14",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[경제소식] KB금융, 스타트업 혁신 기술 금융 현장에 접목",
+   "desc": "KB국민카드는 라젠카에이아이와 건강보험급여채권을 기반으로 한 의료기관 팩토링 사업화를 추진했다.... 실제 구직 과정에 활용할 수 있는 교육도 이뤄졌다. 장경국 PTKOREA 강사가 취업 및 면접 특강을 맡아 구직...",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124071",
+   "originallink": "http://www.4th.kr/news/articleView.html?idxno=2124071",
+   "press": "4th.kr",
+   "pub": "2026-12-14 11:20",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "불가리아 코즐로두이 원전 공급망 진출 경로와 현지 투자 여건",
+   "desc": "신규 고용 인력 사회보험료 12~24개월 환급, 훈련비 25~45% 지원(최대 300만 유로), 국·공유지 비경쟁 매입... 현장 시공에 참여하려면 건설업 등록도 거쳐야 한다. 불가리아에서 1~5등급 건축물을 시공하거나 개별...",
+   "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=100&CONTENTS_NO=1&bbsGbn=322&bbsSn=322&pNttSn=245398",
+   "originallink": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=100&CONTENTS_NO=1&bbsGbn=322&bbsSn=322&pNttSn=245398",
+   "press": "dream.kotra.or.kr",
+   "pub": "2026-12-14 14:40",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[마포나루의 아침] 선진국 클럽 30년, 이제는 '다음 30년'을 묻는다",
+   "desc": "제조업과 혁신의 성과가 경제 전반의 생산성으로 번지지 못하고 있다는 뜻이다. OECD는 한국 중소기업의... 네거티브 규제로의 전환, 정규직 고용보호와 사회보험 가입 격차를 줄이는 노동시장 개혁, 규모가 아니라...",
+   "link": "https://www.g-enews.com/view.php?ud=2026121414452049527fa31d75c_1",
+   "originallink": "https://www.g-enews.com/view.php?ud=2026121414452049527fa31d75c_1",
+   "press": "g-enews.com",
+   "pub": "2026-12-14 14:50",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "충북경제, 반도체가 '생산' 이끌고 의약품·식품이 '일자리' 늘렸다",
+   "desc": "고용과 급여 기반을 넓혔다\"고 분석했다. 전국과의 소득 격차는 줄고 있다. 충북의 1인당... 아니라 구직자와 이직자의 취업 지원에도 힘을 실어야 한다\"고 짚었다. 그럼에도 충북 제조업 고용은 전국보다 양호했다....",
+   "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
+   "originallink": "https://www.dynews.co.kr/news/articleView.html?idxno=878431",
+   "press": "dynews.co.kr",
+   "pub": "2026-12-14 15:14",
+   "q": "구직급여",
+   "rel": false
+  }
+ ]
 }

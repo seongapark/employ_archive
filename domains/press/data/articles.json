@@ -14338,5 +14338,1220 @@
     ]
    }
   ]
+ },
+ "2026-12-14": {
+  "regular": [
+   {
+    "title": "근로복지공단, 공공기관 브랜드평판 1위…장애인고용공단 2위",
+    "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513654",
+    "press": "pinpointnews.co.kr",
+    "pub": "2026-12-14 07:00",
+    "cites": false,
+    "judged": true,
+    "why": "공공기관 브랜드평판 조사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "공공기관",
+     "근로복지공단",
+     "브랜드평판",
+     "장애인고용공단"
+    ]
+   },
+   {
+    "title": "조희대 탄핵에 멈춰 선 연말 국회…189건 발 묶여 민생입법 비상",
+    "url": "https://www.sedaily.com/article/20126161?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-14 07:10",
+    "cites": false,
+    "judged": true,
+    "why": "국회 민생입법 지연 보도",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "국회",
+     "멈춰",
+     "묶여",
+     "민생입법",
+     "연말",
+     "조희대",
+     "탄핵"
+    ]
+   },
+   {
+    "title": "AI 시대 청년 일자리 위기...가톨릭교회의 진단은?",
+    "url": "https://news.cpbc.co.kr/article/1177658?division=NAVER",
+    "press": "news.cpbc.co.kr",
+    "pub": "2026-12-14 08:52",
+    "cites": false,
+    "judged": true,
+    "why": "10월 수치 인용한 교회 진단",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "AI",
+     "가톨릭교회",
+     "시대",
+     "위기",
+     "진단"
+    ]
+   },
+   {
+    "title": "국가검진 흉부방사선검사, 내년부턴 50세 이상만…예외대상은?",
+    "url": "https://www.k-health.com/news/articleView.html?idxno=102840",
+    "press": "k-health.com",
+    "pub": "2026-12-14 10:12",
+    "cites": false,
+    "judged": true,
+    "why": "국가건강검진 제도 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "국가검진",
+     "내년부턴",
+     "예외대상",
+     "흉부방사선검사"
+    ]
+   },
+   {
+    "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
+    "url": "https://www.etoday.co.kr/news/view/2660470",
+    "press": "이투데이",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "11월 27만8천명 증가·청년 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "빙하기",
+     "선호",
+     "청년고용",
+     "확산"
+    ]
+   },
+   {
+    "title": "고용보험 가입자 11개월째 20만명대 증가…건설업은 40개월째 감소",
+    "url": "https://www.mt.co.kr/economy/2026/12/14/2026121410192151780",
+    "press": "머니투데이",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "11월 27만8천명 증가 전함",
+    "hits": [
+     "산업:건설업",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "제조업 고용보험 가입자 4개월째 증가…건설업은 40개월째 감소 지속",
+    "url": "https://www.news1.kr/economy/employment-labor/6385818",
+    "press": "뉴스1",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 1만7천명 증가 전함",
+    "hits": [
+     "산업:건설업",
+     "산업:제조업",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
+    "url": "https://www.newspim.com/news/view/20261214000556",
+    "press": "뉴스핌",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "건설업 감소·제조업 증가 전함",
+    "hits": [
+     "산업:건설업",
+     "산업:제조업",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+    "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+    "press": "뉴시스",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "11월 가입자 증감 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "채용",
+     "확산"
+    ]
+   },
+   {
+    "title": "고용보험 청년 가입자 51개월째 감소…“AI 확산에 신입이 할 일 줄어”",
+    "url": "https://biz.heraldcorp.com/article/10968516?ref=naver",
+    "press": "헤럴드경제",
+    "pub": "2026-12-14 12:01",
+    "cites": true,
+    "judged": true,
+    "why": "27만8천명 증가·60세이상 70%",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "신입",
+     "확산"
+    ]
+   },
+   {
+    "title": "“AI 확산에 신입 일감 줄어”…청년 고용보험 가입자 5만2000명 감소",
+    "url": "https://www.etnews.com/20261214000217",
+    "press": "전자신문",
+    "pub": "2026-12-14 12:01",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 보도자료 직접 인용",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "신입",
+     "일감",
+     "확산"
+    ]
+   },
+   {
+    "title": "고용보험 가입자 27.8만명 늘었지만…증가는 서비스업과 고령층 몫",
+    "url": "https://www.dailian.co.kr/news/view/1726947/?sc=Naver",
+    "press": "dailian.co.kr",
+    "pub": "2026-12-14 12:01",
+    "cites": true,
+    "judged": true,
+    "why": "27.8만명 증가·고령층 몫",
+    "hits": [
+     "연령:고령",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "고령층"
+    ]
+   },
+   {
+    "title": "제조업 고용 4개월째 증가…청년층은 인구 감소 넘어 수요 위축 우려",
+    "url": "https://www.ajunews.com/view/20261214110422738",
+    "press": "아주경제",
+    "pub": "2026-12-14 12:02",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 4개월 증가 전함",
+    "hits": [
+     "산업:제조업",
+     "연령:청년"
+    ],
+    "tone": [
+     "위축"
+    ],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "수요",
+     "우려"
+    ]
+   },
+   {
+    "title": "반도체 효과 계속…제조업 고용보험 가입자 4개월째 증가",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02309126645678520&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "press": "이데일리",
+    "pub": "2026-12-14 12:03",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 4개월째 증가 전함",
+    "hits": [
+     "산업:반도체(전자·통신)",
+     "산업:제조업",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "청년 일자리 한파 51개월째…고용 증가 70%는 60대 몫",
+    "url": "https://biz.sbs.co.kr/article_hub/20000352577?division=NAVER",
+    "press": "biz.sbs.co.kr",
+    "pub": "2026-12-14 12:05",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 보도자료 인용",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "AI 확산에 채용시장 '한파'…청년 고용보험 가입자 51개월째 감소",
+    "url": "https://www.youthdaily.co.kr/news/article.html?no=231178",
+    "press": "청년일보",
+    "pub": "2026-12-14 12:08",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "채용시장",
+     "확산"
+    ]
+   },
+   {
+    "title": "AI 확산·경력직 선호에 청년 고용 위축… 29세 이하 고용보험 가입자 5...",
+    "url": "https://biz.chosun.com/topics/topics_social/2026/12/14/7BEKYYTVCNFJXGYBUQ6YBQX5MM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "press": "조선일보",
+    "pub": "2026-12-14 12:11",
+    "cites": true,
+    "judged": true,
+    "why": "제조업·60세이상 증감 전함",
+    "hits": [
+     "연령:29세이하",
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [
+     "위축"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "선호",
+     "확산"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월 연속 감소...\"경력직 선호·AI 확산 배경\"",
+    "url": "https://theopiniontimes.news/%ec%b2%ad%eb%85%84-%ea%b3%a0%ec%9a%a9%eb%b3%b4%ed%97%98-%ea%b0%80%ec%9e%85%ec%9e%90-51%ea%b0%9c%ec%9b%94-%ec%97%b0%ec%86%8d-%ea%b0%90%ec%86%8c-%ea%b2%bd%eb%a0%a5%ec%a7%81-%ec%84%a0%ed%98%b8-ai/",
+    "press": "theopiniontimes.news",
+    "pub": "2026-12-14 12:41",
+    "cites": true,
+    "judged": true,
+    "why": "전체 증가·60세이상 집중 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "배경",
+     "선호",
+     "확산"
+    ]
+   },
+   {
+    "title": "'고용보험 가입자 늘어도 청년 고용시장은 한파'... 청년 일자리, 51개월...",
+    "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926657",
+    "press": "chungnamilbo.co.kr",
+    "pub": "2026-12-14 12:44",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 증가·청년 51개월 감소",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "좁아지는 청년 취업문…고용보험 가입자 51개월째 감소",
+    "url": "https://www.goodnews1.com/news/articleView.html?idxno=467410",
+    "press": "goodnews1.com",
+    "pub": "2026-12-14 13:08",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 증가·청년 51개월 감소",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "취업문"
+    ]
+   },
+   {
+    "title": "AI확산에…청년 고용보험 가입자 51개월 '최장' 연속 감소",
+    "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/14/2026121490140.html",
+    "press": "news.tvchosun.com",
+    "pub": "2026-12-14 13:19",
+    "cites": true,
+    "judged": true,
+    "why": "11월 청년 가입자 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "최장",
+     "확산"
+    ]
+   },
+   {
+    "title": "청년층 고용보험 가입자 51개월째 감소…건설업도 40개월 연속 내리막",
+    "url": "https://www.cbci.co.kr/news/articleView.html?idxno=636056",
+    "press": "cbci.co.kr",
+    "pub": "2026-12-14 13:20",
+    "cites": true,
+    "judged": true,
+    "why": "청년·건설업 가입자 감소 전함",
+    "hits": [
+     "산업:건설업",
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "내리막"
+    ]
+   },
+   {
+    "title": "청년 일자리 51개월 연속 감소…역대 최장기 한파, AI 확산 및 경력직 선...",
+    "url": "https://www.imaeil.com/page/view/2026121413105304744",
+    "press": "imaeil.com",
+    "pub": "2026-12-14 13:41",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "역대",
+     "최장기",
+     "확산"
+    ]
+   },
+   {
+    "title": "고용보험 가입자 27만8000명 늘었지만…29세 이하 5만2000명 감소",
+    "url": "https://www.thepowernews.co.kr/view.php?ud=202612141340492353de3f0aa1be_7",
+    "press": "thepowernews.co.kr",
+    "pub": "2026-12-14 13:44",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 27만8천 증가·청년 감소",
+    "hits": [
+     "연령:29세이하",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "제조업 고용 넉 달째 증가…청년은 51개월째 감소",
+    "url": "https://www.nocutnews.co.kr/news/6621259?utm_source=naver&utm_medium=article&utm_campaign=20261214134801",
+    "press": "nocutnews.co.kr",
+    "pub": "2026-12-14 13:49",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 증가·청년 감소 전함",
+    "hits": [
+     "산업:제조업",
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "고용보험 가입자 28만명 늘었지만…청년층은 51개월째 감소",
+    "url": "https://view.asiae.co.kr/article/2026121413520998411",
+    "press": "아시아경제",
+    "pub": "2026-12-14 13:52",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 28만 증가·청년 감소",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월째 감소…역대 최장 기록",
+    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2320596",
+    "press": "daejonilbo.com",
+    "pub": "2026-12-14 13:55",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "역대",
+     "최장"
+    ]
+   },
+   {
+    "title": "반도체·조선이 이끈 제조업 고용 회복…청년·건설업은 여전히 한파",
+    "url": "https://www.metroseoul.co.kr/article/20261214500632",
+    "press": "metroseoul.co.kr",
+    "pub": "2026-12-14 13:56",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 증가·건설업 감소 전함",
+    "hits": [
+     "산업:건설업",
+     "산업:반도체(전자·통신)",
+     "산업:제조업",
+     "산업:조선(기타운송장비)",
+     "연령:청년"
+    ],
+    "tone": [
+     "한파",
+     "회복"
+    ],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "여전히",
+     "이끈"
+    ]
+   },
+   {
+    "title": "AI에 밀리고 경력직에 치이고…청년 일자리의 위기",
+    "url": "https://magazine.hankyung.com/business/article/202612148437b",
+    "press": "한국경제",
+    "pub": "2026-12-14 14:02",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 219만1천명 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "밀리",
+     "위기",
+     "치이"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월 연속 감소…경력직 선호·AI 영향",
+    "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891883&plink=ORI&cooper=NAVER",
+    "press": "news.sbs.co.kr",
+    "pub": "2026-12-14 14:09",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "선호"
+    ]
+   },
+   {
+    "title": "구직자 100명당 일자리 46개…구직급여 지급액 8598억원",
+    "url": "https://www.thepowernews.co.kr/view.php?ud=202612141342253993de3f0aa1be_7",
+    "press": "thepowernews.co.kr",
+    "pub": "2026-12-14 14:12",
+    "cites": true,
+    "judged": true,
+    "why": "구인배수 0.46·구직급여 전함",
+    "hits": [
+     "지표:구직급여",
+     "지표:지급액"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "명당"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 52개월째 ↓…AI확산 영향",
+    "url": "https://news.tf.co.kr/read/life/2400745.htm",
+    "press": "news.tf.co.kr",
+    "pub": "2026-12-14 14:13",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "확산"
+    ]
+   },
+   {
+    "title": "경력직 선호·AI 영향으로 청년 고용보험 가입자 계속 줄어",
+    "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126738",
+    "press": "delighti.co.kr",
+    "pub": "2026-12-14 14:20",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "선호"
+    ]
+   },
+   {
+    "title": "11월 고용보험 가입자 청년층만 줄어... 51개월 연속 감소",
+    "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102762",
+    "press": "weeklytrade.co.kr",
+    "pub": "2026-12-14 14:20",
+    "cites": true,
+    "judged": true,
+    "why": "연령별 가입자 증감 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "[그래픽] 제조업 고용보험 가입자 넉 달째 증가…청년층 51개월째↓",
+    "url": "https://www.newsis.com/view/NISI20261214_0002318666",
+    "press": "뉴시스",
+    "pub": "2026-12-14 14:29",
+    "cites": true,
+    "judged": true,
+    "why": "상시가입자 27만8천 증가 전함",
+    "hits": [
+     "산업:제조업",
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월째 감소 ‘역대 최장’…경력직 선호·AI 영...",
+    "url": "https://www.kyeonggi.com/article/20261214580224",
+    "press": "kyeonggi.com",
+    "pub": "2026-12-14 14:30",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "선호",
+     "역대",
+     "최장"
+    ]
+   },
+   {
+    "title": "\"고용시장 20대 인력 수요 감소\"…29세 이하 고용보험 51개월 연속 감소",
+    "url": "https://www.fnnews.com/news/202612141410235494",
+    "press": "파이낸셜뉴스",
+    "pub": "2026-12-14 14:34",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 51개월 감소 전함",
+    "hits": [
+     "연령:29세이하",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "수요"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월 연속 감소‥경력직 선호·AI 영향",
+    "url": "https://imnews.imbc.com/news/2026/society/article/10000387_36918.html",
+    "press": "imnews.imbc.com",
+    "pub": "2026-12-14 14:40",
+    "cites": true,
+    "judged": true,
+    "why": "11월 청년 가입자 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "경력직",
+     "선호"
+    ]
+   },
+   {
+    "title": "29세 이하 고용보험 가입자 51개월째 감소",
+    "url": "https://www.kbmaeil.com/article/20261214500430",
+    "press": "kbmaeil.com",
+    "pub": "2026-12-14 14:56",
+    "cites": true,
+    "judged": true,
+    "why": "전체 27만8천 증가·청년 감소",
+    "hits": [
+     "연령:29세이하",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "AI 전환기 '고용의 민낯'…청년만 비켜간 '일자리'",
+    "url": "http://www.newstomato.com/ReadNews.aspx?no=1324070&inflow=N",
+    "press": "뉴스토마토",
+    "pub": "2026-12-14 15:12",
+    "cites": true,
+    "judged": true,
+    "why": "상시가입자 1593만4천명 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "민낯",
+     "비켜간",
+     "전환기"
+    ]
+   },
+   {
+    "title": "청년층 고용 찬바람...29세 이하 고용보험 가입자, 51개월째 내리막",
+    "url": "https://www.mk.co.kr/article/12233650",
+    "press": "매일경제",
+    "pub": "2026-12-14 15:27",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 가입자 51개월 감소 전함",
+    "hits": [
+     "연령:29세이하",
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "내리막",
+     "찬바람"
+    ]
+   },
+   {
+    "title": "인공지능(AI) 확산, 청년 고용보험 수요에도 영향",
+    "url": "https://www.yna.co.kr/view/PYH20261214139800013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:36",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명·5만2천명 감소",
+    "hits": [
+     "연령:청년",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "수요",
+     "인공지능",
+     "확산"
+    ]
+   },
+   {
+    "title": "청년 고용과 인공지능(AI)의 관계는?",
+    "url": "https://www.yna.co.kr/view/PYH20261214140700013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:36",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명·5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "관계",
+     "인공지능"
+    ]
+   },
+   {
+    "title": "청년 고용 한파 51개월째…60대 일자리만 는다",
+    "url": "https://biz.sbs.co.kr/article_hub/20000352640?division=NAVER",
+    "press": "biz.sbs.co.kr",
+    "pub": "2026-12-14 15:38",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 5만2천명 감소·60대 증가",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "인공지능(AI) 확산, 청년 고용에도 영향",
+    "url": "https://www.yna.co.kr/view/PYH20261214143400013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:45",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명·5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "인공지능",
+     "확산"
+    ]
+   },
+   {
+    "title": "51개월 연속 감소한 청년 고용보험 가입자",
+    "url": "https://www.yna.co.kr/view/PYH20261214147500013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:57",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 51개월 연속 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월 연속 감소",
+    "url": "https://www.yna.co.kr/view/PYH20261214147600013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:57",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 51개월 연속 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "고용보험 가입자 27만8000명 증가…청년층은 51개월 연속 감소",
+    "url": "https://www.job-post.co.kr/news/articleView.html?idxno=245137",
+    "press": "job-post.co.kr",
+    "pub": "2026-12-14 16:14",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 27만8천명 증가·청년 감소",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "반도체·조선 호조에 제고업 고용 증가 폭↑…청년층 고용은 위축",
+    "url": "https://kidd.co.kr/news/248479",
+    "press": "kidd.co.kr",
+    "pub": "2026-12-14 16:36",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 증가폭 확대·청년 5만2천명 감소",
+    "hits": [
+     "산업:반도체(전자·통신)",
+     "산업:조선(기타운송장비)",
+     "연령:청년"
+    ],
+    "tone": [
+     "위축"
+    ],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "제고업",
+     "호조"
+    ]
+   },
+   {
+    "title": "29살 이하 청년 고용보험 가입 51달째 감소…노동부 “AI 확산 영향”",
+    "url": "https://www.hani.co.kr/arti/society/labor/1291929.html",
+    "press": "한겨레",
+    "pub": "2026-12-14 16:38",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 51개월 감소·AI 영향",
+    "hits": [
+     "연령:청년",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "확산"
+    ]
+   },
+   {
+    "title": "10월 중 영동지역 실물경제 ‘생산과 고용의 개선세 지속’",
+    "url": "https://www.kwnews.co.kr/article/20261214501334",
+    "press": "kwnews.co.kr",
+    "pub": "2026-12-14 16:48",
+    "cites": false,
+    "judged": true,
+    "why": "한은 영동본부 지역 실물경제 동향",
+    "hits": [],
+    "tone": [
+     "개선"
+    ],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "개선세",
+     "실물경제",
+     "영동지역"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월째 감소…노동부 \"AI 확산에 주니어 일자리...",
+    "url": "https://www.gokorea.kr/news/articleView.html?idxno=889228",
+    "press": "gokorea.kr",
+    "pub": "2026-12-14 16:52",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 51개월 감소·AI 설명",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "주니",
+     "확산"
+    ]
+   },
+   {
+    "title": "월 500만 원 받아도 안심 못 한다…직장인들이 가장 무서워 하는 것",
+    "url": "https://www.wikitree.co.kr/articles/1183130",
+    "press": "wikitree.co.kr",
+    "pub": "2026-12-14 17:00",
+    "cites": false,
+    "judged": true,
+    "why": "구직급여 수급요건 해설 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "무서워",
+     "안심",
+     "직장인들"
+    ]
+   },
+   {
+    "title": "고용보험 가입자 27만8000명 늘었지만…증가분 70%는 60세 이상",
+    "url": "https://www.news2day.co.kr/article/20261214500195",
+    "press": "news2day.co.kr",
+    "pub": "2026-12-14 17:02",
+    "cites": true,
+    "judged": true,
+    "why": "27만8천명 증가·증가분 70%가 60세 이상",
+    "hits": [
+     "연령:60세이상",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "증가분"
+    ]
+   },
+   {
+    "title": "29세 이하 고용보험, 3년 만에 25만명 줄어",
+    "url": "https://www.sedaily.com/article/20126508?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-14 17:04",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 3년간 25만명 감소",
+    "hits": [
+     "연령:29세이하",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "[사설] 고용보험에서 청년 고용 위기 읽힌다",
+    "url": "https://www.joongdo.co.kr/web/view.php?key=20261214010004806",
+    "press": "joongdo.co.kr",
+    "pub": "2026-12-14 17:04",
+    "cites": true,
+    "judged": true,
+    "why": "14일 발표 27만8천명 증가 인용한 사설",
+    "hits": [
+     "연령:청년",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "사설",
+     "위기"
+    ]
+   },
+   {
+    "title": "천안·아산 수출 호조 속 사업장·고용도 회복세",
+    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2320597",
+    "press": "daejonilbo.com",
+    "pub": "2026-12-14 17:09",
+    "cites": false,
+    "judged": true,
+    "why": "천안·아산 10월 피보험자 지역 통계",
+    "hits": [],
+    "tone": [
+     "회복"
+    ],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "수출",
+     "천안",
+     "호조",
+     "회복세"
+    ]
+   },
+   {
+    "title": "반도체·조선이 끌고 구인도 늘었다…제조업 고용 4개월째 '플러스'",
+    "url": "https://www.m-economynews.com/news/article.html?no=74395",
+    "press": "m-economynews.com",
+    "pub": "2026-12-14 17:10",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 386만4천명·구인 증가 전함",
+    "hits": [
+     "산업:반도체(전자·통신)",
+     "산업:제조업",
+     "산업:조선(기타운송장비)"
+    ],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "주제",
+    "kw": [
+     "플러스"
+    ]
+   },
+   {
+    "title": "고용보험 가입자, 청년만 51개월째↓···건설업 40개월째↓",
+    "url": "https://www.koscaj.com/news/articleView.html?idxno=327992",
+    "press": "대한전문건설신문",
+    "pub": "2026-12-14 17:28",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월·건설업 40개월 감소",
+    "hits": [
+     "산업:건설업",
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   }
+  ],
+  "follow": []
  }
 }
