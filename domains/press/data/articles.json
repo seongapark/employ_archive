@@ -14424,26 +14424,45 @@
     ]
    },
    {
-    "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
-    "url": "https://www.etoday.co.kr/news/view/2660470",
-    "press": "이투데이",
+    "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
+    "url": "https://www.newsis.com/view/NISX20261214_0003907711",
+    "press": "뉴시스",
     "pub": "2026-12-14 12:00",
     "cites": true,
     "judged": true,
-    "why": "11월 27만8천명 증가·청년 감소",
+    "why": "11월 가입자 증감 전함",
     "hits": [
-     "연령:청년"
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
     ],
     "tone": [],
     "stance": "부정",
     "focus": "주제",
     "kw": [
      "AI",
-     "빙하기",
-     "선호",
-     "청년고용",
+     "채용",
      "확산"
     ]
+   },
+   {
+    "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
+    "url": "https://www.newspim.com/news/view/20261214000556",
+    "press": "뉴스핌",
+    "pub": "2026-12-14 12:00",
+    "cites": true,
+    "judged": true,
+    "why": "건설업 감소·제조업 증가 전함",
+    "hits": [
+     "산업:건설업",
+     "산업:제조업",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
    },
    {
     "title": "제조업 고용보험 가입자 4개월째 증가…건설업은 40개월째 감소 지속",
@@ -14483,44 +14502,45 @@
     "kw": []
    },
    {
-    "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
-    "url": "https://www.newspim.com/news/view/20261214000556",
-    "press": "뉴스핌",
+    "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
+    "url": "https://www.etoday.co.kr/news/view/2660470",
+    "press": "이투데이",
     "pub": "2026-12-14 12:00",
     "cites": true,
     "judged": true,
-    "why": "건설업 감소·제조업 증가 전함",
+    "why": "11월 27만8천명 증가·청년 감소",
     "hits": [
-     "산업:건설업",
-     "산업:제조업",
-     "지표:가입자",
-     "지표:고용보험"
-    ],
-    "tone": [],
-    "stance": "중립",
-    "focus": "주제",
-    "kw": []
-   },
-   {
-    "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
-    "url": "https://www.newsis.com/view/NISX20261214_0003907711",
-    "press": "뉴시스",
-    "pub": "2026-12-14 12:00",
-    "cites": true,
-    "judged": true,
-    "why": "11월 가입자 증감 전함",
-    "hits": [
-     "연령:청년",
-     "지표:가입자",
-     "지표:고용보험"
+     "연령:청년"
     ],
     "tone": [],
     "stance": "부정",
     "focus": "주제",
     "kw": [
      "AI",
-     "채용",
+     "빙하기",
+     "선호",
+     "청년고용",
      "확산"
+    ]
+   },
+   {
+    "title": "고용보험 가입자 27.8만명 늘었지만…증가는 서비스업과 고령층 몫",
+    "url": "https://www.dailian.co.kr/news/view/1726947/?sc=Naver",
+    "press": "dailian.co.kr",
+    "pub": "2026-12-14 12:01",
+    "cites": true,
+    "judged": true,
+    "why": "27.8만명 증가·고령층 몫",
+    "hits": [
+     "연령:고령",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": [
+     "고령층"
     ]
    },
    {
@@ -14566,26 +14586,6 @@
      "신입",
      "일감",
      "확산"
-    ]
-   },
-   {
-    "title": "고용보험 가입자 27.8만명 늘었지만…증가는 서비스업과 고령층 몫",
-    "url": "https://www.dailian.co.kr/news/view/1726947/?sc=Naver",
-    "press": "dailian.co.kr",
-    "pub": "2026-12-14 12:01",
-    "cites": true,
-    "judged": true,
-    "why": "27.8만명 증가·고령층 몫",
-    "hits": [
-     "연령:고령",
-     "지표:가입자",
-     "지표:고용보험"
-    ],
-    "tone": [],
-    "stance": "중립",
-    "focus": "주제",
-    "kw": [
-     "고령층"
     ]
    },
    {
@@ -15013,6 +15013,24 @@
     ]
    },
    {
+    "title": "11월 고용보험 가입자 청년층만 줄어... 51개월 연속 감소",
+    "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102762",
+    "press": "weeklytrade.co.kr",
+    "pub": "2026-12-14 14:20",
+    "cites": true,
+    "judged": true,
+    "why": "연령별 가입자 증감 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
     "title": "경력직 선호·AI 영향으로 청년 고용보험 가입자 계속 줄어",
     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126738",
     "press": "delighti.co.kr",
@@ -15033,24 +15051,6 @@
      "경력직",
      "선호"
     ]
-   },
-   {
-    "title": "11월 고용보험 가입자 청년층만 줄어... 51개월 연속 감소",
-    "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102762",
-    "press": "weeklytrade.co.kr",
-    "pub": "2026-12-14 14:20",
-    "cites": true,
-    "judged": true,
-    "why": "연령별 가입자 증감 전함",
-    "hits": [
-     "연령:청년",
-     "지표:가입자",
-     "지표:고용보험"
-    ],
-    "tone": [],
-    "stance": "부정",
-    "focus": "주제",
-    "kw": []
    },
    {
     "title": "[그래픽] 제조업 고용보험 가입자 넉 달째 증가…청년층 51개월째↓",
@@ -15198,28 +15198,8 @@
     ]
    },
    {
-    "title": "청년 고용과 인공지능(AI)의 관계는?",
-    "url": "https://www.yna.co.kr/view/PYH20261214140700013?input=1196m",
-    "press": "연합뉴스",
-    "pub": "2026-12-14 15:36",
-    "cites": true,
-    "judged": true,
-    "why": "11월 동향 219만1천명·5만2천명 감소",
-    "hits": [
-     "연령:청년"
-    ],
-    "tone": [],
-    "stance": "부정",
-    "focus": "주제",
-    "kw": [
-     "AI",
-     "관계",
-     "인공지능"
-    ]
-   },
-   {
     "title": "인공지능(AI) 확산, 청년 고용보험 수요에도 영향",
-    "url": "https://www.yna.co.kr/view/PYH20261214139800013?input=1196m",
+    "url": "https://www.yna.co.kr/view/PYH20261214139900013?input=1196m",
     "press": "연합뉴스",
     "pub": "2026-12-14 15:36",
     "cites": true,
@@ -15237,6 +15217,26 @@
      "수요",
      "인공지능",
      "확산"
+    ]
+   },
+   {
+    "title": "청년 고용과 인공지능(AI)의 관계는?",
+    "url": "https://www.yna.co.kr/view/PYH20261214140700013?input=1196m",
+    "press": "연합뉴스",
+    "pub": "2026-12-14 15:36",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명·5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "관계",
+     "인공지능"
     ]
    },
    {
@@ -15259,7 +15259,7 @@
    },
    {
     "title": "인공지능(AI) 확산, 청년 고용에도 영향",
-    "url": "https://www.yna.co.kr/view/PYH20261214143400013?input=1196m",
+    "url": "https://www.yna.co.kr/view/PYH20261214143200013?input=1196m",
     "press": "연합뉴스",
     "pub": "2026-12-14 15:45",
     "cites": true,
@@ -15279,7 +15279,7 @@
    },
    {
     "title": "청년 고용보험 가입자 51개월 연속 감소",
-    "url": "https://www.yna.co.kr/view/PYH20261214147600013?input=1196m",
+    "url": "https://www.yna.co.kr/view/PYH20261214147300013?input=1196m",
     "press": "연합뉴스",
     "pub": "2026-12-14 15:57",
     "cites": true,
@@ -15297,7 +15297,7 @@
    },
    {
     "title": "51개월 연속 감소한 청년 고용보험 가입자",
-    "url": "https://www.yna.co.kr/view/PYH20261214147700013?input=1196m",
+    "url": "https://www.yna.co.kr/view/PYH20261214147400013?input=1196m",
     "press": "연합뉴스",
     "pub": "2026-12-14 15:57",
     "cites": true,
@@ -15455,23 +15455,6 @@
     ]
    },
    {
-    "title": "29세 이하 고용보험, 3년 만에 25만명 줄어",
-    "url": "https://www.sedaily.com/article/20126508?ref=naver",
-    "press": "서울경제",
-    "pub": "2026-12-14 17:04",
-    "cites": true,
-    "judged": true,
-    "why": "29세 이하 3년간 25만명 감소",
-    "hits": [
-     "연령:29세이하",
-     "지표:고용보험"
-    ],
-    "tone": [],
-    "stance": "부정",
-    "focus": "주제",
-    "kw": []
-   },
-   {
     "title": "[사설] 고용보험에서 청년 고용 위기 읽힌다",
     "url": "https://www.joongdo.co.kr/web/view.php?key=20261214010004806",
     "press": "joongdo.co.kr",
@@ -15490,6 +15473,23 @@
      "사설",
      "위기"
     ]
+   },
+   {
+    "title": "29세 이하 고용보험, 3년 만에 25만명 줄어",
+    "url": "https://www.sedaily.com/article/20126508?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-14 17:04",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 3년간 25만명 감소",
+    "hits": [
+     "연령:29세이하",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
    },
    {
     "title": "천안·아산 수출 호조 속 사업장·고용도 회복세",

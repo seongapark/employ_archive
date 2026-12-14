@@ -13,7 +13,7 @@
     "2026-12-14",
     "2026-12-15"
    ],
-   "at": "2026-12-14 21:52",
+   "at": "2026-12-15 02:57",
    "mentioned": 2,
    "queries": [
     "고용보험 가입자",
@@ -185,14 +185,14 @@
     ],
     "heads": [
      {
-      "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
-      "url": "https://www.etoday.co.kr/news/view/2660470",
-      "press": "이투데이"
-     },
-     {
       "title": "고용보험 가입자, 청년만 51개월째↓…\"AI 확산에 채용 줄어\"",
       "url": "https://www.newsis.com/view/NISX20261214_0003907711",
       "press": "뉴시스"
+     },
+     {
+      "title": "청년고용 51개월째 ‘빙하기’⋯“경력 선호·AI 확산 영향”",
+      "url": "https://www.etoday.co.kr/news/view/2660470",
+      "press": "이투데이"
      },
      {
       "title": "고용보험 청년 가입자 51개월째 감소…“AI 확산에 신입이 할 일 줄어”",
@@ -254,6 +254,11 @@
     "kw": [],
     "heads": [
      {
+      "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
+      "url": "https://www.newspim.com/news/view/20261214000556",
+      "press": "뉴스핌"
+     },
+     {
       "title": "제조업 고용보험 가입자 4개월째 증가…건설업은 40개월째 감소 지속",
       "url": "https://www.news1.kr/economy/employment-labor/6385818",
       "press": "뉴스1"
@@ -262,11 +267,6 @@
       "title": "고용보험 가입자 11개월째 20만명대 증가…건설업은 40개월째 감소",
       "url": "https://www.mt.co.kr/economy/2026/12/14/2026121410192151780",
       "press": "머니투데이"
-     },
-     {
-      "title": "건설업 고용보험 가입자 40개월 연속 감소…제조업 4개월째 증가",
-      "url": "https://www.newspim.com/news/view/20261214000556",
-      "press": "뉴스핌"
      }
     ]
    },
