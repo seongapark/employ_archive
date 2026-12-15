@@ -15679,6 +15679,274 @@
     "kw": []
    }
   ],
-  "follow": []
+  "follow": [
+   {
+    "title": "청년층 고용보험 가입자 51개월째 감소",
+    "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238253",
+    "press": "labortoday.co.kr",
+    "pub": "2026-12-15 06:34",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 27만명대 증가·제조업 증가 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "[오늘의 신문] 대법원장 탄핵 법조계 반발 확산·영남대 오늘 거리집회...",
+    "url": "http://kor.theasian.asia/archives/425704",
+    "press": "kor.theasian.asia",
+    "pub": "2026-12-15 07:38",
+    "cites": false,
+    "judged": true,
+    "why": "헤드라인 모음 [오늘의 신문]",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "거리집회",
+     "대법원장",
+     "반발",
+     "법조계",
+     "신문",
+     "영남대",
+     "탄핵",
+     "확산"
+    ]
+   },
+   {
+    "title": "청년 고용보험 51개월째 뒷걸음질…‘65세 정년’에 취업문 더 좁아질라",
+    "url": "https://biz.heraldcorp.com/article/10969434?ref=naver",
+    "press": "헤럴드경제",
+    "pub": "2026-12-15 08:53",
+    "cites": true,
+    "judged": true,
+    "why": "청년 51개월 감소를 정년연장 논쟁 근거로",
+    "hits": [
+     "연령:청년",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "뒷걸음질",
+     "정년",
+     "좁아질라",
+     "취업문"
+    ]
+   },
+   {
+    "title": "51개월째 멈춘 청년 고용 시계…AI에게 일자리 빼앗기기 시작했나",
+    "url": "https://zdnet.co.kr/view/?no=20261215093447",
+    "press": "zdnet.co.kr",
+    "pub": "2026-12-15 10:05",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 51개월 감소 해설",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "멈춘",
+     "빼앗기기"
+    ]
+   },
+   {
+    "title": "29세 이하 고용보험 51개월 연속 감소…3년 새 10.4% 증발",
+    "url": "https://www.sedaily.com/article/20126786?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-15 10:59",
+    "cites": true,
+    "judged": true,
+    "why": "29세이하 219만1천명·전체 1.8% 증가",
+    "hits": [
+     "연령:29세이하",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "증발"
+    ]
+   },
+   {
+    "title": "경제6단체 “65세 정년 입법 중단하라… 청년 채용 문 닫혀”",
+    "url": "https://www.sedaily.com/article/20126787?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-15 11:00",
+    "cites": true,
+    "judged": true,
+    "why": "경제6단체 입법 중단 요구에 수치 인용",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "닫혀",
+     "정년",
+     "중단하라",
+     "채용"
+    ]
+   },
+   {
+    "title": "청년 고용보험 가입자 51개월째 감소…재계, 정년 연장에 \"취업 절벽 불...",
+    "url": "https://www.sisajournal.com/news/articleView.html?idxno=397562",
+    "press": "sisajournal.com",
+    "pub": "2026-12-15 11:20",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 5만2천명 감소 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "연장",
+     "재계",
+     "절벽",
+     "정년"
+    ]
+   },
+   {
+    "title": "[산업진단] AI·로봇 확산에 좁아지는 신입 門···10년 뒤 대기업 채용...",
+    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=750762",
+    "press": "polinews.co.kr",
+    "pub": "2026-12-15 12:25",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명 직접 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "대기업",
+     "로봇",
+     "산업진단",
+     "신입",
+     "채용",
+     "확산"
+    ]
+   },
+   {
+    "title": "정년을 늘리면 국민연금 곳간은 더 채워질까? [정년과 연금 ①]",
+    "url": "https://news.mtn.co.kr/article/2026121509112191716",
+    "press": "news.mtn.co.kr",
+    "pub": "2026-12-15 15:00",
+    "cites": true,
+    "judged": true,
+    "why": "연금 기획물에 51개월 감소 한두 줄",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "곳간",
+     "국민연금",
+     "정년",
+     "채워질까"
+    ]
+   },
+   {
+    "title": "전체 고용보험 가입자 늘었지만…29세 이하 고용은 5만2000명 감소",
+    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105809",
+    "press": "dailypop.kr",
+    "pub": "2026-12-15 15:46",
+    "cites": true,
+    "judged": true,
+    "why": "27만8천명 증가·29세이하 5만2천명 감소",
+    "hits": [
+     "연령:29세이하",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "청년 일자리 4년째 한파…고용보험 가입자 51개월 연속 감소",
+    "url": "https://www.thepublic.kr/news/articleView.html?idxno=331632",
+    "press": "thepublic.kr",
+    "pub": "2026-12-15 16:54",
+    "cites": true,
+    "judged": true,
+    "why": "11월 동향 219만1천명 전함",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": []
+   },
+   {
+    "title": "국민연금 등 사회보험료 줄인상, 전북 노동자들 한숨도 깊어져",
+    "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579005",
+    "press": "domin.co.kr",
+    "pub": "2026-12-15 18:18",
+    "cites": false,
+    "judged": true,
+    "why": "사회보험료 인상 부담 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "국민연금",
+     "노동자들",
+     "사회보험료",
+     "전북",
+     "줄인상",
+     "한숨"
+    ]
+   },
+   {
+    "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
+    "url": "https://zdnet.co.kr/view/?no=20261215093809",
+    "press": "zdnet.co.kr",
+    "pub": "2026-12-15 21:15",
+    "cites": true,
+    "judged": true,
+    "why": "연령별 29세이하만 감소 카드뉴스",
+    "hits": [
+     "연령:청년",
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "줄었어요",
+     "카드뉴스"
+    ]
+   }
+  ]
  }
 }

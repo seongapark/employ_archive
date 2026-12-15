@@ -1,0 +1,442 @@
+{
+ "round_release": "2026-12-14",
+ "mode": "follow",
+ "auth": "HUB",
+ "window": [
+  "2026-12-15",
+  "2027-01-04"
+ ],
+ "collected_at": "2026-12-16 00:42",
+ "volume": {
+  "collected": 32,
+  "articles": 13,
+  "press": 11,
+  "queries": 11
+ },
+ "truncated_queries": [],
+ "queries": [
+  {
+   "query": "고용보험 가입자",
+   "api_total": 29907,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 13,
+   "relevant": 13,
+   "new": 13
+  },
+  {
+   "query": "구직급여",
+   "api_total": 95693,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 18,
+   "relevant": 1,
+   "new": 17
+  },
+  {
+   "query": "구인배수",
+   "api_total": 2765,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 2,
+   "relevant": 2,
+   "new": 0
+  },
+  {
+   "query": "제조업 고용보험",
+   "api_total": 18890,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 8,
+   "relevant": 8,
+   "new": 0
+  },
+  {
+   "query": "건설업 고용보험",
+   "api_total": 8604,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 3,
+   "relevant": 2,
+   "new": 1
+  },
+  {
+   "query": "비금속광물 고용보험",
+   "api_total": 176,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 1,
+   "relevant": 1,
+   "new": 0
+  },
+  {
+   "query": "전자·통신 고용보험",
+   "api_total": 3754,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 3,
+   "relevant": 3,
+   "new": 0
+  },
+  {
+   "query": "기계장비 고용보험",
+   "api_total": 1921,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 2,
+   "relevant": 2,
+   "new": 0
+  },
+  {
+   "query": "기타운송장비 고용보험",
+   "api_total": 2591,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 2,
+   "relevant": 2,
+   "new": 0
+  },
+  {
+   "query": "29세이하 고용보험",
+   "api_total": 4692,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 12,
+   "relevant": 12,
+   "new": 0
+  },
+  {
+   "query": "30대 고용보험",
+   "api_total": 8122,
+   "fetched": 100,
+   "truncated": false,
+   "in_window": 5,
+   "relevant": 4,
+   "new": 1
+  }
+ ],
+ "articles": [
+  {
+   "title": "청년층 고용보험 가입자 51개월째 감소",
+   "desc": "▲ 고용보험 가입자가 11개월 연속 20만명대 후반 증가세를 이어 갔다. 반도체·조선업 호조로 제조업 가입자도 4개월째 늘었다. 하지만 29세 이하 청년층 가입자는 51개월째 감소해 역대 최장 기록을 또 갈아...",
+   "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238253",
+   "originallink": "https://www.labortoday.co.kr/news/articleView.html?idxno=238253",
+   "press": "labortoday.co.kr",
+   "pub": "2026-12-15 06:34",
+   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[오늘의 신문] 대법원장 탄핵 법조계 반발 확산·영남대 오늘 거리집회...",
+   "desc": "한국의 11월 반도체 수출이 사상 처음 600억달러를 넘어섰으나 청년층 고용보험 가입자는 51개월 연속 감소했다.[정치·외교·안보]조희대 대법원장 탄핵심판 대리인단 구성…헌재 첫 재판관회의헌법재판소가 14일 조희대...",
+   "link": "http://kor.theasian.asia/archives/425704",
+   "originallink": "http://kor.theasian.asia/archives/425704",
+   "press": "kor.theasian.asia",
+   "pub": "2026-12-15 07:38",
+   "q": "고용보험 가입자, 제조업 고용보험, 전자·통신 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 51개월째 뒷걸음질…‘65세 정년’에 취업문 더 좁아질라",
+   "desc": "청년층 고용보험 가입자가 51개월 연속 감소한 가운데 더불어민주당 정년연장특별위원회가 발의한 ‘65세 정년’ 법안이 청년 채용을 더 위축시킬 수 있다는 우려가 나온다. 재계는 인건비 부담 증가와 기존 인력의 퇴직...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002736984?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10969434?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-15 08:53",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "51개월째 멈춘 청년 고용 시계…AI에게 일자리 빼앗기기 시작했나",
+   "desc": "29세 이하 청년층의 고용보험 가입자가 무려 51개월 연속으로 줄어들면서 역대 최장 감소 기록을 갈아치우고 있거든요. 단순히 경기가 안 좋아서 그런 걸까요, 아니면 우리가 막연히 두려워하던 인공지능(AI)이 벌써 우리...",
+   "link": "https://n.news.naver.com/mnews/article/092/0002449580?sid=105",
+   "originallink": "https://zdnet.co.kr/view/?no=20261215093447",
+   "press": "zdnet.co.kr",
+   "pub": "2026-12-15 10:05",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "29세 이하 고용보험 51개월 연속 감소…3년 새 10.4% 증발",
+   "desc": "■ 청년 고용 한파 장기화: 29세 이하 고용보험 가입자가 219만 1000명으로 1년 새 5만 2000명 급감하며 51개월 연속 내리막길을 걷고 있다. 전체 고용보험 가입자는 1.8% 증가하는 반등세를 보인 것과 대조적이어서...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004692916?sid=101",
+   "originallink": "https://www.sedaily.com/article/20126786?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-15 10:59",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "경제6단체 “65세 정년 입법 중단하라… 청년 채용 문 닫혀”",
+   "desc": "■ 청년 고용 한파 장기화: 29세 이하 고용보험 가입자가 219만 1000명으로 3년 전보다 25만 3000명(10.4%) 급감하며 51개월 연속 내리막을 걷고 있다. 전체 고용보험 가입자는 1.8% 증가세를 보이는 것과 대조적이라, 신입...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004692917?sid=101",
+   "originallink": "https://www.sedaily.com/article/20126787?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-15 11:00",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용보험 가입자 51개월째 감소…재계, 정년 연장에 \"취업 절벽 불...",
+   "desc": "29세 이하 가입자 219만1000명…1년 새 5만2000명 줄어 경제6단체, 정년연장 입법 중단 촉구…정부는 고용 영향 점검 준비 29세 이하 청년층의 고용보험 가입자가 51개월 연속 줄었다. 청년 고용 부진이 길어지는 가운데...",
+   "link": "https://n.news.naver.com/mnews/article/586/0000144377?sid=101",
+   "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=397562",
+   "press": "sisajournal.com",
+   "pub": "2026-12-15 11:20",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[산업진단] AI·로봇 확산에 좁아지는 신입 門···10년 뒤 대기업 채용...",
+   "desc": "청년 고용보험 가입자 51개월째 감소···노동부 \"20대 수요 자체 줄어\" 고용노동부가 14일 발표한 '2026년 11월 고용행정 통계로 본 노동시장 동향'에 따르면 29세 이하 고용보험 상시가입자는 219만1000명이다. 1년 전보다...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750762",
+   "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=750762",
+   "press": "polinews.co.kr",
+   "pub": "2026-12-15 12:25",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "정년을 늘리면 국민연금 곳간은 더 채워질까? [정년과 연금 ①]",
+   "desc": "올해 10월 청년층 고용률은 42.9%로 전월 대비 30개월 연속 하락했고, 29세 이하 고용보험 상시가입자도 51개월 연속 줄었다. 양경수 전국민주노동조합총연맹 위원장 당선자가 \"정년이 늘지 않은 그동안의 기간에도...",
+   "link": "https://news.mtn.co.kr/article/2026121509112191716",
+   "originallink": "https://news.mtn.co.kr/article/2026121509112191716",
+   "press": "news.mtn.co.kr",
+   "pub": "2026-12-15 15:00",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "전체 고용보험 가입자 늘었지만…29세 이하 고용은 5만2000명 감소",
+   "desc": "11월 고용보험 가입자가 1년 새 27만8000명 늘었지만 29세 이하는 5만2000명 줄었다. 30대 이상은 모든 연령대에서 가입자가 늘었다. 가입자가 증가한 제조업과 서비스업에서도 29세 이하는 감소했다. 29세 이하...",
+   "link": "http://www.dailypop.kr/news/articleView.html?idxno=105809",
+   "originallink": "http://www.dailypop.kr/news/articleView.html?idxno=105809",
+   "press": "dailypop.kr",
+   "pub": "2026-12-15 15:46",
+   "q": "고용보험 가입자, 구인배수, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 일자리 4년째 한파…고용보험 가입자 51개월 연속 감소",
+   "desc": "14일 고용노동부가 발표한 '11월 고용행정 통계로 본 노동시장 동향'에 따르면 지난달 29세 이하 고용보험 가입자는 219만1000명으로 집계됐다. 전년 동월보다 5만2000명 줄어든 규모다. 청년층 고용보험 가입자는 51개월...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=331632",
+   "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=331632",
+   "press": "thepublic.kr",
+   "pub": "2026-12-15 16:54",
+   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "국민연금 등 사회보험료 줄인상, 전북 노동자들 한숨도 깊어져",
+   "desc": "이어 고용보험료 인상까지 추진되고 있기 때문이다. 급여에서 상승된 사회보험료를 떼고 생활해야 하는... 국민연금 보험료율은 올해 9.5%에서 10%로 인상된다. 이에 사업장가입자의 본인 부담 보험료율은 4.75%에서 5%로...",
+   "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579005",
+   "originallink": "https://www.domin.co.kr/news/articleView.html?idxno=1579005",
+   "press": "domin.co.kr",
+   "pub": "2026-12-15 18:18",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[카드뉴스] 청년 고용보험 가입자가 51개월째 줄었어요",
+   "desc": "청년 고용보험 가입자가 51개월째 줄고 있는데요, 나이대별로 보면 줄어든 곳은 29세 이하뿐이에요. 일하는 청년이 해마다 줄고 있다는 뜻이고, 역대 최장 감소 기록이기도 해요. 그렇다고 일자리가 통째로 사라진...",
+   "link": "https://n.news.naver.com/mnews/article/092/0002449722?sid=105",
+   "originallink": "https://zdnet.co.kr/view/?no=20261215093809",
+   "press": "zdnet.co.kr",
+   "pub": "2026-12-15 21:15",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  }
+ ],
+ "excluded": [
+  {
+   "title": "비트버니 퀴즈 12월 15일 정답은",
+   "desc": "2026년 12월 15일 비트버니 퀴즈 문제는 '00000이란, 구직급여를 받는 동안 연금 보험료 대부분을 국가가 지원하고 그 기간을 연금 가입기간으로 인정해 주는 제도예요.' 비트버니 퀴즈 12월 15일 정답은 바로 '실업크레딧...",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=932131",
+   "originallink": "https://www.namdonews.com/news/articleView.html?idxno=932131",
+   "press": "남도일보",
+   "pub": "2026-12-15 00:06",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "한미약품그룹 해킹 파문…고객·주주·임직원 개인정보 유출",
+   "desc": "한미약품은 임직원들에게 주민등록번호와 여권번호, 급여, 인사평가, 연말정산, 가족관계 등 개인 신상 및 인사관리 정보가 유출됐을 가능성을 안내했다. 한미약품과 한미사이언스에 입사를 지원했던 구직자들 역시 피해...",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=424126",
+   "originallink": "https://www.medipana.com/news/articleView.html?idxno=424126",
+   "press": "medipana.com",
+   "pub": "2026-12-15 07:48",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "불황 속 연말 단기 알바 지원 84% 급증…구인 공고도 32% 늘어",
+   "desc": "급구는 구인·구직 연결뿐 아니라 전자 근로계약서 작성, 출퇴근 확인, 급여 정산 기능도 제공한다. 별도의 인사 담당자가 없는 소규모 사업장도 채용부터 임금 지급까지 앱에서 처리할 수 있다. 니더 관계자는...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006425436?sid=105",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02076246645678848&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub": "2026-12-15 09:06",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "12월 15일 비트버니 퀴즈 정답은 ‘실업크레딧’",
+   "desc": "이날 퀴즈는 구직급여를 받는 동안 국민연금 보험료의 일부를 지원하고, 그 기간을 연금 가입기간에 더해 주는 제도의 이름을 물었다. 국민연금공단에 따르면 지원 대상자가 본인 부담분 25%를 내면 나머지 75%를...",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=422620",
+   "originallink": "https://www.vegannews.co.kr/news/article.html?no=422620",
+   "press": "vegannews.co.kr",
+   "pub": "2026-12-15 10:16",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[비트버니 퀴즈] 오늘의 퀴즈 최신 정답 12월 15일 공개",
+   "desc": "문제: OOOO이란, 구직급여를 받는 동안 연금 보험료 대부분을 국가가 지원하고 그 기간을 연금 가입기간으로 인정해 주는 제도예요 정답: 실업크레딧 문제: 다른 사람 계좌로 잘못 보낸 돈은 예금보험공사에 반환 지원을...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=571156",
+   "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=571156",
+   "press": "중앙이코노미뉴스",
+   "pub": "2026-12-15 10:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "‘대기업급 연봉’ 삼전닉스 안부러운 콜마·맥스",
+   "desc": "한국콜마와 코스맥스가 우수 인재를 확보하기 위해 급여와 근무 여건 등 처우 개선에 힘쓰면서 구직자들의 관심도 높아지는 추세다. K-뷰티 열풍이 화장품 산업의 성장을 넘어 채용시장에서 기업들의 위상까지...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002737123?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10969772?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-15 11:13",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "니더, 급구 12월 첫 주 구인글 32%·지원 84% 증가",
+   "desc": "니더는 영업 상황에 맞춰 일손을 보충하려는 사업자와 짧은 기간이라도 일해 소득을 얻으려는 구직자의... 별도 인사 담당자가 없는 소규모 사업장도 채용 이후의 근무 확인과 급여 지급 업무를 모바일에서 처리할 수...",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894222",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894222",
+   "press": "hansbiz.co.kr",
+   "pub": "2026-12-15 11:54",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"약사법 시행 전 빨리 열자\"…한약사 약국, 약사 구인 파장",
+   "desc": "구인구직 플랫폼에 게재된 한약사 개설 예정 약국의 약사 모집 공고. 약사-한약사 교차고용 금지법이 국회... 급여는 월 500만원 수준으로 명시돼 있다. 약사사회가 촉각을 곤두세우는 이유는 개정안 부칙에 담긴 예외 조항...",
+   "link": "https://www.dailypharm.com/user/news/345740?REFERER=NP",
+   "originallink": "https://www.dailypharm.com/user/news/345740?REFERER=NP",
+   "press": "dailypharm.com",
+   "pub": "2026-12-15 12:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "한미약품그룹 개인정보 유출···제약업계 보안관리 '빨간불'",
+   "desc": "한미약품 임직원의 경우 주민등록번호와 여권번호, 사진, 서명, 급여, 인사평가, 연말정산, 가족관계 등 인사관리 관련 정보가 유출 가능 항목에 포함됐다. 한미약품과 한미사이언스에 입사를 지원했던 구직자들도 피해...",
+   "link": "https://www.monews.co.kr/news/articleView.html?idxno=416421",
+   "originallink": "https://www.monews.co.kr/news/articleView.html?idxno=416421",
+   "press": "monews.co.kr",
+   "pub": "2026-12-15 14:08",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"통장에 찍힌 1천만원, 매출일까\"…4분 만에 진짜 신용 가려낸다",
+   "desc": "구인·구직에서 금융까지…380만 이용자가 고객 접점 포레스트잘란은 동남아시아 슈퍼앱 Grab과 공동... 근로자에게는 급여일 전 생활비가 필요할 수 있다. 포레스트잘란은 이러한 수요에 대응해 소상공인 운전자금...",
+   "link": "https://n.news.naver.com/mnews/article/092/0002449677?sid=105",
+   "originallink": "https://zdnet.co.kr/view/?no=20261215160800",
+   "press": "zdnet.co.kr",
+   "pub": "2026-12-15 16:29",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "연말 단기 알바 수요 급증…급구 “구인글 32%, 구직자 84% 늘어”",
+   "desc": "얻으려는 구직자의 수요가 함께 늘어난다”면서 “소상공인이 인력 공백에 대한 부담을 덜고 영업에... 별도 인사 담당자가 없는 소규모 사업장도 채용 이후의 근무 확인과 급여 지급 업무를 애플리케이션(앱)에서 처리할...",
+   "link": "https://n.news.naver.com/mnews/article/030/0003497292?sid=101",
+   "originallink": "https://www.etnews.com/20261215000401",
+   "press": "전자신문",
+   "pub": "2026-12-15 16:49",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "김반장 프리미엄, 퇴직공제 업무 대행 최우수기관 선정…3년 연속",
+   "desc": "건설업 노무관리 아웃소싱 서비스 '김반장 프리미엄'을 운영하는 한국기업진흥원이 건설근로자공제회 주관... 대행해 왔으며, 2025년 9월 고용보험 제도 시행 30주년 기념행사에서 고용노동부 장관 표창을 받은 바 있다.",
+   "link": "https://n.news.naver.com/mnews/article/008/0005455733?sid=101",
+   "originallink": "https://www.mt.co.kr/industry/2026/12/15/2026121514545991103",
+   "press": "머니투데이",
+   "pub": "2026-12-15 17:11",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "전북 기업인 \"청년 기준 확대·숙련 외국인 고용 규제 풀어야\"",
+   "desc": "특히 인구감소지역에서는 30대 후반 구직자도 핵심 청년 인력이지만 정부 청년 고용지원사업의 연령 상한이... 아울러 최저임금 결정 시 주휴수당과 4대 보험료, 퇴직급여 등 사업주가 부담하는 실제 인건비를 반영해야...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009346805?sid=102",
+   "originallink": "https://www.news1.kr/local/jeonbuk/6387904",
+   "press": "뉴스1",
+   "pub": "2026-12-15 17:27",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[전북 24시] \"전북 중소기업, 청년 고용 연령 확대⸱외국인력 규제 완화...",
+   "desc": "특히 \"인구감소지역에서는 현장 경험을 갖춘 30대 후반 구직자도 중요한 청년 인력으로 꼽히지만, 정부의... 퇴직급여 등 실제 인건비를 고려해야 한다고 강조했다. 이 밖에도 전주상의는 △정보통신설비 유지보수...",
+   "link": "https://n.news.naver.com/mnews/article/586/0000144434?sid=102",
+   "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=397601",
+   "press": "sisajournal.com",
+   "pub": "2026-12-15 17:55",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "전북 기업인들, 인력난·인건비 부담에 규제개선 촉구",
+   "desc": "특히 인구감소지역에서는 30대 후반 구직자도 기업에 필요한 인력으로 활용할 수 있지만, 정부의 청년... 퇴직급여 등 사업주의 실제 부담을 최저임금 결정 과정에서 고려해야 한다고 강조했다. 이와 함께 전주상의는...",
+   "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578993",
+   "originallink": "https://www.domin.co.kr/news/articleView.html?idxno=1578993",
+   "press": "domin.co.kr",
+   "pub": "2026-12-15 18:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "‘생산성·수익성’ 두 마리 토끼 잡는 열쇠는 '스마트 제조' [초호황 K...",
+   "desc": "KEIS ‘지역노동시장 양극화와 일자리 정책과제’ 보고서에 따르면 거제 지역 조선업 고용보험 피보험자 중 30대 이하 청년 비중은 2015년 54.1%에서 2023년 29.4%로 급감했다. 반면 50대 이상 중고령층 비중은 같은 기간 16.9%에서...",
+   "link": "https://n.news.naver.com/mnews/article/082/0001411993?sid=102",
+   "originallink": "https://www.busan.com/view/busan/view.php?code=2026121518104832468",
+   "press": "busan.com",
+   "pub": "2026-12-15 18:13",
+   "q": "30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "전주상의, 규제합리화위원회에 인력난·인건비 부담 해소 건의",
+   "desc": "전북과 같은 인구감소지역의 경우 현장 경험을 갖춘 30대 후반 구직자도 주요 채용 대상이지만, 청년... 이에 최저임금 결정 시 주휴수당, 사업주 부담 사회보험료, 퇴직급여 등 실제 지출하는 비용을 반영할 필요가 있다고...",
+   "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819905",
+   "originallink": "http://www.jeollailbo.com/news/articleView.html?idxno=819905",
+   "press": "jeollailbo.com",
+   "pub": "2026-12-15 18:14",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"산업현장 인력부족 과감한 규제개혁을\"",
+   "desc": "특히 인구감소지역에서는 현장 경험을 갖춘 30대 후반 구직자도 중요한 청년 인력으로 꼽히지만, 정부의 청년... 퇴직급여 등 실제 인건비를 고려해야 한다고 강조했다. 이 밖에도 전주상의는 ▲정보통신설비 유지보수...",
+   "link": "http://www.jjn.co.kr/news/articleView.html?idxno=1060204",
+   "originallink": "http://www.jjn.co.kr/news/articleView.html?idxno=1060204",
+   "press": "jjn.co.kr",
+   "pub": "2026-12-15 18:40",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“사람 못 구해”… 전북 기업인들, 규제 개선 호소",
+   "desc": "퇴직급여 등 실제 인건비를 고려해야 한다” 전주상공회의소가 15일 전주상공회의소 대회의실에서 '대통령... 특히 인구감소지역에서는 현장 경험을 갖춘 30대 후반 구직자도 중요한 청년 인력으로 꼽히지만, 정부의 청년...",
+   "link": "https://sjbnews.com/news/news.php?number=895423",
+   "originallink": "https://sjbnews.com/news/news.php?number=895423",
+   "press": "sjbnews.com",
+   "pub": "2026-12-15 18:43",
+   "q": "구직급여",
+   "rel": false
+  }
+ ]
+}
