@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-16 00:42",
+ "collected_at": "2026-12-16 07:04",
  "volume": {
-  "collected": 32,
-  "articles": 13,
-  "press": 11,
+  "collected": 35,
+  "articles": 15,
+  "press": 13,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29907,
+   "api_total": 29909,
    "fetched": 100,
    "truncated": false,
-   "in_window": 13,
-   "relevant": 13,
-   "new": 13
+   "in_window": 15,
+   "relevant": 15,
+   "new": 15
   },
   {
    "query": "구직급여",
-   "api_total": 95693,
+   "api_total": 95694,
    "fetched": 100,
    "truncated": false,
-   "in_window": 18,
+   "in_window": 19,
    "relevant": 1,
-   "new": 17
+   "new": 18
   },
   {
    "query": "구인배수",
@@ -44,11 +44,11 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18890,
+   "api_total": 18891,
    "fetched": 100,
    "truncated": false,
-   "in_window": 8,
-   "relevant": 8,
+   "in_window": 9,
+   "relevant": 9,
    "new": 0
   },
   {
@@ -98,11 +98,11 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4692,
+   "api_total": 4693,
    "fetched": 100,
    "truncated": false,
-   "in_window": 12,
-   "relevant": 12,
+   "in_window": 13,
+   "relevant": 13,
    "new": 0
   },
   {
@@ -244,6 +244,26 @@
    "press": "zdnet.co.kr",
    "pub": "2026-12-15 21:15",
    "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "반도체 호황에도 민생 '온도차'…정부, 내년 경제정책 '양극화 해소' 무...",
+   "desc": "고용노동부가 전날 발표한 고용행정 통계에 따르면 지난달 고용보험 상시가입자는 1년 전보다 27만8000명 늘었지만 29세 이하 가입자는 5만2000명 줄어 51개월째 감소세를 이어갔다. 국가데이터처가 집계한 올해 3분기...",
+   "link": "https://www.newspim.com/news/view/20261215001092",
+   "originallink": "https://www.newspim.com/news/view/20261215001092",
+   "press": "뉴스핌",
+   "pub": "2026-12-16 05:00",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "10조 굴려도 보수 30억…증권·운용사가 OCIO에 공들이는 이유②",
+   "desc": "과거 주택도시기금과 고용보험기금 등을 운용했던 한국투자증권은 현재 OCIO 관련 조직을 해체한 상태다.... 금융투자업계 한 관계자는 “기금형과 계약형은 겨냥하는 가입자가 다르다”며 “기금형은 선택의 부담을...",
+   "link": "https://www.kukinews.com/article/view/kuk202612150048?mtm_campaign=naver",
+   "originallink": "https://www.kukinews.com/article/view/kuk202612150048?mtm_campaign=naver",
+   "press": "kukinews.com",
+   "pub": "2026-12-16 06:02",
+   "q": "고용보험 가입자",
    "rel": true
   }
  ],
@@ -435,6 +455,16 @@
    "originallink": "https://sjbnews.com/news/news.php?number=895423",
    "press": "sjbnews.com",
    "pub": "2026-12-15 18:43",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“또 뵙겠습니다~” 밝기만한 올리브영, 정작 구직자들은 ‘글쎄…’",
+   "desc": "캐치 조사 순위 하락…지난해 1위→올해 8위 몸집 커지는데…구직자들에게는 매력 떨어졌나 “안녕하세요... 특히 업무와 삶의 균형은 2.4점으로 상대적으로 낮았고, 급여 및 복지는 3.0점이었다. 다른 직장 평가...",
+   "link": "https://n.news.naver.com/mnews/article/022/0004183368?sid=101",
+   "originallink": "https://www.segye.com/newsView/20261215510967?OutUrl=naver",
+   "press": "세계일보",
+   "pub": "2026-12-16 05:07",
    "q": "구직급여",
    "rel": false
   }

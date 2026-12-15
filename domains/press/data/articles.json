@@ -15946,6 +15946,51 @@
      "줄었어요",
      "카드뉴스"
     ]
+   },
+   {
+    "title": "반도체 호황에도 민생 '온도차'…정부, 내년 경제정책 '양극화 해소' 무...",
+    "url": "https://www.newspim.com/news/view/20261215001092",
+    "press": "뉴스핌",
+    "pub": "2026-12-16 05:00",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 27만8천명 증가·29세 이하 감소 전함",
+    "hits": [
+     "산업:반도체(전자·통신)"
+    ],
+    "tone": [
+     "양극화"
+    ],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "경제정책",
+     "온도차",
+     "해소",
+     "호황"
+    ]
+   },
+   {
+    "title": "10조 굴려도 보수 30억…증권·운용사가 OCIO에 공들이는 이유②",
+    "url": "https://www.kukinews.com/article/view/kuk202612150048?mtm_campaign=naver",
+    "press": "kukinews.com",
+    "pub": "2026-12-16 06:02",
+    "cites": false,
+    "judged": true,
+    "why": "OCIO 기금운용 사업 분석 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "OCIO",
+     "공들이",
+     "굴려",
+     "보수",
+     "운용사",
+     "이유",
+     "증권"
+    ]
    }
   ]
  }
