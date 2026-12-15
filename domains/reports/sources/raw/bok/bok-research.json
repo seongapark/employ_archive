@@ -8420,6 +8420,26 @@
     "collected_at": "2026-12-02T16:46:46+09:00"
   },
   {
+    "id": "bok-11067766",
+    "org": "bok",
+    "board": "bok-research",
+    "series": "조사연구자료",
+    "title": "AI 확산이 부산지역 노동시장에 미친 영향-지역별 고용조사 데이터를 이용한 분석",
+    "authors": [
+      "부산본부"
+    ],
+    "published": "2026-12-15",
+    "date_precision": "day",
+    "pages": null,
+    "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11067766&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+    "file_url": "https://www.bok.or.kr/fileSrc/portal/ed36a23ed9ac440eb327390e44c33593/1/fc81597a59f5420f9c2b18c7a946d522.hwp",
+    "abstract": null,
+    "toc": [],
+    "abstract_tried": true,
+    "abstract_note": "텍스트가 없는 스캔본",
+    "collected_at": "2026-12-15T15:01:00+09:00"
+  },
+  {
     "id": "bok-11067791",
     "org": "bok",
     "board": "bok-research",
