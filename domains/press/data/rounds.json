@@ -37,16 +37,16 @@
    ]
   },
   "follow": {
-   "collected": 35,
-   "kept": 15,
-   "cited": 7,
-   "press": 6,
-   "mentioned": 5,
+   "collected": 57,
+   "kept": 23,
+   "cited": 9,
+   "press": 8,
+   "mentioned": 7,
    "window": [
     "2026-12-15",
     "2027-01-04"
    ],
-   "at": "2026-12-16 07:04"
+   "at": "2026-12-16 22:43"
   },
   "coverage": {
    "section": [
@@ -863,27 +863,27 @@
    {
     "kw": "청년",
     "d0": 46,
-    "later": 7,
+    "later": 9,
     "first": "2026-12-15",
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "state": "유지",
     "series": [
      46,
      7,
-     0
+     2
     ]
    },
    {
     "kw": "AI",
     "d0": 21,
-    "later": 1,
+    "later": 2,
     "first": "2026-12-15",
-    "last": "2026-12-15",
+    "last": "2026-12-16",
     "state": "유지",
     "series": [
      21,
      1,
-     0
+     1
     ]
    },
    {

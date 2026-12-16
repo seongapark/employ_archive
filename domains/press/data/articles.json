@@ -15991,6 +15991,179 @@
      "이유",
      "증권"
     ]
+   },
+   {
+    "title": "[비바100] 시급 1만700원·국민연금 0.5%인상… 2027년 달라지는 자영업...",
+    "url": "https://www.viva100.com/article/20261213500471",
+    "press": "viva100.com",
+    "pub": "2026-12-16 07:12",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 자영업 제도 변화 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "국민연금",
+     "달라",
+     "비바",
+     "시급",
+     "인상"
+    ]
+   },
+   {
+    "title": "[경제 시그널] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+    "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
+    "press": "moneystorm.kr",
+    "pub": "2026-12-16 10:52",
+    "cites": true,
+    "judged": true,
+    "why": "청년 가입자 통계로 고용난 진단",
+    "hits": [
+     "산업:반도체(전자·통신)",
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "성장률",
+     "시그널",
+     "호황"
+    ]
+   },
+   {
+    "title": "[한 컷으로 보는 AI만평]취업해야 경력을 쌓는데… 청년 고용한파 51개월...",
+    "url": "https://www.joongdo.co.kr/web/view.php?key=20261216010005678",
+    "press": "joongdo.co.kr",
+    "pub": "2026-12-16 13:14",
+    "cites": true,
+    "judged": true,
+    "why": "11월 27만8천명 증가·청년 5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "AI",
+     "고용한파",
+     "만평",
+     "쌓는데",
+     "취업해야"
+    ]
+   },
+   {
+    "title": "'산재 처리 빨라진다'…근로복지공단, '평균 120일' 처리목표·'푸른씨앗...",
+    "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125187",
+    "press": "news.bbsi.co.kr",
+    "pub": "2026-12-16 13:38",
+    "cites": false,
+    "judged": true,
+    "why": "근로복지공단 산재처리 개선 과제",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "근로복지공단",
+     "빨라진",
+     "산재",
+     "처리목표",
+     "푸른씨앗"
+    ]
+   },
+   {
+    "title": "\"산재 처리기간 줄이고 사회보험 확대\"…근로복지공단 TF 가동",
+    "url": "https://www.newsis.com/view/NISX20261216_0003911377",
+    "press": "뉴시스",
+    "pub": "2026-12-16 13:55",
+    "cites": false,
+    "judged": true,
+    "why": "근로복지공단 TF·사회보험 확대",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "TF",
+     "가동",
+     "근로복지공단",
+     "사회보험",
+     "산재",
+     "줄이",
+     "처리기간"
+    ]
+   },
+   {
+    "title": "[아주사설│기본·원칙·상식] 청년 고용 49개월째 뒷걸음, 얼어붙은 내...",
+    "url": "https://www.ajunews.com/view/20261216111231738",
+    "press": "아주경제",
+    "pub": "2026-12-16 14:34",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 219만1천명·5만2천명 감소",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "기본",
+     "뒷걸",
+     "상식",
+     "아주사설",
+     "얼어붙",
+     "원칙"
+    ]
+   },
+   {
+    "title": "근로복지공단, 노동복지 안전망 구축 위한 4대 중점과제 본격 추진",
+    "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028721",
+    "press": "cnbnews.com",
+    "pub": "2026-12-16 16:18",
+    "cites": false,
+    "judged": true,
+    "why": "근로복지공단 4대 중점과제",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "구축",
+     "근로복지공단",
+     "노동복",
+     "본격",
+     "안전망",
+     "중점과제",
+     "추진"
+    ]
+   },
+   {
+    "title": "'퇴직자 없는 해'엔 신입도 못 뽑나… 65세 정년안 발의에 재계 반발",
+    "url": "https://www.thepublic.kr/news/articleView.html?idxno=331846",
+    "press": "thepublic.kr",
+    "pub": "2026-12-16 16:32",
+    "cites": true,
+    "judged": true,
+    "why": "정년 논쟁에 가입자 증감 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "반발",
+     "발의",
+     "신입",
+     "재계",
+     "정년안",
+     "퇴직자"
+    ]
    }
   ]
  }
