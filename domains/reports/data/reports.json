@@ -55,6 +55,23 @@
   "matched": []
  },
  {
+  "id": "kiet-is876",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "지역의 생존조건 변화와 지방소멸의 동태적 경로 - K-지방소멸지수 2.0 개발을 통한 지역 소멸·회복 분석",
+  "authors": [
+   "허문구",
+   "박재곤"
+  ],
+  "published": "2026-12-15",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=876&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
   "id": "bok-11067826",
   "org": "bok",
   "board": "bok-note",

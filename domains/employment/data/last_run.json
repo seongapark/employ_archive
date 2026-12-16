@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-16T10:04:58.011581+09:00",
+  "run_at": "2026-12-16T15:03:19.271575+09:00",
   "collectors": {
     "eaps": {
       "ok": true,
       "fetched": 1679,
-      "added": 143,
-      "updated": 8,
+      "added": 0,
+      "updated": 0,
       "rejected": 0
     },
     "est": {
@@ -28,10 +28,10 @@
   "releases": {
     "eaps": {
       "months": 93,
-      "added": 1,
+      "added": 0,
       "attachments_filled": 0,
       "pending": 0,
-      "summaries_filled": 1,
+      "summaries_filled": 0,
       "summaries_empty": 0,
       "summaries_pending": 0
     },
