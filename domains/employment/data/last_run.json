@@ -1,11 +1,11 @@
 {
-  "run_at": "2026-12-15T15:07:22.049272+09:00",
+  "run_at": "2026-12-16T10:04:58.011581+09:00",
   "collectors": {
     "eaps": {
       "ok": true,
       "fetched": 1679,
-      "added": 0,
-      "updated": 0,
+      "added": 143,
+      "updated": 8,
       "rejected": 0
     },
     "est": {
@@ -27,11 +27,11 @@
   "errors": [],
   "releases": {
     "eaps": {
-      "months": 92,
-      "added": 0,
+      "months": 93,
+      "added": 1,
       "attachments_filled": 0,
       "pending": 0,
-      "summaries_filled": 0,
+      "summaries_filled": 1,
       "summaries_empty": 0,
       "summaries_pending": 0
     },
@@ -54,5 +54,5 @@
       "summaries_pending": 0
     }
   },
-  "kosis_check": "2026-10 29178.7 일치"
+  "kosis_check": "2026-11 29139.3 일치"
 }

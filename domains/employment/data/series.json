@@ -5040,6 +5040,594 @@
     "collected_at": "2026-11-09T15:04:28.440122+09:00"
   },
   {
+    "id": "eaps-2021-11-headcount-age-15-29",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "15-29",
+    "period": "2021-11",
+    "value": 3919.9,
+    "unit": "천명",
+    "yoy": 168.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-age-30-39",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "30-39",
+    "period": "2021-11",
+    "value": 5270.2,
+    "unit": "천명",
+    "yoy": -68.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-age-40-49",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "40-49",
+    "period": "2021-11",
+    "value": 6322.2,
+    "unit": "천명",
+    "yoy": -26.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-age-50-59",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "50-59",
+    "period": "2021-11",
+    "value": 6572.5,
+    "unit": "천명",
+    "yoy": 149.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-age-60+",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "60+",
+    "period": "2021-11",
+    "value": 5709.9,
+    "unit": "천명",
+    "yoy": 331.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-A",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "A",
+    "period": "2021-11",
+    "value": 1509.7,
+    "unit": "천명",
+    "yoy": 30.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-C",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "C",
+    "period": "2021-11",
+    "value": 4401.7,
+    "unit": "천명",
+    "yoy": 50.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-D",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "D",
+    "period": "2021-11",
+    "value": 77.4,
+    "unit": "천명",
+    "yoy": 0.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-E",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "E",
+    "period": "2021-11",
+    "value": 170.6,
+    "unit": "천명",
+    "yoy": 7.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "F",
+    "period": "2021-11",
+    "value": 2139.8,
+    "unit": "천명",
+    "yoy": 15.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-G",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "G",
+    "period": "2021-11",
+    "value": 3343.2,
+    "unit": "천명",
+    "yoy": -123.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-H",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "H",
+    "period": "2021-11",
+    "value": 1649.6,
+    "unit": "천명",
+    "yoy": 147.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-I",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "I",
+    "period": "2021-11",
+    "value": 2058.5,
+    "unit": "천명",
+    "yoy": -85.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-J",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "J",
+    "period": "2021-11",
+    "value": 942.8,
+    "unit": "천명",
+    "yoy": 105.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-K",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "K",
+    "period": "2021-11",
+    "value": 752.6,
+    "unit": "천명",
+    "yoy": 12.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-L",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "L",
+    "period": "2021-11",
+    "value": 551.5,
+    "unit": "천명",
+    "yoy": 56.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "M",
+    "period": "2021-11",
+    "value": 1263.2,
+    "unit": "천명",
+    "yoy": 86.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-N",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "N",
+    "period": "2021-11",
+    "value": 1422.4,
+    "unit": "천명",
+    "yoy": 25.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-O",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "O",
+    "period": "2021-11",
+    "value": 1233.9,
+    "unit": "천명",
+    "yoy": -74.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-P",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "P",
+    "period": "2021-11",
+    "value": 1889.7,
+    "unit": "천명",
+    "yoy": 104.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-Q",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "Q",
+    "period": "2021-11",
+    "value": 2681.8,
+    "unit": "천명",
+    "yoy": 278.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-R",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "R",
+    "period": "2021-11",
+    "value": 462.2,
+    "unit": "천명",
+    "yoy": -22.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-S",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "S",
+    "period": "2021-11",
+    "value": 1132.5,
+    "unit": "천명",
+    "yoy": -48.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-T",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "T",
+    "period": "2021-11",
+    "value": 86.2,
+    "unit": "천명",
+    "yoy": -11.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-industry-U",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "U",
+    "period": "2021-11",
+    "value": 14.7,
+    "unit": "천명",
+    "yoy": -1.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-sex-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "F",
+    "period": "2021-11",
+    "value": 11985.6,
+    "unit": "천명",
+    "yoy": 267.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-sex-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "M",
+    "period": "2021-11",
+    "value": 15809.0,
+    "unit": "천명",
+    "yoy": 285.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2021-11-headcount-total",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "total",
+    "category": null,
+    "period": "2021-11",
+    "value": 27794.6,
+    "unit": "천명",
+    "yoy": 553.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
     "id": "ei-2021-11-acquired-total",
     "source": "ei",
     "series": "acquired",
@@ -10792,6 +11380,594 @@
       }
     ],
     "collected_at": "2026-11-09T15:04:28.440122+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-age-15-29",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "15-29",
+    "period": "2022-11",
+    "value": 3915.4,
+    "unit": "천명",
+    "yoy": -4.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-age-30-39",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "30-39",
+    "period": "2022-11",
+    "value": 5336.0,
+    "unit": "천명",
+    "yoy": 65.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-age-40-49",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "40-49",
+    "period": "2022-11",
+    "value": 6316.0,
+    "unit": "천명",
+    "yoy": -6.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-age-50-59",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "50-59",
+    "period": "2022-11",
+    "value": 6664.2,
+    "unit": "천명",
+    "yoy": 91.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-age-60+",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "60+",
+    "period": "2022-11",
+    "value": 6189.2,
+    "unit": "천명",
+    "yoy": 479.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-A",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "A",
+    "period": "2022-11",
+    "value": 1568.8,
+    "unit": "천명",
+    "yoy": 59.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-C",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "C",
+    "period": "2022-11",
+    "value": 4502.4,
+    "unit": "천명",
+    "yoy": 100.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-D",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "D",
+    "period": "2022-11",
+    "value": 83.2,
+    "unit": "천명",
+    "yoy": 5.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-E",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "E",
+    "period": "2022-11",
+    "value": 143.7,
+    "unit": "천명",
+    "yoy": -26.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "F",
+    "period": "2022-11",
+    "value": 2150.8,
+    "unit": "천명",
+    "yoy": 11.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-G",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "G",
+    "period": "2022-11",
+    "value": 3265.5,
+    "unit": "천명",
+    "yoy": -77.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-H",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "H",
+    "period": "2022-11",
+    "value": 1637.7,
+    "unit": "천명",
+    "yoy": -11.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-I",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "I",
+    "period": "2022-11",
+    "value": 2289.8,
+    "unit": "천명",
+    "yoy": 231.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-J",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "J",
+    "period": "2022-11",
+    "value": 994.3,
+    "unit": "천명",
+    "yoy": 51.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-K",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "K",
+    "period": "2022-11",
+    "value": 727.7,
+    "unit": "천명",
+    "yoy": -24.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-L",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "L",
+    "period": "2022-11",
+    "value": 550.6,
+    "unit": "천명",
+    "yoy": -0.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "M",
+    "period": "2022-11",
+    "value": 1303.7,
+    "unit": "천명",
+    "yoy": 40.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-N",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "N",
+    "period": "2022-11",
+    "value": 1424.7,
+    "unit": "천명",
+    "yoy": 2.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-O",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "O",
+    "period": "2022-11",
+    "value": 1290.5,
+    "unit": "천명",
+    "yoy": 56.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-P",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "P",
+    "period": "2022-11",
+    "value": 1919.4,
+    "unit": "천명",
+    "yoy": 29.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-Q",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "Q",
+    "period": "2022-11",
+    "value": 2830.5,
+    "unit": "천명",
+    "yoy": 148.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-R",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "R",
+    "period": "2022-11",
+    "value": 487.7,
+    "unit": "천명",
+    "yoy": 25.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-S",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "S",
+    "period": "2022-11",
+    "value": 1143.7,
+    "unit": "천명",
+    "yoy": 11.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-T",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "T",
+    "period": "2022-11",
+    "value": 81.2,
+    "unit": "천명",
+    "yoy": -5.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-industry-U",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "U",
+    "period": "2022-11",
+    "value": 18.0,
+    "unit": "천명",
+    "yoy": 3.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-sex-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "F",
+    "period": "2022-11",
+    "value": 12383.0,
+    "unit": "천명",
+    "yoy": 397.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-sex-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "M",
+    "period": "2022-11",
+    "value": 16037.9,
+    "unit": "천명",
+    "yoy": 228.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2022-11-headcount-total",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "total",
+    "category": null,
+    "period": "2022-11",
+    "value": 28420.9,
+    "unit": "천명",
+    "yoy": 626.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "ei-2022-11-acquired-total",
@@ -17241,6 +18417,531 @@
     "collected_at": "2026-11-17T14:32:05.705630+09:00"
   },
   {
+    "id": "eaps-2023-11-headcount-age-15-29",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "15-29",
+    "period": "2023-11",
+    "value": 3848.2,
+    "unit": "천명",
+    "yoy": -67.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-age-30-39",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "30-39",
+    "period": "2023-11",
+    "value": 5415.5,
+    "unit": "천명",
+    "yoy": 79.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-age-40-49",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "40-49",
+    "period": "2023-11",
+    "value": 6254.2,
+    "unit": "천명",
+    "yoy": -61.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-age-50-59",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "50-59",
+    "period": "2023-11",
+    "value": 6700.3,
+    "unit": "천명",
+    "yoy": 36.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-age-60+",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "60+",
+    "period": "2023-11",
+    "value": 6480.1,
+    "unit": "천명",
+    "yoy": 290.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-A",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "A",
+    "period": "2023-11",
+    "value": 1566.5,
+    "unit": "천명",
+    "yoy": -2.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-C",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "C",
+    "period": "2023-11",
+    "value": 4491.1,
+    "unit": "천명",
+    "yoy": -11.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-D",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "D",
+    "period": "2023-11",
+    "value": 90.9,
+    "unit": "천명",
+    "yoy": 7.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-E",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "E",
+    "period": "2023-11",
+    "value": 144.8,
+    "unit": "천명",
+    "yoy": 1.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "F",
+    "period": "2023-11",
+    "value": 2183.0,
+    "unit": "천명",
+    "yoy": 32.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-G",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "G",
+    "period": "2023-11",
+    "value": 3272.9,
+    "unit": "천명",
+    "yoy": 7.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-H",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "H",
+    "period": "2023-11",
+    "value": 1673.3,
+    "unit": "천명",
+    "yoy": 35.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-I",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "I",
+    "period": "2023-11",
+    "value": 2296.3,
+    "unit": "천명",
+    "yoy": 6.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-J",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "J",
+    "period": "2023-11",
+    "value": 1048.1,
+    "unit": "천명",
+    "yoy": 53.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-K",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "K",
+    "period": "2023-11",
+    "value": 749.7,
+    "unit": "천명",
+    "yoy": 22.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-L",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "L",
+    "period": "2023-11",
+    "value": 520.6,
+    "unit": "천명",
+    "yoy": -30.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "M",
+    "period": "2023-11",
+    "value": 1392.6,
+    "unit": "천명",
+    "yoy": 88.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-N",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "N",
+    "period": "2023-11",
+    "value": 1452.4,
+    "unit": "천명",
+    "yoy": 27.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-O",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "O",
+    "period": "2023-11",
+    "value": 1304.2,
+    "unit": "천명",
+    "yoy": 13.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-P",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "P",
+    "period": "2023-11",
+    "value": 1862.2,
+    "unit": "천명",
+    "yoy": -57.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-Q",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "Q",
+    "period": "2023-11",
+    "value": 2915.5,
+    "unit": "천명",
+    "yoy": 85.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-R",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "R",
+    "period": "2023-11",
+    "value": 517.2,
+    "unit": "천명",
+    "yoy": 29.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-S",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "S",
+    "period": "2023-11",
+    "value": 1127.3,
+    "unit": "천명",
+    "yoy": -16.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-T",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "T",
+    "period": "2023-11",
+    "value": 64.4,
+    "unit": "천명",
+    "yoy": -16.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-industry-U",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "U",
+    "period": "2023-11",
+    "value": 17.6,
+    "unit": "천명",
+    "yoy": -0.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
     "id": "eaps-2023-11-headcount-scope-15-34",
     "source": "eaps",
     "series": "headcount",
@@ -17260,6 +18961,69 @@
       }
     ],
     "collected_at": "2026-11-17T14:32:05.705630+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-sex-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "F",
+    "period": "2023-11",
+    "value": 12642.9,
+    "unit": "천명",
+    "yoy": 259.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-sex-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "M",
+    "period": "2023-11",
+    "value": 16055.4,
+    "unit": "천명",
+    "yoy": 17.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2023-11-headcount-total",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "total",
+    "category": null,
+    "period": "2023-11",
+    "value": 28698.2,
+    "unit": "천명",
+    "yoy": 277.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2023-11-inactive-scope-15-34",
@@ -21878,17 +23642,17 @@
     "period": "2024-07",
     "value": 56.8,
     "unit": "%",
-    "yoy": 0.1,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-headcount-age-15-29",
@@ -22424,17 +24188,17 @@
     "period": "2024-07",
     "value": 6646.3,
     "unit": "천명",
-    "yoy": -64.4,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-headcount-sex-F",
@@ -22508,17 +24272,17 @@
     "period": "2024-07",
     "value": 4728.6,
     "unit": "천명",
-    "yoy": -69.5,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-labor_force-scope-15-34",
@@ -22529,17 +24293,17 @@
     "period": "2024-07",
     "value": 6964.8,
     "unit": "천명",
-    "yoy": -77.3,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-participation_rate-scope-15-34",
@@ -22550,17 +24314,17 @@
     "period": "2024-07",
     "value": 59.6,
     "unit": "%",
-    "yoy": 0.1,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-population-scope-15-34",
@@ -22571,17 +24335,17 @@
     "period": "2024-07",
     "value": 11693.3,
     "unit": "천명",
-    "yoy": -146.9,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-unemployed-scope-15-34",
@@ -22592,17 +24356,17 @@
     "period": "2024-07",
     "value": 318.5,
     "unit": "천명",
-    "yoy": -12.9,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "eaps-2024-07-unemployment_rate-scope-15-34",
@@ -22613,17 +24377,17 @@
     "period": "2024-07",
     "value": 4.6,
     "unit": "%",
-    "yoy": -0.1,
+    "yoy": null,
     "status": "잠정",
-    "released_at": "2026-11-11",
-    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=447893&act=view",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
     "attachments": [
       {
         "type": "xlsx",
-        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=447893&seq=4"
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
       }
     ],
-    "collected_at": "2026-11-17T14:32:05.705630+09:00"
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "ei-2024-07-headcount-age-15-29",
@@ -88027,6 +89791,1245 @@
     "release_url": "https://kosis.kr/statHtml/statHtml.do?orgId=118&tblId=DT_118N_MON066",
     "attachments": [],
     "collected_at": "2026-12-07T10:04:37.435788+09:00"
+  },
+  {
+    "id": "eaps-2026-11-employment_rate-scope-15-29",
+    "source": "eaps",
+    "series": "employment_rate",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 43.2,
+    "unit": "%",
+    "yoy": -1.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-employment_rate-scope-15-34",
+    "source": "eaps",
+    "series": "employment_rate",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 55.7,
+    "unit": "%",
+    "yoy": -0.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-employment_rate-scope-15-64",
+    "source": "eaps",
+    "series": "employment_rate",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 70.5,
+    "unit": "%",
+    "yoy": 0.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-employment_rate-total",
+    "source": "eaps",
+    "series": "employment_rate",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 63.2,
+    "unit": "%",
+    "yoy": -0.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-age-15-29",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 3344.6,
+    "unit": "천명",
+    "yoy": -146.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-age-30-39",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "30-39",
+    "period": "2026-11",
+    "value": 5723.1,
+    "unit": "천명",
+    "yoy": 142.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-age-40-49",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "40-49",
+    "period": "2026-11",
+    "value": 6111.9,
+    "unit": "천명",
+    "yoy": -42.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-age-50-59",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "50-59",
+    "period": "2026-11",
+    "value": 6715.5,
+    "unit": "천명",
+    "yoy": 6.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-age-60+",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "age",
+    "category": "60+",
+    "period": "2026-11",
+    "value": 7244.2,
+    "unit": "천명",
+    "yoy": 133.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-A",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "A",
+    "period": "2026-11",
+    "value": 1280.3,
+    "unit": "천명",
+    "yoy": -120.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-C",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "C",
+    "period": "2026-11",
+    "value": 4366.7,
+    "unit": "천명",
+    "yoy": 11.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-D",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "D",
+    "period": "2026-11",
+    "value": 116.7,
+    "unit": "천명",
+    "yoy": 16.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-E",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "E",
+    "period": "2026-11",
+    "value": 169.8,
+    "unit": "천명",
+    "yoy": 24.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "F",
+    "period": "2026-11",
+    "value": 1896.8,
+    "unit": "천명",
+    "yoy": -59.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-G",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "G",
+    "period": "2026-11",
+    "value": 3178.3,
+    "unit": "천명",
+    "yoy": -16.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-H",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "H",
+    "period": "2026-11",
+    "value": 1767.5,
+    "unit": "천명",
+    "yoy": 11.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-I",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "I",
+    "period": "2026-11",
+    "value": 2241.3,
+    "unit": "천명",
+    "yoy": -56.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-J",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "J",
+    "period": "2026-11",
+    "value": 1136.0,
+    "unit": "천명",
+    "yoy": -5.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-K",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "K",
+    "period": "2026-11",
+    "value": 829.9,
+    "unit": "천명",
+    "yoy": 3.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-L",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "L",
+    "period": "2026-11",
+    "value": 554.9,
+    "unit": "천명",
+    "yoy": 28.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "M",
+    "period": "2026-11",
+    "value": 1507.6,
+    "unit": "천명",
+    "yoy": 65.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-N",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "N",
+    "period": "2026-11",
+    "value": 1464.6,
+    "unit": "천명",
+    "yoy": 35.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-O",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "O",
+    "period": "2026-11",
+    "value": 1369.3,
+    "unit": "천명",
+    "yoy": 6.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-P",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "P",
+    "period": "2026-11",
+    "value": 1921.4,
+    "unit": "천명",
+    "yoy": -54.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-Q",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "Q",
+    "period": "2026-11",
+    "value": 3539.1,
+    "unit": "천명",
+    "yoy": 229.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-R",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "R",
+    "period": "2026-11",
+    "value": 581.8,
+    "unit": "천명",
+    "yoy": 1.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-S",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "S",
+    "period": "2026-11",
+    "value": 1127.7,
+    "unit": "천명",
+    "yoy": -21.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-T",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "T",
+    "period": "2026-11",
+    "value": 61.6,
+    "unit": "천명",
+    "yoy": -14.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-industry-U",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "industry",
+    "category": "U",
+    "period": "2026-11",
+    "value": 15.8,
+    "unit": "천명",
+    "yoy": 3.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-scope-15-29",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 3344.6,
+    "unit": "천명",
+    "yoy": -146.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-scope-15-34",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 6355.3,
+    "unit": "천명",
+    "yoy": -75.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-scope-15-64",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 24538.7,
+    "unit": "천명",
+    "yoy": -98.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-sex-F",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "F",
+    "period": "2026-11",
+    "value": 12999.6,
+    "unit": "천명",
+    "yoy": -2.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-sex-M",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "sex",
+    "category": "M",
+    "period": "2026-11",
+    "value": 16139.8,
+    "unit": "천명",
+    "yoy": 96.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-headcount-total",
+    "source": "eaps",
+    "series": "headcount",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 29139.3,
+    "unit": "천명",
+    "yoy": 93.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-inactive-scope-15-29",
+    "source": "eaps",
+    "series": "inactive",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 4235.1,
+    "unit": "천명",
+    "yoy": 39.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-inactive-scope-15-34",
+    "source": "eaps",
+    "series": "inactive",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 4783.0,
+    "unit": "천명",
+    "yoy": 7.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-inactive-scope-15-64",
+    "source": "eaps",
+    "series": "inactive",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 9731.9,
+    "unit": "천명",
+    "yoy": -125.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-inactive-total",
+    "source": "eaps",
+    "series": "inactive",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 16364.8,
+    "unit": "천명",
+    "yoy": 223.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-labor_force-scope-15-29",
+    "source": "eaps",
+    "series": "labor_force",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 3513.4,
+    "unit": "천명",
+    "yoy": -179.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-labor_force-scope-15-34",
+    "source": "eaps",
+    "series": "labor_force",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 6620.9,
+    "unit": "천명",
+    "yoy": -118.9,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-labor_force-scope-15-64",
+    "source": "eaps",
+    "series": "labor_force",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 25085.3,
+    "unit": "천명",
+    "yoy": -173.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-labor_force-total",
+    "source": "eaps",
+    "series": "labor_force",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 29746.2,
+    "unit": "천명",
+    "yoy": 40.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-participation_rate-scope-15-29",
+    "source": "eaps",
+    "series": "participation_rate",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 45.3,
+    "unit": "%",
+    "yoy": -1.5,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-participation_rate-scope-15-34",
+    "source": "eaps",
+    "series": "participation_rate",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 58.1,
+    "unit": "%",
+    "yoy": -0.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-participation_rate-scope-15-64",
+    "source": "eaps",
+    "series": "participation_rate",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 72.0,
+    "unit": "%",
+    "yoy": 0.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-participation_rate-total",
+    "source": "eaps",
+    "series": "participation_rate",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 64.5,
+    "unit": "%",
+    "yoy": -0.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-population-scope-15-29",
+    "source": "eaps",
+    "series": "population",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 7748.5,
+    "unit": "천명",
+    "yoy": -139.4,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-population-scope-15-34",
+    "source": "eaps",
+    "series": "population",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 11403.9,
+    "unit": "천명",
+    "yoy": -111.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-population-scope-15-64",
+    "source": "eaps",
+    "series": "population",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 34817.2,
+    "unit": "천명",
+    "yoy": -298.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-population-total",
+    "source": "eaps",
+    "series": "population",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 46111.0,
+    "unit": "천명",
+    "yoy": 263.1,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployed-scope-15-29",
+    "source": "eaps",
+    "series": "unemployed",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 168.8,
+    "unit": "천명",
+    "yoy": -32.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployed-scope-15-34",
+    "source": "eaps",
+    "series": "unemployed",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 265.6,
+    "unit": "천명",
+    "yoy": -43.8,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployed-scope-15-64",
+    "source": "eaps",
+    "series": "unemployed",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 546.6,
+    "unit": "천명",
+    "yoy": -75.0,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployed-total",
+    "source": "eaps",
+    "series": "unemployed",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 606.9,
+    "unit": "천명",
+    "yoy": -53.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployment_rate-scope-15-29",
+    "source": "eaps",
+    "series": "unemployment_rate",
+    "breakdown": "scope",
+    "category": "15-29",
+    "period": "2026-11",
+    "value": 4.8,
+    "unit": "%",
+    "yoy": -0.7,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployment_rate-scope-15-34",
+    "source": "eaps",
+    "series": "unemployment_rate",
+    "breakdown": "scope",
+    "category": "15-34",
+    "period": "2026-11",
+    "value": 4.0,
+    "unit": "%",
+    "yoy": -0.6,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployment_rate-scope-15-64",
+    "source": "eaps",
+    "series": "unemployment_rate",
+    "breakdown": "scope",
+    "category": "15-64",
+    "period": "2026-11",
+    "value": 2.2,
+    "unit": "%",
+    "yoy": -0.3,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
+  },
+  {
+    "id": "eaps-2026-11-unemployment_rate-total",
+    "source": "eaps",
+    "series": "unemployment_rate",
+    "breakdown": "total",
+    "category": null,
+    "period": "2026-11",
+    "value": 2.0,
+    "unit": "%",
+    "yoy": -0.2,
+    "status": "잠정",
+    "released_at": "2026-12-16",
+    "release_url": "https://mods.go.kr/board.es?mid=a10301030200&bid=210&list_no=448328&act=view",
+    "attachments": [
+      {
+        "type": "xlsx",
+        "url": "https://mods.go.kr/boardDownload.es?bid=210&list_no=448328&seq=4"
+      }
+    ],
+    "collected_at": "2026-12-16T10:05:14.048426+09:00"
   },
   {
     "id": "ei-2026-11-acquired-total",
