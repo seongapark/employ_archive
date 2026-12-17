@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-16 22:43",
+ "collected_at": "2026-12-17 10:56",
  "volume": {
-  "collected": 57,
-  "articles": 23,
-  "press": 20,
+  "collected": 63,
+  "articles": 24,
+  "press": 21,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29918,
+   "api_total": 29919,
    "fetched": 100,
    "truncated": false,
-   "in_window": 25,
-   "relevant": 23,
-   "new": 25
+   "in_window": 26,
+   "relevant": 24,
+   "new": 26
   },
   {
    "query": "구직급여",
-   "api_total": 95705,
+   "api_total": 95708,
    "fetched": 100,
    "truncated": false,
-   "in_window": 30,
+   "in_window": 33,
    "relevant": 1,
-   "new": 28
+   "new": 31
   },
   {
    "query": "구인배수",
@@ -44,19 +44,19 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18892,
+   "api_total": 18893,
    "fetched": 100,
    "truncated": false,
-   "in_window": 10,
+   "in_window": 11,
    "relevant": 10,
-   "new": 0
+   "new": 1
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8606,
+   "api_total": 8607,
    "fetched": 100,
    "truncated": false,
-   "in_window": 5,
+   "in_window": 6,
    "relevant": 4,
    "new": 1
   },
@@ -98,19 +98,19 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4699,
+   "api_total": 4701,
    "fetched": 100,
    "truncated": false,
-   "in_window": 19,
-   "relevant": 17,
-   "new": 2
+   "in_window": 21,
+   "relevant": 18,
+   "new": 3
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8124,
+   "api_total": 8125,
    "fetched": 100,
    "truncated": false,
-   "in_window": 7,
+   "in_window": 8,
    "relevant": 6,
    "new": 1
   }
@@ -343,6 +343,16 @@
    "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=331846",
    "press": "thepublic.kr",
    "pub": "2026-12-16 16:32",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[오승호 칼럼] 기득권만을 지키기 위한 정년 연장은 안 된다",
+   "desc": "고용보험 가입자가 11개월 연속 20만명 후반대 증가세를 이어갔지만 29세 이하 청년층만 51개월째 감소했다. 청년층 가입자는 지난해 같은 기간 대비 5만2000명(2.3%) 줄어든 219만1000명이었다. 반면 60세 이상은 19만3200명 늘어...",
+   "link": "https://n.news.naver.com/mnews/article/138/0002252381?sid=110",
+   "originallink": "https://www.ddaily.co.kr/page/view/2026121616135619625",
+   "press": "ddaily.co.kr",
+   "pub": "2026-12-17 05:01",
    "q": "고용보험 가입자, 29세이하 고용보험",
    "rel": true
   }
@@ -685,6 +695,56 @@
    "originallink": "https://sjbnews.com/news/news.php?number=895547",
    "press": "sjbnews.com",
    "pub": "2026-12-16 18:38",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "사회적 대화, 대타협이 전부 아니다[청계광장/이정식]",
+   "desc": "대화의 테이블 밖에 있는 청년과 구직자의 이해는 누가 대변하는가. 지난 2월 노사정은 퇴직급여 사외적립 의무화와 기금형 퇴직연금 활성화에 합의했고, 정부는 10월 구체적 방안을 발표했다. 퇴직연금은 수급권 보호라는...",
+   "link": "https://n.news.naver.com/mnews/article/008/0005456414?sid=110",
+   "originallink": "https://www.mt.co.kr/opinion/2026/12/17/2026121609493120674",
+   "press": "머니투데이",
+   "pub": "2026-12-17 02:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"10년 넘게 일한 직장 나와 재취업했더니 절반이 계약직\"… 60대 초반 계...",
+   "desc": "퇴직 이후 고용보험을 새로 취득한 경우를 재취업으로 분류했다. 주된 일자리는 10년 이상 근속한... 지역 산업 수요가 확대될 때 29세 이하(추정 계수 2.94)와 35~49세(2.37)의 고용은 통계적으로 유의하게 증가했다....",
+   "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93242",
+   "originallink": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93242",
+   "press": "woodkorea.co.kr",
+   "pub": "2026-12-17 03:54",
+   "q": "29세이하 고용보험",
+   "rel": false
+  },
+  {
+   "title": "가업상속공제, 피상속인 경영 20년·상속인 관리 10년 [2027 달라지는 세...",
+   "desc": "공제대상 업종은 세세분류 기준 737개로 제조업 479개, 도소매업 86개, 정보통신업 36개, 전문·과학... 2026년 3월 17일 개정된 고용산재보험료징수법에 따라 2027년부터 사업주는 근로자의 월 보수와 근로내용 등을 매월...",
+   "link": "https://n.news.naver.com/mnews/article/123/0002396338?sid=101",
+   "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581990&class=7&grp=",
+   "press": "joseilbo.com",
+   "pub": "2026-12-17 06:01",
+   "q": "제조업 고용보험, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "호황에도 청년 고용률 31개월째 내리막…멀고도 먼 ‘모두의 성장’ [반...",
+   "desc": "구직촉진수당은 월 60만원에서 65만원으로 오른다. 일경험·훈련·구직 지원 대상은 56만명에서 72만명으로... 기준 중위소득은 생계·의료·주거·교육급여 등 80개 복지사업의 선정 기준으로 쓰인다. 정은경 복지부...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003167332?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1728010/?sc=Naver",
+   "press": "dailian.co.kr",
+   "pub": "2026-12-17 06:30",
+   "q": "구직급여, 30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "'13년만의 역주행' 베스티 보며 떠올린 사람들",
+   "desc": "실업급여를 받고 생계를 유지하며, 새로운 기술을 익히고, 구직활동을 이어가며 합격 소식을 기다리느라 애태우는 이들도 있을 게다. 그들에게 베스티의 이야기가 작은 위로가 되었으면 좋겠다. 한 기업에서 인정받지...",
+   "link": "https://m.entertain.naver.com/article/047/0002539814",
+   "originallink": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294413&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "press": "ohmynews.com",
+   "pub": "2026-12-17 09:11",
    "q": "구직급여",
    "rel": false
   }
