@@ -1,16 +1,16 @@
 {
- "run_at": "2026-12-17T10:57:35+09:00",
+ "run_at": "2026-12-17T15:09:27+09:00",
  "catalog": {
   "ok": true,
   "rows": 31
  },
  "fts": {
-  "rows": 7373,
+  "rows": 7375,
   "도메인": {
    "catalog": 31,
    "forecast": 179,
-   "press": 798,
-   "reports": 6365
+   "press": 799,
+   "reports": 6366
   }
  }
 }
