@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T10:01:21+09:00",
+  "at": "2026-12-17T15:00:40+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -303,13 +303,13 @@
     },
     "bok-note": {
       "ok": true,
-      "parsed": 100,
-      "added": 0,
-      "details": 0,
+      "parsed": 200,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 225
+      "total": 226
     },
     "bok-issue": {
       "ok": true,
@@ -323,9 +323,9 @@
     },
     "bok-research": {
       "ok": true,
-      "parsed": 200,
-      "added": 1,
-      "details": 1,
+      "parsed": 100,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3572,
+  "reports": 3573,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -395,15 +395,15 @@
       }
     },
     "bok": {
+      "BOK 이슈노트": {
+        "total": 226,
+        "missing": 23,
+        "rate": 0.102
+      },
       "조사연구자료": {
         "total": 418,
         "missing": 408,
         "rate": 0.976
-      },
-      "BOK 이슈노트": {
-        "total": 225,
-        "missing": 23,
-        "rate": 0.102
       },
       "이슈분석·심층연구": {
         "total": 24,
@@ -524,10 +524,10 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 315658,
-    "abstracts_gzip": 3561387,
+    "reports_gzip": 315808,
+    "abstracts_gzip": 3562151,
     "abstracts_shards_gzip": {
-      "bok": 317073,
+      "bok": 317837,
       "kdi": 909842,
       "keis": 259369,
       "kiet": 741666,
@@ -535,11 +535,11 @@
     }
   },
   "recommend": {
-    "judged": 3569,
-    "picked": 394,
+    "judged": 3570,
+    "picked": 395,
     "unjudged": 3,
     "profile_version": "5a624049",
     "title_only": 982,
-    "at": "2026-12-17T10:01:54+09:00"
+    "at": "2026-12-17T15:00:58+09:00"
   }
 }

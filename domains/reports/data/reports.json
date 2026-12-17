@@ -39,6 +39,25 @@
   ]
  },
  {
+  "id": "bok-11067905",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-38호] 폭염의 비용을 누가 치르는가: 고용형태별 노동시장 영향 분석",
+  "authors": [
+   "지속가능성장기획팀"
+  ],
+  "published": "2026-12-17",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/6ea4b3e9b9324bb2a04b75e359203bd7/1/dc9f79f3a2f542e4af2380e1d9751e88.pdf",
+  "matched": [
+   "근로시간",
+   "일자리정책"
+  ]
+ },
+ {
   "id": "bok-11067902",
   "org": "bok",
   "board": "bok-research",
