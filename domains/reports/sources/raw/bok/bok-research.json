@@ -8478,5 +8478,25 @@
     "abstract_tried": true,
     "abstract_note": "요약 섹션 없음",
     "collected_at": "2026-12-16T10:00:56+09:00"
+  },
+  {
+    "id": "bok-11067902",
+    "org": "bok",
+    "board": "bok-research",
+    "series": "조사연구자료",
+    "title": "전남광주 재생에너지 산업구조분석 및 지역경제 파급효과",
+    "authors": [
+      "목포본부"
+    ],
+    "published": "2026-12-16",
+    "date_precision": "day",
+    "pages": null,
+    "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11067902&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+    "file_url": "https://www.bok.or.kr/fileSrc/portal/e492a827c6cf4c82817b23a88cb633c3/1/4816fa1f93134dd78001a0e85b851295.hwp",
+    "abstract": null,
+    "toc": [],
+    "abstract_tried": true,
+    "abstract_note": "텍스트가 없는 스캔본",
+    "collected_at": "2026-12-17T10:01:41+09:00"
   }
 ]
