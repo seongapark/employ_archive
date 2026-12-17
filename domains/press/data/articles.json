@@ -16185,6 +16185,83 @@
      "지키기",
      "칼럼"
     ]
+   },
+   {
+    "title": "청년 고용 51개월째 감소…65세 정년연장과 공존할 수 있을까",
+    "url": "https://www.eroun.net/news/articleView.html?idxno=99374",
+    "press": "eroun.net",
+    "pub": "2026-12-17 12:16",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 가입자 5만2500명 감소 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "주제",
+    "kw": [
+     "공존할",
+     "있을까",
+     "정년연장"
+    ]
+   },
+   {
+    "title": "석화 노사정 '첫 합의'…지역 일자리 해법은 '빈칸'",
+    "url": "http://www.newstomato.com/ReadNews.aspx?no=1324627&inflow=N",
+    "press": "뉴스토마토",
+    "pub": "2026-12-17 16:52",
+    "cites": true,
+    "judged": true,
+    "why": "11월 화학제조업 가입자 2200명 감소 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "노사정",
+     "빈칸",
+     "석화",
+     "지역",
+     "해법"
+    ]
+   },
+   {
+    "title": "육아휴직 급증···3명 중 1명은 남성",
+    "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94476",
+    "press": "thereport.co.kr",
+    "pub": "2026-12-17 17:30",
+    "cites": false,
+    "judged": true,
+    "why": "연간 육아휴직·출산휴가 통계 기사",
+    "hits": [
+     "성:남성"
+    ],
+    "tone": [
+     "급증"
+    ],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "육아휴직"
+    ]
+   },
+   {
+    "title": "직원 60명 회사도 기금형 퇴직연금 문 열린다",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785502",
+    "press": "gukjenews.com",
+    "pub": "2026-12-17 17:42",
+    "cites": false,
+    "judged": true,
+    "why": "기금형 퇴직연금 제도 확대 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "기금형",
+     "퇴직연금"
+    ]
    }
   ]
  }

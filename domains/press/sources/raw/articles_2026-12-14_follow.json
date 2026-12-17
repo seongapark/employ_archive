@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-17 10:56",
+ "collected_at": "2026-12-17 17:49",
  "volume": {
-  "collected": 63,
-  "articles": 24,
-  "press": 21,
+  "collected": 80,
+  "articles": 28,
+  "press": 25,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29919,
+   "api_total": 29923,
    "fetched": 100,
    "truncated": false,
-   "in_window": 26,
-   "relevant": 24,
-   "new": 26
+   "in_window": 30,
+   "relevant": 28,
+   "new": 30
   },
   {
    "query": "구직급여",
-   "api_total": 95708,
+   "api_total": 95718,
    "fetched": 100,
    "truncated": false,
-   "in_window": 33,
+   "in_window": 43,
    "relevant": 1,
-   "new": 31
+   "new": 41
   },
   {
    "query": "구인배수",
@@ -44,21 +44,21 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18893,
+   "api_total": 18895,
    "fetched": 100,
    "truncated": false,
-   "in_window": 11,
-   "relevant": 10,
+   "in_window": 13,
+   "relevant": 12,
    "new": 1
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8607,
+   "api_total": 8610,
    "fetched": 100,
    "truncated": false,
-   "in_window": 6,
+   "in_window": 9,
    "relevant": 4,
-   "new": 1
+   "new": 4
   },
   {
    "query": "비금속광물 고용보험",
@@ -98,20 +98,20 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4701,
+   "api_total": 4702,
    "fetched": 100,
    "truncated": false,
-   "in_window": 21,
-   "relevant": 18,
+   "in_window": 22,
+   "relevant": 19,
    "new": 3
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8125,
+   "api_total": 8126,
    "fetched": 100,
    "truncated": false,
-   "in_window": 8,
-   "relevant": 6,
+   "in_window": 9,
+   "relevant": 7,
    "new": 1
   }
  ],
@@ -354,6 +354,46 @@
    "press": "ddaily.co.kr",
    "pub": "2026-12-17 05:01",
    "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "청년 고용 51개월째 감소…65세 정년연장과 공존할 수 있을까",
+   "desc": "29세 이하 고용보험 가입자 5만2500명 감소…역대 최장 기록 경신김영훈 장관 \"정년연장으로 공공부문 신규 채용 줄지 않도록 지원\"전문가들, 직무·직급별 임금정보 확충 및 청년 경력 형성 지원 제언AI·인구구조...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=99374",
+   "originallink": "https://www.eroun.net/news/articleView.html?idxno=99374",
+   "press": "eroun.net",
+   "pub": "2026-12-17 12:16",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "석화 노사정 '첫 합의'…지역 일자리 해법은 '빈칸'",
+   "desc": "반면 고용노동부의 11월 고용행정통계를 보면 화학제품 제조업 고용보험 가입자는 전년 동월 대비 2200명 줄어 10개월 연속 감소했습니다. 석화 수출은 늘고 있지만 고용은 반대로 움직이고 있는 겁니다. 특히 재편이...",
+   "link": "http://www.newstomato.com/ReadNews.aspx?no=1324627&inflow=N",
+   "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1324627&inflow=N",
+   "press": "뉴스토마토",
+   "pub": "2026-12-17 16:52",
+   "q": "고용보험 가입자, 제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "육아휴직 급증···3명 중 1명은 남성",
+   "desc": "고용보험 가입자 등을 대상으로 집계한 2025년 출산휴가자 역시 여성 9만 3908명(+15.6%), 남성(우선지원대상기업 배우자 출산휴가) 2만 8117명(+42.2%)으로 모두 전년 대비 큰 폭으로 증가했다. 이",
+   "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94476",
+   "originallink": "https://www.thereport.co.kr/news/articleView.html?idxno=94476",
+   "press": "thereport.co.kr",
+   "pub": "2026-12-17 17:30",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "직원 60명 회사도 기금형 퇴직연금 문 열린다",
+   "desc": "근로복지공단 자료 기준 올해 7월 현재 가입자는 약 19만 명, 적립금은 약 1조9,000억 원 규모다. 연도별... 올해 신규 가입한 사업장은 3년간 운용 수수료가 전액 면제되며, 고용보험 월평균보수 281만 원 미만 근로자의...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785502",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3785502",
+   "press": "gukjenews.com",
+   "pub": "2026-12-17 17:42",
+   "q": "고용보험 가입자",
    "rel": true
   }
  ],
@@ -745,6 +785,136 @@
    "originallink": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294413&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
    "press": "ohmynews.com",
    "pub": "2026-12-17 09:11",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
+   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
+   "press": "뉴시스",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
+   "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
+   "link": "https://www.newspim.com/news/view/20261217000548",
+   "originallink": "https://www.newspim.com/news/view/20261217000548",
+   "press": "뉴스핌",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“알바·경력 없어도 매달 65만원?” 2027년 새로 생기는 청년 첫취업지...",
+   "desc": "5년간 50만원 묶였던 구직촉진수당, 2년 새 30% 인상 구직촉진수당은 실업급여를 받지 못하는 저소득 구직자 등이 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다....",
+   "link": "https://n.news.naver.com/mnews/article/016/0002738389?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10972453?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-17 12:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "아빠 육아휴직 1년 새 56% 늘었다…휴직자 셋 중 한 명은 '아빠'",
+   "desc": "증가율은 40세 이상(60.5%)과 직원 4명 이하 사업체(87.1%), 건설업(75.9%)에서 가장 높았다. 늘어난 인원은... 2% 증가했다. 배우자 출산휴가는 고용보험 우선지원 대상기업 소속 근로자만 집계했다.",
+   "link": "https://n.news.naver.com/mnews/article/088/0001046398?sid=101",
+   "originallink": "https://www.imaeil.com/page/view/2026121708542488352",
+   "press": "imaeil.com",
+   "pub": "2026-12-17 12:01",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "노동부, 울산 남구 고용위기 선제대응지역 1년 연장",
+   "desc": "이 수당은 저소득 구직자가 생계 걱정을 덜고 구직에 집중하도록 최대 6개월간 지급하는 것으로, 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만 원으로 정해진 뒤 한동안 유지됐다. 정부는 국정과제의...",
+   "link": "https://www.ajunews.com/view/20261217112628868",
+   "originallink": "https://www.ajunews.com/view/20261217112628868",
+   "press": "아주경제",
+   "pub": "2026-12-17 12:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "구직촉진수당 내년 월 65만원…울산 남구 고용위기 선제대응 연장",
+   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자에게 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만 원으로 정해졌다. 이후 국정과제에 따라 올해 처음 60만 원으로...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009350721?sid=101",
+   "originallink": "https://www.news1.kr/economy/employment-labor/6390097",
+   "press": "뉴스1",
+   "pub": "2026-12-17 12:19",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“정년연장 논의, 전 생애 고용안전망 구축으로”",
+   "desc": "김 위원장은 해법으로 자발적 이직 청년의 구직급여 지급 및 정당한 이직 사유 인정 절차 간소화, 플랫폼·프리랜서 고용보험 확대, 경력 전환기마다 활용하는 ‘생애역량계좌’ 도입을 제안했다. 아울러 5인 미만 사업장...",
+   "link": "https://www.naeil.com/news/read/612756?ref=naver",
+   "originallink": "https://www.naeil.com/news/read/612756?ref=naver",
+   "press": "naeil.com",
+   "pub": "2026-12-17 13:04",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "‘정년연장과 청년고용’, 함께 풀어야 한다",
+   "desc": "또한, “청년고용 전반의 개선책으로 첫 일자리 장려금 확대와 일경험의 채용 연계, 고졸 청년 경로 마련, 자발적 이직 청년에 대한 구직급여 검토, 쉬었음 유형별 찾아가는 고용서비스, 플랫폼·프리랜서 보호, 공공...",
+   "link": "http://news.inochong.org/detail.php?number=6732&thread=22r19",
+   "originallink": "http://news.inochong.org/detail.php?number=6732&thread=22r19",
+   "press": "news.inochong.org",
+   "pub": "2026-12-17 13:12",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "작년 같은 폭염 땐 임시·일용직 연 60만원 덜 번다",
+   "desc": "야외 작업이 많은 건설업에서는 임시·일용직의 근로시간 감소가 두드러졌다. 지난해 하반기 건설업... 연구진은 소득보전 제도 확대와 관련해 “고용보험·건설근로자 퇴직공제 등 기존 제도와의 연계 가능성과...",
+   "link": "https://www.metroseoul.co.kr/article/20261217500243",
+   "originallink": "https://www.metroseoul.co.kr/article/20261217500243",
+   "press": "metroseoul.co.kr",
+   "pub": "2026-12-17 13:24",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "육아휴직 사용률 38.9%·아빠 56% ↑…소규모 사업장서도 확산",
+   "desc": "산업별 전체 육아휴직자 증가율은 아빠의 경우 건설업(75.9%), 운수 및 창고업(75.0%), 숙박 및 음식점업... 한편 고용보험 수급자료 기준(공무원·교사 제외) 지난해 출산휴가자는 엄마 9만3908명으로 전년 대비...",
+   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89473",
+   "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=89473",
+   "press": "pointe.co.kr",
+   "pub": "2026-12-17 13:32",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "울산 남구 고용위기 선제대응지역 1년 연장…구직촉진수당도 월 5만원 ...",
+   "desc": "구직촉진수당은 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 지급액은 월 50만원으로 정해졌다....",
+   "link": "https://n.news.naver.com/mnews/article/119/0003167618?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1728631/?sc=Naver",
+   "press": "dailian.co.kr",
+   "pub": "2026-12-17 14:11",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“월급 400만원에 운전기사 모집” AI 구인 광고로 모병 사기 벌인 러시...",
+   "desc": "그러나 실제로는 러시아에 도착한 구직자들을 최전방 전투병으로 입대시킬 계획이었던 것으로 조사됐다.... EU 대표부는 민간 일자리와 고액 급여, 시민권 부여 등의 약속에 속아 최전선에 투입된 외국인 병사 5명 중...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004015964?sid=104",
+   "originallink": "https://www.chosun.com/international/international_general/2026/12/17/67WZV7TJPRABVFOCP5YJQR5K4U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-17 14:42",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "중소기업 취업 꺼리던 청년들…이 조건 하나에 74.9%가 마음 바꿨다",
+   "desc": "현재 구직활동 중이거나 향후 취업 의향이 있는 청년을 뜻한다.인식 격차는 실제 취업 선호도 차이로... 8%는 '주 5시간 근로시간 단축' 대신 '급여 10% 인상'을 택했다. 현재 근로시간이 '적정하다'는 응답이 50.6%로...",
+   "link": "https://www.wikitree.co.kr/articles/1184104",
+   "originallink": "https://www.wikitree.co.kr/articles/1184104",
+   "press": "wikitree.co.kr",
+   "pub": "2026-12-17 14:46",
    "q": "구직급여",
    "rel": false
   }
