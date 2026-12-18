@@ -39,6 +39,44 @@
   ]
  },
  {
+  "id": "kdi-e19386",
+  "org": "kdi",
+  "board": "kdi-etc",
+  "series": "기타보고서",
+  "title": "사회·경제적 환경이 청소년·청년층의 성과에 미치는 영향과 함의",
+  "authors": [
+   "이승희",
+   "강성만",
+   "고강혁",
+   "한유진"
+  ],
+  "published": "2026-12-18",
+  "date_precision": "day",
+  "pages": 152,
+  "landing_url": "https://www.kdi.re.kr/research/reportEtcView?pub_no=19386",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=RszxUdHCJsLbDW9fHiN4xA%3D%3D",
+  "matched": [
+   "노사관계",
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kiet-is878",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "한·중 FTA 서비스·투자 협상 타결과 향후 추진 과제 - 서비스·투자 협력방향을 중심으로",
+  "authors": [
+   "조은교"
+  ],
+  "published": "2026-12-17",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=878&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
   "id": "bok-11067905",
   "org": "bok",
   "board": "bok-note",
@@ -55,6 +93,24 @@
   "matched": [
    "근로시간",
    "일자리정책"
+  ]
+ },
+ {
+  "id": "kiet-is877",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "AI 에이전트 부상에 따른 전자상거래·결제 산업 변화와 시사점",
+  "authors": [
+   "김동근"
+  ],
+  "published": "2026-12-16",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=877&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "노사관계"
   ]
  },
  {
@@ -364,6 +420,137 @@
   "matched": [
    "임금"
   ]
+ },
+ {
+  "id": "kiet-ec3406",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "초혁신경제, 차세대 성장동력 창출 전략",
+  "authors": [
+   "지광철(재정경제부 초혁신경제추진단장)"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3406&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3405",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "선전 APEC을 통해 본 중국의 아태지역 경제협력 구상",
+  "authors": [
+   "박소희"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3405&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3404",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "미국 과학기술혁신의 ‘새로운 황금기’를 위한 투자 및 이니셔티브 발표",
+  "authors": [
+   "박소희"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3404&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3403",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "중국 신질생산력 발전 정책의 산업적 함의와 한국의 대응",
+  "authors": [
+   "박소희"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3403&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3402",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "국내 균형발전정책의 회고와 발전 방향",
+  "authors": [
+   "송우경"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3402&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kiet-ec3401",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "제조AX 확산을 위한 스마트제조 공급기업 육성 방향 - 구축 건수에서 수행역량으로",
+  "authors": [
+   "오승환"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3401&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3400",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "인구감소 시대의 지역 생활서비스업 축소와 재편 - 늘어나는 사업체, 사라지는 업종",
+  "authors": [
+   "허문구",
+   "박재곤"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3400&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "kiet-ec3399",
+  "org": "kiet",
+  "board": "kiet-economy",
+  "series": "월간 산업경제",
+  "title": "통합공간 모형을 활용한 우리나라 서비스 분야별 수출경쟁력 분석 및 유망 분야 식별 - 디지털 서비스 분야를 중심으로",
+  "authors": [
+   "고대영"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/economyDetailView?detail_no=3399&year=&month=&stype=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
  },
  {
   "id": "keis-11375",
@@ -1559,6 +1746,24 @@
   "landing_url": "https://www.bok.or.kr/portal/bbs/B0000368/view.do?nttId=11065840&searchCnd=1&searchKwd=&depth2=201157&depth3=201140&date=&sdate=&edate=&sort=1&pageUnit=100&depth=201140&pageIndex=1&programType=newsData&menuNo=201140&oldMenuNo=201140",
   "file_url": "https://www.bok.or.kr/fileSrc/portal/10f2058187cc46df9c30dfbebcde8ac6/1/57d3674b07bd4241a78c73505b6c7e7a.hwp",
   "matched": []
+ },
+ {
+  "id": "kiet-rd165",
+  "org": "kiet",
+  "board": "kiet-redata",
+  "series": "연구자료",
+  "title": "관광발전지수를 활용한 한국과 아세안 국가의 관광산업 구조 비교 및 상호협력 방안 모색",
+  "authors": [
+   "이순학"
+  ],
+  "published": "2026-10-21",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/redataView?redata_no=165&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "일자리정책"
+  ]
  },
  {
   "id": "keis-11369",

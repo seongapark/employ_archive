@@ -34703,5 +34703,113 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-17T15:00:58+09:00"
+ },
+ "kdi-e19386": {
+  "pick": false,
+  "axis": "",
+  "why": "청소년 환경이 자산·소득에 미친 영향. 고용효과는 비유의",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-is878": {
+  "pick": false,
+  "axis": "",
+  "why": "한·중 FTA 서비스·투자 협상 타결과 협력과제",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-is877": {
+  "pick": false,
+  "axis": "",
+  "why": "AI 에이전트의 전자상거래·결제 산업 변화. 고용 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3406": {
+  "pick": false,
+  "axis": "",
+  "why": "초혁신경제 성장동력 전략. 제목뿐, 고용 불명",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3405": {
+  "pick": false,
+  "axis": "",
+  "why": "APEC 선전 회의와 중국 아태 경제협력 구상 정리",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3404": {
+  "pick": false,
+  "axis": "",
+  "why": "미국 과학기술 투자 발표 소개. 자체 분석 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3403": {
+  "pick": false,
+  "axis": "",
+  "why": "중국 신질생산력 정책의 산업적 함의",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3402": {
+  "pick": false,
+  "axis": "",
+  "why": "균형발전정책 회고와 제도 개선. 취업자 비중은 배경",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3401": {
+  "pick": false,
+  "axis": "",
+  "why": "스마트제조 공급기업 육성. 기업 수행역량이 대상",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3400": {
+  "pick": false,
+  "axis": "",
+  "why": "지역 생활서비스 업종 소멸 분석. 사업체 수 기준, 고용은 부수",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-ec3399": {
+  "pick": false,
+  "axis": "",
+  "why": "서비스 수출경쟁력과 유망분야 식별",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
+ },
+ "kiet-rd165": {
+  "pick": false,
+  "axis": "",
+  "why": "관광발전지수로 본 아세안 관광산업 비교",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-18T15:04:06+09:00"
  }
 }
