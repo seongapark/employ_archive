@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-18 10:00",
+ "collected_at": "2026-12-18 17:44",
  "volume": {
-  "collected": 86,
-  "articles": 28,
-  "press": 25,
+  "collected": 100,
+  "articles": 30,
+  "press": 26,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29924,
+   "api_total": 29926,
    "fetched": 100,
    "truncated": false,
-   "in_window": 31,
-   "relevant": 28,
-   "new": 31
+   "in_window": 33,
+   "relevant": 30,
+   "new": 33
   },
   {
    "query": "구직급여",
-   "api_total": 95723,
+   "api_total": 95732,
    "fetched": 100,
    "truncated": false,
-   "in_window": 48,
+   "in_window": 58,
    "relevant": 1,
-   "new": 46
+   "new": 56
   },
   {
    "query": "구인배수",
@@ -44,21 +44,21 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18895,
+   "api_total": 18896,
    "fetched": 100,
    "truncated": false,
-   "in_window": 13,
-   "relevant": 12,
+   "in_window": 14,
+   "relevant": 13,
    "new": 1
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8610,
+   "api_total": 8611,
    "fetched": 100,
    "truncated": false,
-   "in_window": 9,
+   "in_window": 10,
    "relevant": 4,
-   "new": 4
+   "new": 5
   },
   {
    "query": "비금속광물 고용보험",
@@ -107,12 +107,12 @@
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8126,
+   "api_total": 8128,
    "fetched": 100,
    "truncated": false,
-   "in_window": 9,
-   "relevant": 7,
-   "new": 1
+   "in_window": 11,
+   "relevant": 8,
+   "new": 2
   }
  ],
  "articles": [
@@ -277,7 +277,7 @@
    "rel": true
   },
   {
-   "title": "[경제 시그널] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+   "title": "[경제 포커스] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
    "desc": "이는 고용보험 가입자 통계와 경제활동인구조사라는 서로 다른 통계에서도 청년층의 취업 여건이 여전히 쉽지 않다는 점을 보여준다. ◇ 외환위기·금융위기 때도 청년 고용 충격…이번에는 장기 진입난 청년 고용...",
    "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
    "originallink": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
@@ -393,6 +393,26 @@
    "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3785502",
    "press": "gukjenews.com",
    "pub": "2026-12-17 17:42",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "11월 청년 실업률 4.8%로 하락…15~29세 취업자는 14만6000명 감소",
+   "desc": "고용노동부에 따르면 11월 말 고용보험 상시가입자는 전체 연령에서 1년 전보다 27만8000명 늘었다. 같은 기간 15~34세 가입자는 정보통신업과 제조업 등을 중심으로 2만명 줄었다.",
+   "link": "http://www.dailypop.kr/news/articleView.html?idxno=105888",
+   "originallink": "http://www.dailypop.kr/news/articleView.html?idxno=105888",
+   "press": "dailypop.kr",
+   "pub": "2026-12-18 10:06",
+   "q": "고용보험 가입자, 제조업 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "근로복지공단, 산재 처리 단축·사회보험 확대 '속도'…노동복지 안전망...",
+   "desc": "대한 고용보험 적용 확대를 위해 실태조사와 적용모델 설계, 법령 개정 지원에 나선다. 실질적으로 근로자에... 이를 통해 푸른씨앗 가입자를 2026년 22만3000명에서 2030년 160만 명으로 늘린다는 목표다. 노무제공자 등의...",
+   "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526690",
+   "originallink": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526690",
+   "press": "ilyoseoul.co.kr",
+   "pub": "2026-12-18 10:56",
    "q": "고용보험 가입자",
    "rel": true
   }
@@ -789,21 +809,21 @@
    "rel": false
   },
   {
-   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
-   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
-   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
-   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
-   "press": "뉴시스",
-   "pub": "2026-12-17 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
    "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
    "link": "https://www.newspim.com/news/view/20261217000548",
    "originallink": "https://www.newspim.com/news/view/20261217000548",
    "press": "뉴스핌",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
+   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
+   "press": "뉴시스",
    "pub": "2026-12-17 12:00",
    "q": "구직급여",
    "rel": false
@@ -969,12 +989,132 @@
    "rel": false
   },
   {
-   "title": "엔비디아 중국 수출 풀리나, 다시 불 붙은 반도체 랠리 : 슬로우레터 12...",
+   "title": "엔비디아 중국 수출 풀리나, 다시 불붙은 반도체 랠리 : 슬로우레터 12월...",
    "desc": "실업률은 그대로였는데 일감을 잃은 사람들이 구직을 하지 않고 비경제활동인구로 옮겨 갔을 가능성이... 지난해부터 사후지급금 제도가 없어졌고 월 급여 상한은 150만 원에서 최대 250만 원으로 올랐다. 육아휴직...",
    "link": "https://slownews.kr/171367",
    "originallink": "https://slownews.kr/171367",
    "press": "slownews.kr",
    "pub": "2026-12-18 07:34",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "구직촉진수당 내년 월 65만원?취업 경험 없는 청년도 받을 수 있을까",
+   "desc": "구직촉진수당은 실업급여를 받지 못하는 저소득 구직자 등이 생계 부담을 덜고 취업 준비에 집중하도록 정부가 주는 수당이다. 수당은 2021년 도입 당시 월 50만원으로 정해진 뒤 지난해까지 5년간 동결됐다. 올해 월...",
+   "link": "https://lawtalknews.co.kr/article/R4BHGUEBISHR",
+   "originallink": "https://lawtalknews.co.kr/article/R4BHGUEBISHR",
+   "press": "lawtalknews.co.kr",
+   "pub": "2026-12-18 10:28",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[시선집중] ‘쉬었음’ 청년들 직접 만나보니...“소파에 누워 쉬는 청...",
+   "desc": "‘뭐 하셨어요?’ 물어봤더니 하루 종일 그 구직사이트를 배회하시는 거예요. 이력서를 쓰지는 않고 내가... 그러면 예를 들어 그래도 일을 하셨던 분들은 실업급여를 받는 기간은 일부 있으니까 이 시기 동안에 생활비가...",
+   "link": "https://n.news.naver.com/mnews/article/214/0001543010?sid=100",
+   "originallink": "",
+   "press": "n.news.naver.com",
+   "pub": "2026-12-18 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "서울시의회 더불어민주당 “대한민국 재정의 온기, 서울 새해 예산에 담...",
+   "desc": "이와 별도로 운영되는 청년주거급여 분리지급 예산도 약 72억원 추가 반영됐다. 매달 나가는 주거비 부담이 청년 세대의 학업 지속과 구직 활동, 홀로서기에 짐이 되지 않도록 중앙정부와 서울시가 함께 힘을 보탠...",
+   "link": "https://n.news.naver.com/mnews/article/081/0003710229?sid=102",
+   "originallink": "https://www.seoul.co.kr/news/publicnews/local_govern/smc_movement/2026/12/18/20261218500101?wlog_tag3=naver",
+   "press": "서울신문",
+   "pub": "2026-12-18 11:06",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "연천군일자리통합지원센터, 전곡고 3학년 맞춤형 사회초년생 교육",
+   "desc": "센터는 예비 청년과 관내 구직자, 구인 기업, 군민에게 취업·창업 지원, 맞춤형 교육 등의 일자리 서비스를... 지난 17일에는 사회초년생 직장인을 대상으로 금융 특강을 열어 급여 관리와 자산 형성 방법을 안내했다....",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786163",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3786163",
+   "press": "gukjenews.com",
+   "pub": "2026-12-18 11:40",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업크레딧 보험료 75% 지원…구직급여 끝난 뒤 언제까지 신청하나?",
+   "desc": "구직급여 수급자를 대상으로 연금보험료의 일부를 지원하는 실업크레딧 제도다. 다만 자동으로 적용되는 혜택이 아닌 만큼 지원 대상과 신청 기한을 확인해야 한다. 실업크레딧은 구직급여를 받는 동안 국민연금...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637331",
+   "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=637331",
+   "press": "cbci.co.kr",
+   "pub": "2026-12-18 12:16",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "석 달 못 채우면 임금 10% 삭감?…학교서 노동교육 받은 청년·구직자 5...",
+   "desc": "이 카페 근로계약서에는 석 달을 못 채우고 그만두면 급여의 90%만 지급한다는 조항이 있었다. 근로기준법... 청년·구직자는 20.3%에 그쳤다. 일터에서도 교육 기회는 제한적이었다. 직원이 30명 미만인 사업장에서 일하는...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002738976?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10973925?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-18 14:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[위클리오늘] 연천군·국토부, 수소충전소 공사 현장 점검",
+   "desc": "통해 급여 관리와 자산 형성 방법 등을 안내했다. 이와 함께 온라인 창업을 준비하거나 운영 중인 사업자를 위한 1:1 맞춤형 창업 컨설팅도 지원하고 있다. 구직자에게는 구직 상담, 동행 면접, AI 면접 컨설팅 등을...",
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806124",
+   "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=806124",
+   "press": "weeklytoday.com",
+   "pub": "2026-12-18 14:38",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "고용불안 속 청년 1인 가구, 일경험 확대 기대…전문가 \"고용연계 한계...",
+   "desc": "급여를 받더라도 기본적인 생활유지에 한계가 있다는 평가도 나온다. 이처럼 청년 일경험 사업의 질적 개선... 다시 구직활동에 나서야 하는 데다 소득 공백에 따른 경제적 부담도 감당해야 한다. 문제는 이 같은...",
+   "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52203",
+   "originallink": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52203",
+   "press": "1conomynews.co.kr",
+   "pub": "2026-12-18 14:54",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'폭염에 일감 줄고 소득까지 감소'... 대전 폭염 취약근로자 생계 비상",
+   "desc": "전문가들은 소득보전 제도를 확대할 경우 고용보험과 건설근로자 퇴직공제 등 기존 제도와의 연계 가능성을 살피고 기업과 지방재정의 부담을 종합적으로 고려해야 한다고 제언했다. 경제계 한 전문가는 \"건설업과...",
+   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927730",
+   "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927730",
+   "press": "chungnamilbo.co.kr",
+   "pub": "2026-12-18 15:28",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "광산고용복지+센터 수완지구 확장 이전…상설채용·AI 면접실 도입",
+   "desc": "이번 확장 이전으로 구인 기업과 구직자를 지원하는 전용 시설이 들어섰다. 기존에 특강실 등을 임시로... 광산구와 영광군, 함평군 주민들은 실업급여와 국민취업지원제도, 국민내일배움카드, 취업 알선 등 주요 고용...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009353454?sid=102",
+   "originallink": "https://www.news1.kr/local/gwangju-jeonnam/6391820",
+   "press": "뉴스1",
+   "pub": "2026-12-18 16:05",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "20m 선반에 깔린 두 노동자, 위험물 창고의 21시간",
+   "desc": "30대 작업자와 40대 지게차 운전자가 깔렸고, 이튿날 오전 10시 13분과 11시 14분에 차례로 숨진 채 발견됐다.... 오늘의 논쟁 고용주가 정하는 건강보험, 미국에서 다시 열린 질문 갤럽 조사에서 처음으로 미국인 과반이...",
+   "link": "https://newscham.net/130328/",
+   "originallink": "https://newscham.net/130328/",
+   "press": "newscham.net",
+   "pub": "2026-12-18 16:40",
+   "q": "30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "교보생명, 퇴직연금 평가 보험업계 1위…NH농협생명, 서울시장 표창",
+   "desc": "교보생명은 고객사별 맞춤형 운영보고회와 외부위탁운용관리(OCIO) 펀드를 활용한 확정급여형(DB형)... 지난달 11일 경기 김포에서 진행한 첫 프로그램에는 노숙인 구직자 20명이 참여해 고추와 가지 등을 수확하고...",
+   "link": "https://sateconomy.co.kr/news/view/1065600854315610",
+   "originallink": "https://sateconomy.co.kr/news/view/1065600854315610",
+   "press": "sateconomy.co.kr",
+   "pub": "2026-12-18 17:20",
    "q": "구직급여",
    "rel": false
   }

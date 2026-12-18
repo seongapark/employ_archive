@@ -16013,23 +16013,23 @@
     ]
    },
    {
-    "title": "[경제 시그널] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+    "title": "[경제 포커스] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
     "press": "moneystorm.kr",
     "pub": "2026-12-16 10:52",
-    "cites": true,
+    "cites": false,
     "judged": true,
-    "why": "청년 가입자 통계로 고용난 진단",
+    "why": "청년 고용 분석 기획, 통계청 조사 중심",
     "hits": [
      "산업:반도체(전자·통신)",
      "연령:청년"
     ],
     "tone": [],
     "stance": "부정",
-    "focus": "언급",
+    "focus": "",
     "kw": [
      "성장률",
-     "시그널",
+     "포커스",
      "호황"
     ]
    },
@@ -16261,6 +16261,47 @@
     "kw": [
      "기금형",
      "퇴직연금"
+    ]
+   },
+   {
+    "title": "11월 청년 실업률 4.8%로 하락…15~29세 취업자는 14만6000명 감소",
+    "url": "http://www.dailypop.kr/news/articleView.html?idxno=105888",
+    "press": "dailypop.kr",
+    "pub": "2026-12-18 10:06",
+    "cites": true,
+    "judged": true,
+    "why": "11월 가입자 27만8천명 증가 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "실업률",
+     "취업자",
+     "하락"
+    ]
+   },
+   {
+    "title": "근로복지공단, 산재 처리 단축·사회보험 확대 '속도'…노동복지 안전망...",
+    "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526690",
+    "press": "ilyoseoul.co.kr",
+    "pub": "2026-12-18 10:56",
+    "cites": false,
+    "judged": true,
+    "why": "근로복지공단 사업 계획 보도",
+    "hits": [],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "근로복지공단",
+     "노동복",
+     "단축",
+     "사회보험",
+     "산재",
+     "안전망"
     ]
    }
   ]

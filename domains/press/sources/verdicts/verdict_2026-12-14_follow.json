@@ -250,5 +250,32 @@
   "focus": "",
   "title": "직원 60명 회사도 기금형 퇴직연금 문 열린다",
   "press": "gukjenews.com"
+ },
+ {
+  "n": 1,
+  "cites": false,
+  "why": "청년 고용 분석 기획, 통계청 조사 중심",
+  "tone": "부정",
+  "focus": "",
+  "title": "[경제 포커스] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+  "press": "moneystorm.kr"
+ },
+ {
+  "n": 2,
+  "cites": true,
+  "why": "11월 가입자 27만8천명 증가 전함",
+  "tone": "부정",
+  "focus": "언급",
+  "title": "11월 청년 실업률 4.8%로 하락…15~29세 취업자는 14만6000명 감소",
+  "press": "dailypop.kr"
+ },
+ {
+  "n": 3,
+  "cites": false,
+  "why": "근로복지공단 사업 계획 보도",
+  "tone": "긍정",
+  "focus": "",
+  "title": "근로복지공단, 산재 처리 단축·사회보험 확대 '속도'…노동복지 안전망...",
+  "press": "ilyoseoul.co.kr"
  }
 ]
