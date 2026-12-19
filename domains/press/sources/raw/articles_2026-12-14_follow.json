@@ -6,9 +6,9 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-18 17:44",
+ "collected_at": "2026-12-19 09:54",
  "volume": {
-  "collected": 100,
+  "collected": 108,
   "articles": 30,
   "press": 26,
   "queries": 11
@@ -26,30 +26,30 @@
   },
   {
    "query": "구직급여",
-   "api_total": 95732,
+   "api_total": 95738,
    "fetched": 100,
    "truncated": false,
-   "in_window": 58,
+   "in_window": 64,
    "relevant": 1,
-   "new": 56
+   "new": 62
   },
   {
    "query": "구인배수",
-   "api_total": 2766,
+   "api_total": 2767,
    "fetched": 100,
    "truncated": false,
-   "in_window": 3,
+   "in_window": 4,
    "relevant": 3,
-   "new": 0
+   "new": 1
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18896,
+   "api_total": 18897,
    "fetched": 100,
    "truncated": false,
-   "in_window": 14,
+   "in_window": 15,
    "relevant": 13,
-   "new": 1
+   "new": 2
   },
   {
    "query": "건설업 고용보험",
@@ -98,19 +98,19 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4703,
+   "api_total": 4704,
    "fetched": 100,
    "truncated": false,
-   "in_window": 23,
+   "in_window": 24,
    "relevant": 19,
    "new": 3
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8128,
+   "api_total": 8129,
    "fetched": 100,
    "truncated": false,
-   "in_window": 11,
+   "in_window": 12,
    "relevant": 8,
    "new": 2
   }
@@ -1115,6 +1115,86 @@
    "originallink": "https://sateconomy.co.kr/news/view/1065600854315610",
    "press": "sateconomy.co.kr",
    "pub": "2026-12-18 17:20",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "장애인 고용 외면하는 기업들…흥국생명·SC제일은행 등 기준 미달",
+   "desc": "고용컨설팅과 구인신청·맞춤훈련 등 채용 준비 노력을 인정받아 명단공표 대상에서 제외된 사업체에... 중증장애인 2배수 산정 기준으로 82명을 신규 고용하면서 장애인 고용률을 2025년 12월 1.3%에서 올해 11월 2.37%로...",
+   "link": "http://www.4th.kr/news/articleView.html?idxno=2124510",
+   "originallink": "http://www.4th.kr/news/articleView.html?idxno=2124510",
+   "press": "4th.kr",
+   "pub": "2026-12-18 17:58",
+   "q": "구인배수",
+   "rel": false
+  },
+  {
+   "title": "[연천 소식] 연천군, '2026년 우수경로당 시상식' 성료 외",
+   "desc": "통해 급여 관리와 자산 형성 방법 등을 안내했다. 이와 함께 온라인 창업을 준비하거나 운영 중인 사업자를 위한 1:1 맞춤형 창업 컨설팅도 지원하고 있다. 구직자에게는 구직 상담, 동행 면접, AI 면접 컨설팅 등을...",
+   "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506171",
+   "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506171",
+   "press": "enewstoday.co.kr",
+   "pub": "2026-12-18 19:13",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[시사천국] 술집 9년 새 반토막…\"술보다 밤이 사라지고 있다\"",
+   "desc": "근데 그게 무슨 말이냐면 내가 똑같이 1시간 일을 해도 이제 제조업에서는 100을 번다고 하면은 우리나라는 한... 그래서 저는 이제 이런 부분에서도 고용보험이 지금 가입된 사람이 1%가 안 되거든요. 자영업자 중에서....",
+   "link": "https://news.cpbc.co.kr/article/1177823?division=NAVER",
+   "originallink": "https://news.cpbc.co.kr/article/1177823?division=NAVER",
+   "press": "news.cpbc.co.kr",
+   "pub": "2026-12-18 23:56",
+   "q": "제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "빅테크가 독점한 AI 권력… 누가, 어떻게 통제할 것인가",
+   "desc": "실업 급여 등과 같은 구직자에게 임시로 주어지는 소득을 줄이면 일자리 제안을 수락할 확률이 오르지만 구직자의 효용은 증가하지 않는다.” 공정한 AI란 허상일 수 있다. 이는 수학의 문제가 아니라 사회적 가치 판단이...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016272?sid=103",
+   "originallink": "https://www.chosun.com/culture-life/book/2026/12/19/56KINCDXB5H3ZFUEZDGAHOMF6M/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-19 00:35",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "바이낸스 8.5조원 해킹 뒤엔 北위장회사…가짜 블록체인스타트업",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508725?sid=104",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219017200091?input=1195m",
+   "press": "연합뉴스",
+   "pub": "2026-12-19 07:45",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "북한, 바이낸스 8.5조원 해킹 위해 가짜 회사 설립",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 ‘마이마이’를 통해 바이낸스 엔지니어에게 접근할...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316545?sid=104",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743201&ref=A",
+   "press": "news.kbs.co.kr",
+   "pub": "2026-12-19 07:50",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "바이낸스 63억달러 해킹에 北 위장회사 '시타랩'…FBI \"가짜 채용에 악성...",
+   "desc": "소식통은 시타랩이 실제 채용 담당자에게 급여를 주며 기업 엔지니어를 접촉하게 했다고 전했다. 9월 중국 구직 사이트로 연락된 바이낸스 직원은 CEO를 자처한 인물과 텔레그램 면접 뒤 코딩 과제를 받았고, 코드를...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853137",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853137",
+   "press": "jemin.com",
+   "pub": "2026-12-19 08:56",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "이직 면접서 코딩 과제 풀었더니…北에 8.5조 털린 바이낸스",
+   "desc": "중국 구직사이트 ‘마이마이’를 통해서였다. 자신을 시타랩 CEO라고 소개한 인물은 텔레그램으로 면접을... 이들에게 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업의 엔지니어를 영입하도록 했다. 하지만...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427924?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01797446645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub": "2026-12-19 09:28",
    "q": "구직급여",
    "rel": false
   }
