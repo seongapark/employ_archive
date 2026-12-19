@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-19 09:54",
+ "collected_at": "2026-12-19 17:30",
  "volume": {
-  "collected": 108,
-  "articles": 30,
-  "press": 26,
+  "collected": 119,
+  "articles": 31,
+  "press": 27,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29926,
+   "api_total": 29928,
    "fetched": 100,
    "truncated": false,
-   "in_window": 33,
-   "relevant": 30,
-   "new": 33
+   "in_window": 35,
+   "relevant": 31,
+   "new": 35
   },
   {
    "query": "구직급여",
-   "api_total": 95738,
+   "api_total": 95747,
    "fetched": 100,
    "truncated": false,
-   "in_window": 64,
+   "in_window": 73,
    "relevant": 1,
-   "new": 62
+   "new": 71
   },
   {
    "query": "구인배수",
@@ -44,11 +44,11 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18897,
+   "api_total": 18898,
    "fetched": 100,
    "truncated": false,
-   "in_window": 15,
-   "relevant": 13,
+   "in_window": 16,
+   "relevant": 14,
    "new": 2
   },
   {
@@ -98,11 +98,11 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4704,
+   "api_total": 4705,
    "fetched": 100,
    "truncated": false,
-   "in_window": 24,
-   "relevant": 19,
+   "in_window": 25,
+   "relevant": 20,
    "new": 3
   },
   {
@@ -414,6 +414,16 @@
    "press": "ilyoseoul.co.kr",
    "pub": "2026-12-18 10:56",
    "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "정년연장 우려하는 경북일보 \"대구경북 절박, 청년 수도권 행렬 길어질...",
+   "desc": "고용노동부가 14일 발표한 노동시장 동향에 따르면 11월 29세 이하 고용보험 가입자는 전년 같은 달보다 5만2500명 줄었다. 60세 이상 가입자는 19만3200명 늘었다. 더불어민주당이 65세 법정 정년연장을 추진하는 가운데 경제...",
+   "link": "https://n.news.naver.com/mnews/article/006/0000139340?sid=102",
+   "originallink": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339175",
+   "press": "mediatoday.co.kr",
+   "pub": "2026-12-19 17:18",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
    "rel": true
   }
  ],
@@ -809,21 +819,21 @@
    "rel": false
   },
   {
-   "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
-   "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
-   "link": "https://www.newspim.com/news/view/20261217000548",
-   "originallink": "https://www.newspim.com/news/view/20261217000548",
-   "press": "뉴스핌",
-   "pub": "2026-12-17 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
    "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
    "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
    "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
    "press": "뉴시스",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
+   "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
+   "link": "https://www.newspim.com/news/view/20261217000548",
+   "originallink": "https://www.newspim.com/news/view/20261217000548",
+   "press": "뉴스핌",
    "pub": "2026-12-17 12:00",
    "q": "구직급여",
    "rel": false
@@ -1195,6 +1205,106 @@
    "originallink": "https://www.edaily.co.kr/News/Read?newsId=01797446645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "press": "이데일리",
    "pub": "2026-12-19 09:28",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율 등 두 기준을 모두 넘으면 할증 대상이 된다. 경험요율제가 시행되면...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508870?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219029700530?input=1195m",
+   "press": "연합뉴스",
+   "pub": "2026-12-19 10:23",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기 고용·해고 잦은 사업장 고용보험료 최대 40% 더 낸다",
+   "desc": "실업급여 수급 자격을 인정받은 이직자 가운데 단기 근속자가 차지하는 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 각각 정해진 기준을 모두 초과해야 할증 대상에 포함된다. 다만...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095164",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095164",
+   "press": "jnilbo.com",
+   "pub": "2026-12-19 10:31",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기고용 잦은 기업 고용보험료 최대 40% 할증",
+   "desc": "최근 3년간 실업급여 수급 자격을 인정받은 이직자 가운데 단기 근속자가 차지하는 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 보험료가 할증된다. 할증 한도는...",
+   "link": "https://www.kbmaeil.com/article/20261219500048",
+   "originallink": "https://www.kbmaeil.com/article/20261219500048",
+   "press": "kbmaeil.com",
+   "pub": "2026-12-19 10:32",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기 고용·해고 잦은 기업에 고용보험료 최대 40% 할증",
+   "desc": "이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장이 낸 실업급여 보험료 대비 구직급여 지급액 비율 등 두 가지 요건을 모두 초과하면 할증 대상이 된다. 제도가 시행되면 대상 기업의...",
+   "link": "https://n.news.naver.com/mnews/article/029/0003065261?sid=100",
+   "originallink": "https://www.dt.co.kr/article/12101399?ref=naver",
+   "press": "디지털타임스",
+   "pub": "2026-12-19 10:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "바이낸스 8.5조 원 해킹 뒤엔 북한 위장회사…'가짜' 블록체인스타트업",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411656?sid=104",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630&plink=ORI&cooper=NAVER",
+   "press": "news.sbs.co.kr",
+   "pub": "2026-12-19 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
+   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "press": "wolyo.co.kr",
+   "pub": "2026-12-19 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기 고용 반복 기업에 고용보험료 최대 40% 할증…법사위 통과",
+   "desc": "직전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 현재 실업급여 보험료율은...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612190013",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612190013",
+   "press": "sentv.co.kr",
+   "pub": "2026-12-19 10:52",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"실업급여 펑펑 나가더니\"…직원 줄퇴사한 회사에 보험료 할증",
+   "desc": "단기 근속 이직자가 많고 낸 보험료에 비해 구직급여가 많이 나간 사업장은 사업주 실업급여 보험료가 최대 40% 오를 수 있다. 국회의사당 전경.(사진=연합뉴스) 19일 국회 의안정보시스템에 따르면 법제사법위원회는...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427959?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01931926645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub": "2026-12-19 11:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "국민연금 기준소득월액 변경 신청서 전용화 추진…22일까지 입법예고 의...",
+   "desc": "보험 가입 자격을 처음 신고하는 서류와 소득이 달라진 뒤 보험료 산정 기준을 고치는 신청서의 용도를 나눠 안내하는 구성이다. 복지부는 고용보험 등 관련 법령이 바뀐 내용을 반영해 국민연금 민원 서식과 4대...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853232",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853232",
+   "press": "jemin.com",
+   "pub": "2026-12-19 14:06",
+   "q": "고용보험 가입자",
+   "rel": false
+  },
+  {
+   "title": "바이낸스 해킹 배후에 北 '가짜 스타트업'… 마이마이 통해 엔지니어 접...",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근했다....",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3458821",
+   "originallink": "https://www.newscj.com/news/articleView.html?idxno=3458821",
+   "press": "천지일보",
+   "pub": "2026-12-19 15:08",
    "q": "구직급여",
    "rel": false
   }
