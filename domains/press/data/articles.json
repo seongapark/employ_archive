@@ -16328,6 +16328,100 @@
      "정년연장",
      "행렬"
     ]
+   },
+   {
+    "title": "해고 잦고 단기 고용 많은 기업, 고용보험료 최대 40% 할증",
+    "url": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990123.html",
+    "press": "news.tvchosun.com",
+    "pub": "2026-12-19 18:20",
+    "cites": false,
+    "judged": true,
+    "why": "고용보험 경험요율제 개편 설명",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "고용보험료",
+     "단기",
+     "최대",
+     "할증"
+    ]
+   },
+   {
+    "title": "최저임금 1만 700원·연금요율 10%·월세공제 1400만원…2027년 새해 달라...",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567518447683",
+    "press": "megaeconomy.co.kr",
+    "pub": "2026-12-20 08:12",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 달라지는 제도 모음",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "달라",
+     "새해",
+     "연금요율",
+     "월세공제",
+     "최저임금"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액도 '껑충'",
+    "url": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200006&t=NN",
+    "press": "wowtv.co.kr",
+    "pub": "2026-12-20 08:25",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 수급자 분석",
+    "hits": [
+     "연령:60세이상",
+     "지표:지급액"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "껑충"
+    ]
+   },
+   {
+    "title": "실업급여 받는 3명 중 1명은 ‘60세 이상’",
+    "url": "https://magazine.hankyung.com/business/article/202612200701b",
+    "press": "한국경제",
+    "pub": "2026-12-20 08:47",
+    "cites": false,
+    "judged": true,
+    "why": "고령층 실업급여 비중 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
+    "url": "https://www.hankyung.com/article/2026122006937",
+    "press": "한국경제",
+    "pub": "2026-12-20 08:50",
+    "cites": false,
+    "judged": true,
+    "why": "실업급여 제도 문제 지적",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "어찌할꼬"
+    ]
    }
   ]
  }

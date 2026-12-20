@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-19 17:30",
+ "collected_at": "2026-12-20 09:01",
  "volume": {
-  "collected": 119,
-  "articles": 31,
-  "press": 27,
+  "collected": 137,
+  "articles": 36,
+  "press": 31,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29928,
+   "api_total": 29933,
    "fetched": 100,
    "truncated": false,
-   "in_window": 35,
-   "relevant": 31,
-   "new": 35
+   "in_window": 40,
+   "relevant": 36,
+   "new": 40
   },
   {
    "query": "구직급여",
-   "api_total": 95747,
+   "api_total": 95757,
    "fetched": 100,
    "truncated": false,
-   "in_window": 73,
-   "relevant": 1,
-   "new": 71
+   "in_window": 83,
+   "relevant": 2,
+   "new": 77
   },
   {
    "query": "구인배수",
@@ -44,12 +44,12 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18898,
+   "api_total": 18904,
    "fetched": 100,
    "truncated": false,
-   "in_window": 16,
+   "in_window": 22,
    "relevant": 14,
-   "new": 2
+   "new": 8
   },
   {
    "query": "건설업 고용보험",
@@ -71,12 +71,12 @@
   },
   {
    "query": "전자·통신 고용보험",
-   "api_total": 3754,
+   "api_total": 3755,
    "fetched": 100,
    "truncated": false,
-   "in_window": 3,
+   "in_window": 4,
    "relevant": 3,
-   "new": 0
+   "new": 1
   },
   {
    "query": "기계장비 고용보험",
@@ -424,6 +424,56 @@
    "press": "mediatoday.co.kr",
    "pub": "2026-12-19 17:18",
    "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "해고 잦고 단기 고용 많은 기업, 고용보험료 최대 40% 할증",
+   "desc": "경험요율제는 보험가입자의 과거 손실경험을 반영하여 미래의 보험요율을 결정하는 방식으로, 무분별한 단기 일자리 양산을 억제하고 고용 안정을 유도하겠다는 취지로 마련됐다. 적용 대상은 매년 6월 30일 기준으로...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658460?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990123.html",
+   "press": "news.tvchosun.com",
+   "pub": "2026-12-19 18:20",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "최저임금 1만 700원·연금요율 10%·월세공제 1400만원…2027년 새해 달라...",
+   "desc": "건강보험료율은 동결되지만 장기요양보험료율이 인상되면서 직장인과 사업주, 지역가입자 모두 매달... 2027년 1월 1일부터 근로자 고용보험 가입 기준이 기존 '월 60시간(주 15시간) 이상 근로시간'에서 '월 보수...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567518447683",
+   "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065567518447683",
+   "press": "megaeconomy.co.kr",
+   "pub": "2026-12-20 08:12",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액도 '껑충'",
+   "desc": "고용보험 가입자 규모와 비교해도 고령층의 실업급여 수급 비중은 젊은 층보다 높았다. 국가데이터처에 따르면 올해 10월 전체 고용보험 피보험자 1천604만2천732명 가운데 60세 이상은 307만7천988명으로 19.2%를...",
+   "link": "https://n.news.naver.com/mnews/article/215/0001276830?sid=101",
+   "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612200006&t=NN",
+   "press": "wowtv.co.kr",
+   "pub": "2026-12-20 08:25",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 받는 3명 중 1명은 ‘60세 이상’",
+   "desc": "고용보험 가입자 비중과 비교해도 고령층의 실업급여 수급 비중은 높았다. 올해 10월 전체 고용보험 피보험자 가운데 60세 이상은 19.2%였지만 실업급여 수급자 중에서는 33.4%를 차지했다. 반면 39세 이하의 경우...",
+   "link": "https://n.news.naver.com/mnews/article/050/0000114719?sid=101",
+   "originallink": "https://magazine.hankyung.com/business/article/202612200701b",
+   "press": "한국경제",
+   "pub": "2026-12-20 08:47",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "\"답 없는 실업급여를 어찌할꼬\"…수급자 3명 중 1명 60세 이상",
+   "desc": "고용보험 가입자 규모와 비교해도 고령층의 실업급여 수급 비중은 두드러진다. 국가데이터처에 따르면 올해 10월 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다. 반면...",
+   "link": "https://n.news.naver.com/mnews/article/015/0005367665?sid=101",
+   "originallink": "https://www.hankyung.com/article/2026122006937",
+   "press": "한국경제",
+   "pub": "2026-12-20 08:50",
+   "q": "고용보험 가입자, 구직급여",
    "rel": true
   }
  ],
@@ -819,21 +869,21 @@
    "rel": false
   },
   {
-   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
-   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
-   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
-   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
-   "press": "뉴시스",
-   "pub": "2026-12-17 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
    "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
    "link": "https://www.newspim.com/news/view/20261217000548",
    "originallink": "https://www.newspim.com/news/view/20261217000548",
    "press": "뉴스핌",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
+   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
+   "press": "뉴시스",
    "pub": "2026-12-17 12:00",
    "q": "구직급여",
    "rel": false
@@ -1209,16 +1259,6 @@
    "rel": false
   },
   {
-   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율 등 두 기준을 모두 넘으면 할증 대상이 된다. 경험요율제가 시행되면...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016508870?sid=102",
-   "originallink": "https://www.yna.co.kr/view/AKR20261219029700530?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-19 10:23",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "단기 고용·해고 잦은 사업장 고용보험료 최대 40% 더 낸다",
    "desc": "실업급여 수급 자격을 인정받은 이직자 가운데 단기 근속자가 차지하는 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 각각 정해진 기준을 모두 초과해야 할증 대상에 포함된다. 다만...",
    "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095164",
@@ -1249,21 +1289,21 @@
    "rel": false
   },
   {
-   "title": "바이낸스 8.5조 원 해킹 뒤엔 북한 위장회사…'가짜' 블록체인스타트업",
-   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
-   "link": "https://n.news.naver.com/mnews/article/055/0001411656?sid=104",
-   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630&plink=ORI&cooper=NAVER",
-   "press": "news.sbs.co.kr",
-   "pub": "2026-12-19 10:46",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
    "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
    "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
    "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
    "press": "wolyo.co.kr",
+   "pub": "2026-12-19 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "바이낸스 8.5조 원 해킹 뒤엔 북한 위장회사…'가짜' 블록체인스타트업",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411656?sid=104",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630&plink=ORI&cooper=NAVER",
+   "press": "news.sbs.co.kr",
    "pub": "2026-12-19 10:46",
    "q": "구직급여",
    "rel": false
@@ -1306,6 +1346,146 @@
    "press": "천지일보",
    "pub": "2026-12-19 15:08",
    "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "북한, 바이낸스 해킹 위해 '유령 회사' 차려…내부 AI 코딩 도구 접근",
+   "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직 사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
+   "link": "https://n.news.naver.com/mnews/article/057/0001983400?sid=104",
+   "originallink": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00008&news_seq_no=5237260",
+   "press": "매일경제",
+   "pub": "2026-12-19 17:55",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
+   "desc": "이 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과, 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율 등 두 기준을 모두 넘으면 할증 대상이 된다. 경험요율제가 시행되면...",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889856",
+   "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=889856",
+   "press": "gokorea.kr",
+   "pub": "2026-12-19 20:18",
+   "q": "구직급여, 구직급여",
+   "rel": false
+  },
+  {
+   "title": "[특별좌담] “목소리는 근거로, 근거는 정책으로…서울, 중장년 경력에...",
+   "desc": "내일배움카드 훈련 성과를 보면 전기·전자·통신·설비 계열의 취업 성과가 높았다. 운영·관리, 규정 준수... 고용보험 같은 행정 데이터를 훈련 참여 기록과 연결하면 어떤 훈련이 어떤 일자리로 이어지고, 그 일이...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739315?sid=102",
+   "originallink": "https://biz.heraldcorp.com/article/10974872?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-19 21:58",
+   "q": "전자·통신 고용보험",
+   "rel": false
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 1인당 지급액 181만원…노동시장 고령화에 정년연장도...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509297?sid=101",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219052600002?input=1195m",
+   "press": "연합뉴스",
+   "pub": "2026-12-20 05:43",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
+   "desc": "2036년 수혜자 61만명으로 정점…제조업·상용직 집중 이 보고서는 고용보험 행정자료를 활용해 2024년 6월 기준 1968년생 취업자 61만4천명 가운데 외국인과 공무원, 월 60시간 미만 근로자, 계약직 등을 제외한...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509294?sid=101",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219043600002?input=1195m",
+   "press": "연합뉴스",
+   "pub": "2026-12-20 05:43",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "실업급여, 3명 중 1명은 ‘60세 이상’ 수급자였다",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하기 때문에 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 고령자 실업급여 지급액도 늘었다. 올해 10월 60세...",
+   "link": "https://n.news.naver.com/mnews/article/005/0001892250?sid=101",
+   "originallink": "https://www.kmib.co.kr/article/20261220500042",
+   "press": "국민일보",
+   "pub": "2026-12-20 07:11",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'아빠는 계속 돈 벌 수 있잖아요'…우려했던 일 현실 되나",
+   "desc": "상대적으로 고용 안정성이 높은 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되면서... 보사연이 2024년 12월 발표한 '고령자고용 정책과 정년연장' 보고서의 고용보험 행정자료 분석이 근거다....",
+   "link": "https://n.news.naver.com/mnews/article/015/0005367660?sid=101",
+   "originallink": "https://www.hankyung.com/article/2026122006147",
+   "press": "한국경제",
+   "pub": "2026-12-20 07:28",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "삼성전자, UAE 정부와 '고객 확보' 맞손…현지 근로자에 최대 30% 할인",
+   "desc": "민간기업에 취업한 자국민에게 급여 보조금과 자녀수당 등을 지급하고 구직자에게 직업교육과 일자리 알선 서비스를 제공한다. 당초 5년간 운영할 계획이었으나 지난 4월 운영 기한을 오는 2040년까지 연장했다. UAE...",
+   "link": "https://www.theguru.co.kr/news/article.html?no=111286",
+   "originallink": "https://www.theguru.co.kr/news/article.html?no=111286",
+   "press": "theguru.co.kr",
+   "pub": "2026-12-20 07:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "동네 일자리도 바늘구멍…주민자치회 직원 채용에 '131명'",
+   "desc": "전남광주 동 주민자치회 사무국 직원 채용에 구직자들이 이례적으로 몰리고 있다. 한 명을 뽑는 채용에... 급여는 2027년 전남광주 생활임금 시간당 1만3440원을 기준으로 한 월 280만8960원 수준으로 책정됐다. 4대 보험에...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394323?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261220_0003916148",
+   "press": "뉴시스",
+   "pub": "2026-12-20 07:52",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "65세 정년연장 땐 2036년 61만명 …‘상용직 쏠림·청년 절벽’ 숙제",
+   "desc": "정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 예상된다.... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739342?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10974896?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-20 08:20",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "'정년연장 첫 수혜' 11만명...2036년엔 61만명으로 불어난다",
+   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업에 집중될 전망이다. 정부는 재정경제부 중심의... 근거는 보사연이 지난 2024년 12월 발표한 '고령자고용 정책과 정년연장' 보고서의 고용보험 분석이다....",
+   "link": "https://n.news.naver.com/mnews/article/014/0005621729?sid=102",
+   "originallink": "https://www.fnnews.com/news/202612200813214822",
+   "press": "파이낸셜뉴스",
+   "pub": "2026-12-20 08:32",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "정년연장 첫 수혜 대상 11만명…10년 뒤엔 60만명 넘긴다",
+   "desc": "특히 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 예상되면서... 보고서는 고용보험 행정자료를 이용해 2024년 6월 기준 1968년생 취업자 61만4000명 가운데 외국인과 공무원, 월...",
+   "link": "https://n.news.naver.com/mnews/article/025/0003573795?sid=102",
+   "originallink": "https://www.joongang.co.kr/article/25489092",
+   "press": "중앙일보",
+   "pub": "2026-12-20 08:35",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "60세 이상 실업급여 총액 3531억원, 3명 중 1명 수령…17년 새 7배 육박",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 고령자 실업급여 지급액도 늘었다. 올해 10월 60세...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739349?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10974908?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-20 08:41",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "68년생부터 퇴직 늦어진다…내 정년은?",
+   "desc": "근무하는 고용보험 피보험자는 11만 1천595명으로 집계됐습니다. 1968년생 취업자 5명 중 1명에도 못 미치는... 혜택은 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 보입니다. 2037년...",
+   "link": "https://n.news.naver.com/mnews/article/374/0000550360?sid=101",
+   "originallink": "https://biz.sbs.co.kr/article_hub/20000353892?division=NAVER",
+   "press": "biz.sbs.co.kr",
+   "pub": "2026-12-20 08:49",
+   "q": "제조업 고용보험",
    "rel": false
   }
  ]
