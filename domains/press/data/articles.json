@@ -16013,23 +16013,23 @@
     ]
    },
    {
-    "title": "[경제 포커스] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+    "title": "[경제 시그널] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
     "press": "moneystorm.kr",
     "pub": "2026-12-16 10:52",
-    "cites": false,
+    "cites": true,
     "judged": true,
-    "why": "청년 고용 분석 기획, 통계청 조사 중심",
+    "why": "청년 가입자 통계로 고용난 진단",
     "hits": [
      "산업:반도체(전자·통신)",
      "연령:청년"
     ],
     "tone": [],
     "stance": "부정",
-    "focus": "",
+    "focus": "언급",
     "kw": [
      "성장률",
-     "포커스",
+     "시그널",
      "호황"
     ]
    },
@@ -16421,6 +16421,580 @@
     "focus": "",
     "kw": [
      "어찌할꼬"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 줄었는데…60세 이상은 늘어 ‘3명 중 1명’",
+    "url": "https://biz.heraldcorp.com/article/10974932?ref=naver",
+    "press": "헤럴드경제",
+    "pub": "2026-12-20 09:06",
+    "cites": false,
+    "judged": true,
+    "why": "10월 실업급여 수급자 재가공 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "줄었는데"
+    ]
+   },
+   {
+    "title": "실업급여 3명 중 1명 60세 이상⋯17년 새 6.7배",
+    "url": "https://www.etoday.co.kr/news/view/2663028",
+    "press": "이투데이",
+    "pub": "2026-12-20 09:10",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령층 수급 17년 추이 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "“일할 곳 없다”… 실업급여 3명 중 1명이 ‘60세 이상’",
+    "url": "https://economist.co.kr/article/view/ecn202612200001",
+    "press": "economist.co.kr",
+    "pub": "2026-12-20 09:13",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령층 수급액 재가공 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "일할"
+    ]
+   },
+   {
+    "title": "실업급여 받는 3명 중 1명 60세 이상···고령층 수급자 17년 새 6.7배",
+    "url": "https://www.seoulfn.com/news/articleView.html?idxno=646273",
+    "press": "seoulfn.com",
+    "pub": "2026-12-20 09:34",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 피보험자 인용",
+    "hits": [
+     "연령:60세이상",
+     "연령:고령"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령층"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 '60세 이상'…17년새 6.7배↑",
+    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2321789",
+    "press": "daejonilbo.com",
+    "pub": "2026-12-20 09:46",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 수치 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "년새"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 고령층…17년 새 6.7배↑",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01302166645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "press": "이데일리",
+    "pub": "2026-12-20 09:59",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 수치 분석",
+    "hits": [
+     "연령:고령"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령층"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명 60세 이상…17년 새 6.7배↑",
+    "url": "https://www.dailian.co.kr/news/view/1729500/?sc=Naver",
+    "press": "dailian.co.kr",
+    "pub": "2026-12-20 10:57",
+    "cites": false,
+    "judged": true,
+    "why": "10월 기준 고령층 수급 비중",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 60세 이상",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/20/EAQEZZIXSJGEREGSH4WSG3ZYXM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "press": "조선일보",
+    "pub": "2026-12-20 11:16",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급 비중 33.4%",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "우울한 노년 … 실업급여 수급자 3명 중 1명이 '60세 이상'",
+    "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050034.html",
+    "press": "biz.newdaily.co.kr",
+    "pub": "2026-12-20 11:40",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 수치 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "노년"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 '60세 이상'…17년 새 6.7배 급증",
+    "url": "https://www.ngonews.kr/news/articleView.html?idxno=246585",
+    "press": "ngonews.kr",
+    "pub": "2026-12-20 11:48",
+    "cites": false,
+    "judged": true,
+    "why": "고령 수급 추이·정년연장 쟁점",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [
+     "급증"
+    ],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "고령층도 퇴직 후 재취업 난항..실업급여 수급자 3명 중 1명은 60세 이상",
+    "url": "https://kpenews.com/View.aspx?No=4366677",
+    "press": "kpenews.com",
+    "pub": "2026-12-20 11:50",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령층 재취업 난항 분석",
+    "hits": [
+     "연령:60세이상",
+     "연령:고령"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령층",
+     "난항",
+     "퇴직"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명이 60세 이상…노동시장 고령화 심각",
+    "url": "http://www.newsfc.co.kr/news/articleView.html?idxno=83306",
+    "press": "newsfc.co.kr",
+    "pub": "2026-12-20 12:06",
+    "cites": false,
+    "judged": true,
+    "why": "고용행정통계 재가공 고령화 분석",
+    "hits": [
+     "연령:60세이상",
+     "연령:고령"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령화",
+     "심각"
+    ]
+   },
+   {
+    "title": "1인당 수령액도 전체 평균 추월…실업급여 3명 중 1명 ‘60세 이상’",
+    "url": "http://www.joseilbo.com/news/news_read.php?uid=582230&class=33&grp=",
+    "press": "joseilbo.com",
+    "pub": "2026-12-20 13:38",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 1인당 수령액 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "수령액",
+     "추월"
+    ]
+   },
+   {
+    "title": "실업급여 받는 ‘60대 이상’, 17년새 6.7배로…월 3531억원",
+    "url": "https://www.donga.com/news/Society/article/all/20261220/135231901/1",
+    "press": "동아일보",
+    "pub": "2026-12-20 14:05",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급액 3531억 분석",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "년새"
+    ]
+   },
+   {
+    "title": "“17년 새 6.7배↑”...실업급여 3명 중 1명 ‘60대’가 된 이유",
+    "url": "https://www.ekn.kr/web/view.php?key=20261220027085751",
+    "press": "ekn.kr",
+    "pub": "2026-12-20 14:06",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급 쏠림 분석",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "이유"
+    ]
+   },
+   {
+    "title": "노동시장 고령화에 실업급여 수급자도 고령화…60세 이상 33.4%",
+    "url": "https://www.ajunews.com/view/20261220141015170",
+    "press": "아주경제",
+    "pub": "2026-12-20 14:28",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급 비중 재가공",
+    "hits": [
+     "연령:60세이상",
+     "연령:고령"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "고령화"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 6.7배로 늘어",
+    "url": "https://www.hidomin.com/news/articleView.html?idxno=734599",
+    "press": "hidomin.com",
+    "pub": "2026-12-20 15:02",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 수치 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명 60세 이상… 17년 새 6.7배",
+    "url": "https://www.newscj.com/news/articleView.html?idxno=3458956",
+    "press": "천지일보",
+    "pub": "2026-12-20 15:34",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급 비중 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "정년 연장되면 10년 뒤 61만명 혜택… 그래도 동년배 취업자 5명 중 1명...",
+    "url": "https://www.chosun.com/national/labor/2026/12/20/IABSG3JZEJC6JNVOSGIP6I2FWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "press": "조선일보",
+    "pub": "2026-12-20 15:37",
+    "cites": false,
+    "judged": true,
+    "why": "보사연 보고서 기반 정년연장 추산",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "동년배",
+     "정년",
+     "취업자",
+     "혜택"
+    ]
+   },
+   {
+    "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
+    "url": "https://www.kyeonggi.com/article/20261220580159",
+    "press": "kyeonggi.com",
+    "pub": "2026-12-20 15:51",
+    "cites": false,
+    "judged": true,
+    "why": "10월 수치로 정년연장 논의 조명",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "변수",
+     "연장",
+     "정년"
+    ]
+   },
+   {
+    "title": "대구·경북 실업급여 수급자 38.5%가 60세 이상…전국 평균 웃돌아",
+    "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094922",
+    "press": "kyongbuk.co.kr",
+    "pub": "2026-12-20 16:20",
+    "cites": false,
+    "judged": true,
+    "why": "대구경북 실업급여 고령화, 10월 지역 통계",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "경북",
+     "대구",
+     "웃돌",
+     "전국"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 60세 이상…17년 새 6.7배 '껑충'",
+    "url": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237349",
+    "press": "매일경제",
+    "pub": "2026-12-20 17:28",
+    "cites": false,
+    "judged": true,
+    "why": "10월 실업급여 수급자 연령 분석",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "껑충"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어",
+    "url": "https://www.newsis.com/view/NISX20261220_0003916529",
+    "press": "뉴시스",
+    "pub": "2026-12-20 17:35",
+    "cites": false,
+    "judged": true,
+    "why": "10월 수급자·지급액 통계 별건",
+    "hits": [
+     "연령:60세이상",
+     "지표:지급액"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "고령층 실업급여 19만명 돌파…1인당 지급액도 전체 평균 추월",
+    "url": "https://www.globalepic.co.kr/view.php?ud=2026122017305943137cc35ccc5c_29",
+    "press": "globalepic.co.kr",
+    "pub": "2026-12-20 17:36",
+    "cites": false,
+    "judged": true,
+    "why": "국가데이터처 10월 고령 수급 분석",
+    "hits": [
+     "연령:고령",
+     "지표:지급액"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령층",
+     "돌파",
+     "추월"
+    ]
+   },
+   {
+    "title": "실업급여 타는 60세 이상 17년 만에 6.7배…수급자의 33.4%",
+    "url": "https://www.jemin.com/news/articleView.html?idxno=853733",
+    "press": "jemin.com",
+    "pub": "2026-12-20 22:46",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급 쏠림 기사",
+    "hits": [
+     "연령:60세이상"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "강원 실업급여 지급자 5명 중 2명이 고령자…10년 새 3배 넘게 급증",
+    "url": "https://www.kwnews.co.kr/article/20261220501141",
+    "press": "kwnews.co.kr",
+    "pub": "2026-12-21 00:02",
+    "cites": false,
+    "judged": true,
+    "why": "강원 고령 실업급여 지역 통계",
+    "hits": [
+     "연령:고령",
+     "지표:지급자"
+    ],
+    "tone": [
+     "급증"
+    ],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "강원",
+     "고령자",
+     "넘게"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 33%가 60세 이상 고령층… 17년 새 6.7배로 급증",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/21/P3YBTIGXZFCXNI3PBJJG7JZ6KQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "press": "조선일보",
+    "pub": "2026-12-21 00:33",
+    "cites": false,
+    "judged": true,
+    "why": "10월 기준 고령 수급 비중 보도",
+    "hits": [
+     "연령:60세이상",
+     "연령:고령"
+    ],
+    "tone": [
+     "급증"
+    ],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "고령층"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명중 1명 60세 이상, 17년새 6.7배… 지급액도 평균 웃...",
+    "url": "https://www.donga.com/news/Society/article/all/20261220/135234880/2",
+    "press": "동아일보",
+    "pub": "2026-12-21 04:33",
+    "cites": false,
+    "judged": true,
+    "why": "10월 수급자 고령화 보도",
+    "hits": [
+     "연령:60세이상",
+     "지표:지급액"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "년새",
+     "명중"
+    ]
+   },
+   {
+    "title": "육아휴직자 10명 중 3명 ‘아빠’?…노동부는 4명이라는데 어떻게 다른...",
+    "url": "https://www.segye.com/newsView/20261220508848?OutUrl=naver",
+    "press": "세계일보",
+    "pub": "2026-12-21 05:02",
+    "cites": false,
+    "judged": true,
+    "why": "육아휴직 통계 집계방식 차이 해설",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "다른",
+     "명이라는데",
+     "아빠",
+     "어떻게",
+     "육아휴직자"
+    ]
+   },
+   {
+    "title": "청년 일자리 28만5000개 감소…AI 노출 높은 업종에 집중",
+    "url": "https://www.dailyt.co.kr/article/view/dlt202612190005",
+    "press": "dailyt.co.kr",
+    "pub": "2026-12-21 08:02",
+    "cites": true,
+    "judged": true,
+    "why": "11월 상시가입자 27만8천명 증가 인용",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "노출",
+     "업종"
+    ]
+   },
+   {
+    "title": "실업급여 수급자 3명 중 1명은 60세 이상···고용보험 부담 어쩌나",
+    "url": "https://www.smartbizn.com/news/articleView.html?idxno=162979",
+    "press": "smartbizn.com",
+    "pub": "2026-12-21 08:28",
+    "cites": false,
+    "judged": true,
+    "why": "10월 고령 수급과 기금 부담 지적",
+    "hits": [
+     "연령:60세이상",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "부담",
+     "어쩌"
     ]
    }
   ]

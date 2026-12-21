@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-20 09:01",
+ "collected_at": "2026-12-21 09:56",
  "volume": {
-  "collected": 137,
-  "articles": 36,
-  "press": 31,
-  "queries": 11
+  "collected": 160,
+  "articles": 67,
+  "press": 56,
+  "queries": 3
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29933,
+   "api_total": 29963,
    "fetched": 100,
    "truncated": false,
-   "in_window": 40,
-   "relevant": 36,
-   "new": 40
+   "in_window": 71,
+   "relevant": 67,
+   "new": 70
   },
   {
    "query": "구직급여",
-   "api_total": 95757,
-   "fetched": 100,
+   "api_total": 95789,
+   "fetched": 200,
    "truncated": false,
-   "in_window": 83,
-   "relevant": 2,
-   "new": 77
+   "in_window": 116,
+   "relevant": 4,
+   "new": 89
   },
   {
    "query": "구인배수",
@@ -41,78 +41,6 @@
    "in_window": 4,
    "relevant": 3,
    "new": 1
-  },
-  {
-   "query": "제조업 고용보험",
-   "api_total": 18904,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 22,
-   "relevant": 14,
-   "new": 8
-  },
-  {
-   "query": "건설업 고용보험",
-   "api_total": 8611,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 10,
-   "relevant": 4,
-   "new": 5
-  },
-  {
-   "query": "비금속광물 고용보험",
-   "api_total": 176,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 1,
-   "relevant": 1,
-   "new": 0
-  },
-  {
-   "query": "전자·통신 고용보험",
-   "api_total": 3755,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 4,
-   "relevant": 3,
-   "new": 1
-  },
-  {
-   "query": "기계장비 고용보험",
-   "api_total": 1921,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 2,
-   "relevant": 2,
-   "new": 0
-  },
-  {
-   "query": "기타운송장비 고용보험",
-   "api_total": 2591,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 2,
-   "relevant": 2,
-   "new": 0
-  },
-  {
-   "query": "29세이하 고용보험",
-   "api_total": 4705,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 25,
-   "relevant": 20,
-   "new": 3
-  },
-  {
-   "query": "30대 고용보험",
-   "api_total": 8129,
-   "fetched": 100,
-   "truncated": false,
-   "in_window": 12,
-   "relevant": 8,
-   "new": 2
   }
  ],
  "articles": [
@@ -123,7 +51,7 @@
    "originallink": "https://www.labortoday.co.kr/news/articleView.html?idxno=238253",
    "press": "labortoday.co.kr",
    "pub": "2026-12-15 06:34",
-   "q": "고용보험 가입자, 구직급여, 구인배수, 제조업 고용보험, 건설업 고용보험, 비금속광물 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자, 구직급여, 구인배수",
    "rel": true
   },
   {
@@ -133,7 +61,7 @@
    "originallink": "http://kor.theasian.asia/archives/425704",
    "press": "kor.theasian.asia",
    "pub": "2026-12-15 07:38",
-   "q": "고용보험 가입자, 제조업 고용보험, 전자·통신 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -143,7 +71,7 @@
    "originallink": "https://biz.heraldcorp.com/article/10969434?ref=naver",
    "press": "헤럴드경제",
    "pub": "2026-12-15 08:53",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -153,7 +81,7 @@
    "originallink": "https://zdnet.co.kr/view/?no=20261215093447",
    "press": "zdnet.co.kr",
    "pub": "2026-12-15 10:05",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -163,7 +91,7 @@
    "originallink": "https://www.sedaily.com/article/20126786?ref=naver",
    "press": "서울경제",
    "pub": "2026-12-15 10:59",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -173,7 +101,7 @@
    "originallink": "https://www.sedaily.com/article/20126787?ref=naver",
    "press": "서울경제",
    "pub": "2026-12-15 11:00",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -183,7 +111,7 @@
    "originallink": "https://www.sisajournal.com/news/articleView.html?idxno=397562",
    "press": "sisajournal.com",
    "pub": "2026-12-15 11:20",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -193,7 +121,7 @@
    "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=750762",
    "press": "polinews.co.kr",
    "pub": "2026-12-15 12:25",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -203,7 +131,7 @@
    "originallink": "https://news.mtn.co.kr/article/2026121509112191716",
    "press": "news.mtn.co.kr",
    "pub": "2026-12-15 15:00",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -213,7 +141,7 @@
    "originallink": "http://www.dailypop.kr/news/articleView.html?idxno=105809",
    "press": "dailypop.kr",
    "pub": "2026-12-15 15:46",
-   "q": "고용보험 가입자, 구인배수, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자, 구인배수",
    "rel": true
   },
   {
@@ -223,7 +151,7 @@
    "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=331632",
    "press": "thepublic.kr",
    "pub": "2026-12-15 16:54",
-   "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험, 전자·통신 고용보험, 기계장비 고용보험, 기타운송장비 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -243,7 +171,7 @@
    "originallink": "https://zdnet.co.kr/view/?no=20261215093809",
    "press": "zdnet.co.kr",
    "pub": "2026-12-15 21:15",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -253,7 +181,7 @@
    "originallink": "https://www.newspim.com/news/view/20261215001092",
    "press": "뉴스핌",
    "pub": "2026-12-16 05:00",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -277,13 +205,13 @@
    "rel": true
   },
   {
-   "title": "[경제 포커스] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
+   "title": "[경제 시그널] 반도체 호황에도 청년 일자리는 얼어붙었다…성장률 4%의...",
    "desc": "이는 고용보험 가입자 통계와 경제활동인구조사라는 서로 다른 통계에서도 청년층의 취업 여건이 여전히 쉽지 않다는 점을 보여준다. ◇ 외환위기·금융위기 때도 청년 고용 충격…이번에는 장기 진입난 청년 고용...",
    "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
    "originallink": "https://www.moneystorm.kr/news/articleView.html?idxno=9652",
    "press": "moneystorm.kr",
    "pub": "2026-12-16 10:52",
-   "q": "고용보험 가입자, 구인배수, 제조업 고용보험, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자, 구인배수",
    "rel": true
   },
   {
@@ -293,7 +221,7 @@
    "originallink": "https://www.joongdo.co.kr/web/view.php?key=20261216010005678",
    "press": "joongdo.co.kr",
    "pub": "2026-12-16 13:14",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -323,7 +251,7 @@
    "originallink": "https://www.ajunews.com/view/20261216111231738",
    "press": "아주경제",
    "pub": "2026-12-16 14:34",
-   "q": "고용보험 가입자, 건설업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -343,7 +271,7 @@
    "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=331846",
    "press": "thepublic.kr",
    "pub": "2026-12-16 16:32",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -353,7 +281,7 @@
    "originallink": "https://www.ddaily.co.kr/page/view/2026121616135619625",
    "press": "ddaily.co.kr",
    "pub": "2026-12-17 05:01",
-   "q": "고용보험 가입자, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -363,7 +291,7 @@
    "originallink": "https://www.eroun.net/news/articleView.html?idxno=99374",
    "press": "eroun.net",
    "pub": "2026-12-17 12:16",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -373,7 +301,7 @@
    "originallink": "http://www.newstomato.com/ReadNews.aspx?no=1324627&inflow=N",
    "press": "뉴스토마토",
    "pub": "2026-12-17 16:52",
-   "q": "고용보험 가입자, 제조업 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -403,7 +331,7 @@
    "originallink": "http://www.dailypop.kr/news/articleView.html?idxno=105888",
    "press": "dailypop.kr",
    "pub": "2026-12-18 10:06",
-   "q": "고용보험 가입자, 제조업 고용보험, 30대 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -423,7 +351,7 @@
    "originallink": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339175",
    "press": "mediatoday.co.kr",
    "pub": "2026-12-19 17:18",
-   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "q": "고용보험 가입자",
    "rel": true
   },
   {
@@ -473,6 +401,316 @@
    "originallink": "https://www.hankyung.com/article/2026122006937",
    "press": "한국경제",
    "pub": "2026-12-20 08:50",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 줄었는데…60세 이상은 늘어 ‘3명 중 1명’",
+   "desc": "고용보험 가입자 가운데 고령층이 차지하는 비중은 20%에 못 미치지만, 실업급여를 받는 인원은 39세 이하보다 많았다. 20일 고용행정통계에 따르면 올해 10월 전체 실업급여 수급자는 58만4509명으로 지난해...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739362?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10974932?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-20 09:06",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 3명 중 1명 60세 이상⋯17년 새 6.7배",
+   "desc": "고용보험 가입자 구성과 비교하면 고령층의 실업급여 수급 비중이 상대적으로 높은 것이다. 고령층 수급자가 늘어나는 배경에는 은퇴 이후에도 경제활동을 이어가려는 인구가 증가하는 반면, 이들의 경력과...",
+   "link": "https://www.etoday.co.kr/news/view/2663028",
+   "originallink": "https://www.etoday.co.kr/news/view/2663028",
+   "press": "이투데이",
+   "pub": "2026-12-20 09:10",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "“일할 곳 없다”… 실업급여 3명 중 1명이 ‘60세 이상’",
+   "desc": "고용보험 가입자 수는 60세 이상이 젊은 층의 절반 수준이지만, 정작 실업급여를 받는 인원은 60세 이상이 더 많은 역전 현상이 벌어졌다. 지출 규모 역시 가파르게 불어났다. 지난 10월 60세 이상에게 나간...",
+   "link": "https://n.news.naver.com/mnews/article/243/0000107387?sid=101",
+   "originallink": "https://economist.co.kr/article/view/ecn202612200001",
+   "press": "economist.co.kr",
+   "pub": "2026-12-20 09:13",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 받는 3명 중 1명 60세 이상···고령층 수급자 17년 새 6.7배",
+   "desc": "고령층의 수급 비중은 고용보험 가입자 구성과 견줘도 상대적으로 높게 나타난다. 국가데이터처 자료를 보면 올해 10월 전체 고용보험 피보험자는 1604만2732명으로 집계됐다. 이 중 60세 이상은 307만7988명으로 전체의...",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=646273",
+   "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=646273",
+   "press": "seoulfn.com",
+   "pub": "2026-12-20 09:34",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 '60세 이상'…17년새 6.7배↑",
+   "desc": "고용보험 가입자 중 고령층 수급 비중도 눈에 띈다. 국가데이터처에 의하면 지난 10월 전체 고용보험 피보험자 1604만 2732명 중 60세 이상은 307만 7988명, 19.2%였다. 39세 이하 고용보험 피보험자는 588만...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000196001?sid=101",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2321789",
+   "press": "daejonilbo.com",
+   "pub": "2026-12-20 09:46",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 고령층…17년 새 6.7배↑",
+   "desc": "고용보험 가입자 규모와 비교해도 고령층의 수급 비중은 두드러진다. 국가데이터처에 따르면 올해 10월 전체 고용보험 피보험자 1604만 2732명 가운데 60세 이상은 307만 7988명으로 19.2%를 차지했다. 반면 60세 이상...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006428125?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01302166645680488&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
+   "pub": "2026-12-20 09:59",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명 60세 이상…17년 새 6.7배↑",
+   "desc": "고용보험 가입자 비중과 비교해도 고령층의 실업급여 수급 비중은 높은 수준이다. 올해 10월 기준 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다. 반면 39세 이하...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003168377?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1729500/?sc=Naver",
+   "press": "dailian.co.kr",
+   "pub": "2026-12-20 10:57",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 60세 이상",
+   "desc": "전체 고용보험 가입자 수와 비교해도 고령층의 실업급여 수급 규모는 상대적으로 컸다. 60세 이상은 고용보험 피보험자의 19.2%(307만7988명)를 차지하는데, 실업급여 수급자 비중은 33.4%로 훨씬 높게 나타났다. 39세...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016410?sid=101",
+   "originallink": "https://www.chosun.com/economy/economy_general/2026/12/20/EAQEZZIXSJGEREGSH4WSG3ZYXM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-20 11:16",
+   "q": "고용보험 가입자, 고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "우울한 노년 … 실업급여 수급자 3명 중 1명이 '60세 이상'",
+   "desc": "고용보험 가입자 규모와 비교하면 고령층의 실업급여 수급 비중은 더욱 두드러진다. 국가데이터처에 따르면 올해 10월 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다....",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050034.html",
+   "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/20/2026122050034.html",
+   "press": "biz.newdaily.co.kr",
+   "pub": "2026-12-20 11:40",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 '60세 이상'…17년 새 6.7배 급증",
+   "desc": "◇고령층 일자리 불안정·정년퇴직 영향…정년 연장 변수 부상 고용보험 가입자 중 60세 이상 비중은 19.2% 수준에 머물러 있지만, 실업급여 수급자 비중(33.4%)은 이를 크게 웃돌고 있다. 올해 11월 기준 전체...",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=246585",
+   "originallink": "https://www.ngonews.kr/news/articleView.html?idxno=246585",
+   "press": "ngonews.kr",
+   "pub": "2026-12-20 11:48",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "고령층도 퇴직 후 재취업 난항..실업급여 수급자 3명 중 1명은 60세 이상",
+   "desc": "고령층의 수급 비중은 고용보험 가입자 구성과 비교해도 두드러진다. 올해 10월 전체 고용보험 피보험자 중 60세 이상은 19.2%였지만 실업급여 수급자에서는 3분의 1을 차지했다. 고령층이 경제활동을 이어가는...",
+   "link": "https://kpenews.com/View.aspx?No=4366677",
+   "originallink": "https://kpenews.com/View.aspx?No=4366677",
+   "press": "kpenews.com",
+   "pub": "2026-12-20 11:50",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명이 60세 이상…노동시장 고령화 심각",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. ▲고용행정통계 재가공 60세이상 실업급여  지급액...",
+   "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83306",
+   "originallink": "http://www.newsfc.co.kr/news/articleView.html?idxno=83306",
+   "press": "newsfc.co.kr",
+   "pub": "2026-12-20 12:06",
+   "q": "구직급여",
+   "rel": true
+  },
+  {
+   "title": "1인당 수령액도 전체 평균 추월…실업급여 3명 중 1명 ‘60세 이상’",
+   "desc": "고령층의 수급 비중은 고용보험 가입자 구성과 비교해도 두드러진다. 국가데이터처에 따르면 올해 10월 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다. 가입자 5명 중...",
+   "link": "https://n.news.naver.com/mnews/article/123/0002396567?sid=102",
+   "originallink": "http://www.joseilbo.com/news/news_read.php?uid=582230&class=33&grp=",
+   "press": "joseilbo.com",
+   "pub": "2026-12-20 13:38",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 받는 ‘60대 이상’, 17년새 6.7배로…월 3531억원",
+   "desc": "고용보험 가입자와 비교해도 고령층의 실업급여 수급은 상대적으로 컸다. 10월 기준 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다. 고용보험은 가입자 5명 중 1명꼴로...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003771037?sid=102",
+   "originallink": "https://www.donga.com/news/Society/article/all/20261220/135231901/1",
+   "press": "동아일보",
+   "pub": "2026-12-20 14:05",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "“17년 새 6.7배↑”...실업급여 3명 중 1명 ‘60대’가 된 이유",
+   "desc": "고용보험 가입자 규모와 비교하면 고령층의 실업급여 수급 쏠림 현상은 더욱 뚜렷해진다. 국가데이터처 자료를 보면 올해 10월 기준 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명(19.2...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261220027085751",
+   "originallink": "https://www.ekn.kr/web/view.php?key=20261220027085751",
+   "press": "ekn.kr",
+   "pub": "2026-12-20 14:06",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "노동시장 고령화에 실업급여 수급자도 고령화…60세 이상 33.4%",
+   "desc": "고령층은 고용보험 가입자에서 차지하는 비중에 비해 실업급여 수급자에서 차지하는 비중이 높았다. 올해 10월 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다....",
+   "link": "https://www.ajunews.com/view/20261220141015170",
+   "originallink": "https://www.ajunews.com/view/20261220141015170",
+   "press": "아주경제",
+   "pub": "2026-12-20 14:28",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 6.7배로 늘어",
+   "desc": "고용보험 가입자 규모를 고려하면 고령층의 실업급여 수급 비중은 더욱 두드러진다. 국가데이터처 자료를 보면 올해 10월 기준 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를...",
+   "link": "https://www.hidomin.com/news/articleView.html?idxno=734599",
+   "originallink": "https://www.hidomin.com/news/articleView.html?idxno=734599",
+   "press": "hidomin.com",
+   "pub": "2026-12-20 15:02",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명 60세 이상… 17년 새 6.7배",
+   "desc": "고용보험 가입자 규모와 비교해도 고령층의 실업급여 수급 비중은 눈에 띈다. 올해 10월 기준 고용보험 전체 피보험자 1604만 2732명 가운데 60세 이상은 307만 7988명으로 19.2%를 차지했다. 반면 실업급여 수급자 중...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3458956",
+   "originallink": "https://www.newscj.com/news/articleView.html?idxno=3458956",
+   "press": "천지일보",
+   "pub": "2026-12-20 15:34",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "정년 연장되면 10년 뒤 61만명 혜택… 그래도 동년배 취업자 5명 중 1명...",
+   "desc": "20일 한국보건사회연구원이 2024년 발표한 ‘고령자고용 정책과 정년연장’ 보고서에 수록된 연령별 고용보험 가입자 분포에 민주당의 정년 연장 방안을 적용해 추산한 결과다. 민주당 정년연장특별위원장인...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016444?sid=102",
+   "originallink": "https://www.chosun.com/national/labor/2026/12/20/IABSG3JZEJC6JNVOSGIP6I2FWE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-20 15:37",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
+   "desc": "고용보험 가입자는 젊은 층이 더 많지만 실업급여를 받는 사람은 오히려 고령층이 많았다. 국가데이터처 자료를 보면 올해 10월 기준 39세 이하 고용보험 피보험자는 588만5천558명으로 60세 이상(307만7천988명)의 두...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137487?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261220580159",
+   "press": "kyeonggi.com",
+   "pub": "2026-12-20 15:51",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "대구·경북 실업급여 수급자 38.5%가 60세 이상…전국 평균 웃돌아",
+   "desc": "노동시장 고령화는 고용보험 가입자 구조에서도 확인됐다. 올해 10월 대구·경북 고용보험 전체 피보험자 125만7898명 중 60세 이상 인구는 29만724명으로, 전체의 23.1%를 차지했다. 이는 전국(19.2%)보다 3.9%p...",
+   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094922",
+   "originallink": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094922",
+   "press": "kyongbuk.co.kr",
+   "pub": "2026-12-20 16:20",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 60세 이상…17년 새 6.7배 '껑충'",
+   "desc": "고용보험 가입자 중 60세 이상이 차지하는 비중은 19.2%에 불과하지만, 실업급여 수급자 비중은 이를 크게 넘긴 것입니다. 실업급여는 고용보험 적용 사업장에서 퇴직 전 18개월 동안 피보험단위기간이 180일 이상인...",
+   "link": "https://n.news.naver.com/mnews/article/057/0001983468?sid=101",
+   "originallink": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237349",
+   "press": "매일경제",
+   "pub": "2026-12-20 17:28",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어",
+   "desc": "고용보험 가입자 비중과 비교해도 고령층의 실업급여 수급 비중은 상대적으로 높았다. 올해 10월 전체 고용보험 피보험자 1604만2732명 중 60세 이상은 307만7988명(19.2%)이었다. 고용보험 가입자 중 60세 이상...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014395123?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261220_0003916529",
+   "press": "뉴시스",
+   "pub": "2026-12-20 17:35",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "고령층 실업급여 19만명 돌파…1인당 지급액도 전체 평균 추월",
+   "desc": "청년층 추월한 고령 수급…일자리 미스매치가 키운 구조적 변화 연령별 고용보험 가입자 대비 수급 강도를 따져보면 고령층의 체감 압박은 더 선명하다. 국가데이터처 기준 10월 전체 피보험자 1천604만2천732명 중...",
+   "link": "https://www.globalepic.co.kr/view.php?ud=2026122017305943137cc35ccc5c_29",
+   "originallink": "https://www.globalepic.co.kr/view.php?ud=2026122017305943137cc35ccc5c_29",
+   "press": "globalepic.co.kr",
+   "pub": "2026-12-20 17:36",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 타는 60세 이상 17년 만에 6.7배…수급자의 33.4%",
+   "desc": "고용보험 가입자 통계와 비교하면 고령층의 수급 쏠림은 더 분명하다. 지난 10월 전체 피보험자 16,042,732명을 연령별로 나눠 보면 60세 이상이 3,077,988명으로 19.2%다. 수급자 비중(33.4%)이 이보다 14.2%포인트 높은...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853733",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853733",
+   "press": "jemin.com",
+   "pub": "2026-12-20 22:46",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "강원 실업급여 지급자 5명 중 2명이 고령자…10년 새 3배 넘게 급증",
+   "desc": "60세 이상 고용보험 가입자도 매년 늘고 있다. 같은 달 기준 도내 고용보험 가입자 38만2,223명 중에서 10만672명이 60세 이상으로 조사됐다. 고령자 실업급여 지급액도 늘었다. 올해 10월 60세 이상에게 지급한...",
+   "link": "https://n.news.naver.com/mnews/article/087/0001239240?sid=101",
+   "originallink": "https://www.kwnews.co.kr/article/20261220501141",
+   "press": "kwnews.co.kr",
+   "pub": "2026-12-21 00:02",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 33%가 60세 이상 고령층… 17년 새 6.7배로 급증",
+   "desc": "전체 고용보험 가입자 수와 비교해도 고령층의 실업급여 수급 규모는 상대적으로 컸다. 60세 이상은 고용보험 피보험자의 19.2%(307만7988명)를 차지하는데, 실업급여 수급자 비중은 33.4%로 훨씬 높게 나타났다....",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016486?sid=101",
+   "originallink": "https://www.chosun.com/economy/economy_general/2026/12/21/P3YBTIGXZFCXNI3PBJJG7JZ6KQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-21 00:33",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명중 1명 60세 이상, 17년새 6.7배… 지급액도 평균 웃...",
+   "desc": "고용보험 가입자와 비교해도 고령층의 실업급여 수급은 상대적으로 컸다. 10월 기준 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은 307만7988명으로 19.2%를 차지했다. 고용보험은 가입자 5명 중 1명꼴로...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003771181?sid=102",
+   "originallink": "https://www.donga.com/news/Society/article/all/20261220/135234880/2",
+   "press": "동아일보",
+   "pub": "2026-12-21 04:33",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "육아휴직자 10명 중 3명 ‘아빠’?…노동부는 4명이라는데 어떻게 다른...",
+   "desc": "데이터처 통계에는 노동부가 집계하는 고용보험 가입자 외에 공무원과 교사가 포함된다. 집계 시점도 노동부는 육아휴직 급여 최초 수급일인 반면, 데이터처는 육아휴직 시작일을 기점으로 삼는다. 일례로 초등학교...",
+   "link": "https://n.news.naver.com/mnews/article/022/0004184530?sid=102",
+   "originallink": "https://www.segye.com/newsView/20261220508848?OutUrl=naver",
+   "press": "세계일보",
+   "pub": "2026-12-21 05:02",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "청년 일자리 28만5000개 감소…AI 노출 높은 업종에 집중",
+   "desc": "고용노동부가 14일 공개한 고용보험 통계에서도 11월 전체 상시가입자는 전년 동월보다 27만8000명 늘었지만 29세 이하 가입자는 감소했다. 청년 인구 자체가 줄어든 영향도 있으며, 경력직 선호와 초급 업무 축소...",
+   "link": "https://www.dailyt.co.kr/article/view/dlt202612190005",
+   "originallink": "https://www.dailyt.co.kr/article/view/dlt202612190005",
+   "press": "dailyt.co.kr",
+   "pub": "2026-12-21 08:02",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명은 60세 이상···고용보험 부담 어쩌나",
+   "desc": "고령층 실업급여 지급액 16배 증가 고용보험 가입자 구성과 비교하면 고령층의 실업급여 수급 비중은 더욱 두드러진다. 국가데이터처에 따르면 지난 10월 전체 고용보험 피보험자 1604만2732명 가운데 60세 이상은...",
+   "link": "https://www.smartbizn.com/news/articleView.html?idxno=162979",
+   "originallink": "https://www.smartbizn.com/news/articleView.html?idxno=162979",
+   "press": "smartbizn.com",
+   "pub": "2026-12-21 08:28",
    "q": "고용보험 가입자, 구직급여",
    "rel": true
   }
@@ -589,16 +827,6 @@
    "rel": false
   },
   {
-   "title": "김반장 프리미엄, 퇴직공제 업무 대행 최우수기관 선정…3년 연속",
-   "desc": "건설업 노무관리 아웃소싱 서비스 '김반장 프리미엄'을 운영하는 한국기업진흥원이 건설근로자공제회 주관... 대행해 왔으며, 2025년 9월 고용보험 제도 시행 30주년 기념행사에서 고용노동부 장관 표창을 받은 바 있다.",
-   "link": "https://n.news.naver.com/mnews/article/008/0005455733?sid=101",
-   "originallink": "https://www.mt.co.kr/industry/2026/12/15/2026121514545991103",
-   "press": "머니투데이",
-   "pub": "2026-12-15 17:11",
-   "q": "건설업 고용보험",
-   "rel": false
-  },
-  {
    "title": "전북 기업인 \"청년 기준 확대·숙련 외국인 고용 규제 풀어야\"",
    "desc": "특히 인구감소지역에서는 30대 후반 구직자도 핵심 청년 인력이지만 정부 청년 고용지원사업의 연령 상한이... 아울러 최저임금 결정 시 주휴수당과 4대 보험료, 퇴직급여 등 사업주가 부담하는 실제 인건비를 반영해야...",
    "link": "https://n.news.naver.com/mnews/article/421/0009346805?sid=102",
@@ -626,16 +854,6 @@
    "press": "domin.co.kr",
    "pub": "2026-12-15 18:00",
    "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "‘생산성·수익성’ 두 마리 토끼 잡는 열쇠는 '스마트 제조' [초호황 K...",
-   "desc": "KEIS ‘지역노동시장 양극화와 일자리 정책과제’ 보고서에 따르면 거제 지역 조선업 고용보험 피보험자 중 30대 이하 청년 비중은 2015년 54.1%에서 2023년 29.4%로 급감했다. 반면 50대 이상 중고령층 비중은 같은 기간 16.9%에서...",
-   "link": "https://n.news.naver.com/mnews/article/082/0001411993?sid=102",
-   "originallink": "https://www.busan.com/view/busan/view.php?code=2026121518104832468",
-   "press": "busan.com",
-   "pub": "2026-12-15 18:13",
-   "q": "30대 고용보험",
    "rel": false
   },
   {
@@ -729,16 +947,6 @@
    "rel": false
   },
   {
-   "title": "60~64세 재취업자 절반 가까이 계약직 … 50대 초반보다 비율 3.3배 높아",
-   "desc": "기업의 고용보험 행정자료를 활용해 중고령층 인력 수요를 분석한 결과다. 주된 일자리는 10년 이상... 지역 산업의 수요가 증가할 때도 연령별 고용 반응은 달랐다. 29세 이하와 35~49세에서는 고용 증가 효과가...",
-   "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93892",
-   "originallink": "http://www.worktoday.co.kr/news/articleView.html?idxno=93892",
-   "press": "worktoday.co.kr",
-   "pub": "2026-12-16 11:22",
-   "q": "29세이하 고용보험",
-   "rel": false
-  },
-  {
    "title": "앤스로픽·오픈AI·메타, 러시아군의 외국인 위장 모집 적발해 차단",
    "desc": "겪는 구직자들이었다. 모집 조직은 지원자들에게 운전기사와 배관공, 기술자 등 러시아군의 비전투직 일자리를 제안했다. 일회성으로 약 1만5,000달러를 지급하고 매달 2,500달러의 급여를 제공하겠다고 약속하기도 했다....",
    "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=407577",
@@ -789,16 +997,6 @@
    "rel": false
   },
   {
-   "title": "60대 계약직 재취업자, 50대보다 3.3배 많아..평균 임금은 309만원",
-   "desc": "07% 줄어드는 데 그쳤고, 지역 산업 수요가 늘 때도 29세 이하와 35~49세 고용은... 이후 고용보험을 새로 취득한 경우를 재취업으로 봤다. break9874@naver.com *아래는 위...",
-   "link": "http://www.breaknews.com/1260805",
-   "originallink": "http://www.breaknews.com/1260805",
-   "press": "breaknews.com",
-   "pub": "2026-12-16 16:44",
-   "q": "29세이하 고용보험",
-   "rel": false
-  },
-  {
    "title": "\"공백 기간은 개인 몫\"... 국제개발협력의 불안한 일자리",
    "desc": "기존 급여와 혜택을 유지하며 다른 직위를 제안하기도 했다. 해외 실무자들 역시 계약 종료에 따른 불안과... \"지금의 채용은 구직자에게 안전장치 없는 외나무다리를 건너게 하는 것 같아요.\" 실시간 의견수렴에 참여한 한...",
    "link": "https://n.news.naver.com/mnews/article/047/0002539799?sid=102",
@@ -829,33 +1027,13 @@
    "rel": false
   },
   {
-   "title": "\"10년 넘게 일한 직장 나와 재취업했더니 절반이 계약직\"… 60대 초반 계...",
-   "desc": "퇴직 이후 고용보험을 새로 취득한 경우를 재취업으로 분류했다. 주된 일자리는 10년 이상 근속한... 지역 산업 수요가 확대될 때 29세 이하(추정 계수 2.94)와 35~49세(2.37)의 고용은 통계적으로 유의하게 증가했다....",
-   "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93242",
-   "originallink": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93242",
-   "press": "woodkorea.co.kr",
-   "pub": "2026-12-17 03:54",
-   "q": "29세이하 고용보험",
-   "rel": false
-  },
-  {
-   "title": "가업상속공제, 피상속인 경영 20년·상속인 관리 10년 [2027 달라지는 세...",
-   "desc": "공제대상 업종은 세세분류 기준 737개로 제조업 479개, 도소매업 86개, 정보통신업 36개, 전문·과학... 2026년 3월 17일 개정된 고용산재보험료징수법에 따라 2027년부터 사업주는 근로자의 월 보수와 근로내용 등을 매월...",
-   "link": "https://n.news.naver.com/mnews/article/123/0002396338?sid=101",
-   "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581990&class=7&grp=",
-   "press": "joseilbo.com",
-   "pub": "2026-12-17 06:01",
-   "q": "제조업 고용보험, 건설업 고용보험",
-   "rel": false
-  },
-  {
    "title": "호황에도 청년 고용률 31개월째 내리막…멀고도 먼 ‘모두의 성장’ [반...",
    "desc": "구직촉진수당은 월 60만원에서 65만원으로 오른다. 일경험·훈련·구직 지원 대상은 56만명에서 72만명으로... 기준 중위소득은 생계·의료·주거·교육급여 등 80개 복지사업의 선정 기준으로 쓰인다. 정은경 복지부...",
    "link": "https://n.news.naver.com/mnews/article/119/0003167332?sid=102",
    "originallink": "https://www.dailian.co.kr/news/view/1728010/?sc=Naver",
    "press": "dailian.co.kr",
    "pub": "2026-12-17 06:30",
-   "q": "구직급여, 30대 고용보험",
+   "q": "구직급여",
    "rel": false
   },
   {
@@ -899,16 +1077,6 @@
    "rel": false
   },
   {
-   "title": "아빠 육아휴직 1년 새 56% 늘었다…휴직자 셋 중 한 명은 '아빠'",
-   "desc": "증가율은 40세 이상(60.5%)과 직원 4명 이하 사업체(87.1%), 건설업(75.9%)에서 가장 높았다. 늘어난 인원은... 2% 증가했다. 배우자 출산휴가는 고용보험 우선지원 대상기업 소속 근로자만 집계했다.",
-   "link": "https://n.news.naver.com/mnews/article/088/0001046398?sid=101",
-   "originallink": "https://www.imaeil.com/page/view/2026121708542488352",
-   "press": "imaeil.com",
-   "pub": "2026-12-17 12:01",
-   "q": "건설업 고용보험",
-   "rel": false
-  },
-  {
    "title": "노동부, 울산 남구 고용위기 선제대응지역 1년 연장",
    "desc": "이 수당은 저소득 구직자가 생계 걱정을 덜고 구직에 집중하도록 최대 6개월간 지급하는 것으로, 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만 원으로 정해진 뒤 한동안 유지됐다. 정부는 국정과제의...",
    "link": "https://www.ajunews.com/view/20261217112628868",
@@ -946,26 +1114,6 @@
    "press": "news.inochong.org",
    "pub": "2026-12-17 13:12",
    "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "작년 같은 폭염 땐 임시·일용직 연 60만원 덜 번다",
-   "desc": "야외 작업이 많은 건설업에서는 임시·일용직의 근로시간 감소가 두드러졌다. 지난해 하반기 건설업... 연구진은 소득보전 제도 확대와 관련해 “고용보험·건설근로자 퇴직공제 등 기존 제도와의 연계 가능성과...",
-   "link": "https://www.metroseoul.co.kr/article/20261217500243",
-   "originallink": "https://www.metroseoul.co.kr/article/20261217500243",
-   "press": "metroseoul.co.kr",
-   "pub": "2026-12-17 13:24",
-   "q": "건설업 고용보험",
-   "rel": false
-  },
-  {
-   "title": "육아휴직 사용률 38.9%·아빠 56% ↑…소규모 사업장서도 확산",
-   "desc": "산업별 전체 육아휴직자 증가율은 아빠의 경우 건설업(75.9%), 운수 및 창고업(75.0%), 숙박 및 음식점업... 한편 고용보험 수급자료 기준(공무원·교사 제외) 지난해 출산휴가자는 엄마 9만3908명으로 전년 대비...",
-   "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89473",
-   "originallink": "https://www.pointe.co.kr/news/articleView.html?idxno=89473",
-   "press": "pointe.co.kr",
-   "pub": "2026-12-17 13:32",
-   "q": "건설업 고용보험",
    "rel": false
   },
   {
@@ -1025,7 +1173,7 @@
    "originallink": "https://www.wikitree.co.kr/articles/1184223",
    "press": "wikitree.co.kr",
    "pub": "2026-12-17 23:06",
-   "q": "구직급여, 29세이하 고용보험",
+   "q": "구직급여",
    "rel": false
   },
   {
@@ -1139,16 +1287,6 @@
    "rel": false
   },
   {
-   "title": "'폭염에 일감 줄고 소득까지 감소'... 대전 폭염 취약근로자 생계 비상",
-   "desc": "전문가들은 소득보전 제도를 확대할 경우 고용보험과 건설근로자 퇴직공제 등 기존 제도와의 연계 가능성을 살피고 기업과 지방재정의 부담을 종합적으로 고려해야 한다고 제언했다. 경제계 한 전문가는 \"건설업과...",
-   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927730",
-   "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927730",
-   "press": "chungnamilbo.co.kr",
-   "pub": "2026-12-18 15:28",
-   "q": "건설업 고용보험",
-   "rel": false
-  },
-  {
    "title": "광산고용복지+센터 수완지구 확장 이전…상설채용·AI 면접실 도입",
    "desc": "이번 확장 이전으로 구인 기업과 구직자를 지원하는 전용 시설이 들어섰다. 기존에 특강실 등을 임시로... 광산구와 영광군, 함평군 주민들은 실업급여와 국민취업지원제도, 국민내일배움카드, 취업 알선 등 주요 고용...",
    "link": "https://n.news.naver.com/mnews/article/421/0009353454?sid=102",
@@ -1156,16 +1294,6 @@
    "press": "뉴스1",
    "pub": "2026-12-18 16:05",
    "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "20m 선반에 깔린 두 노동자, 위험물 창고의 21시간",
-   "desc": "30대 작업자와 40대 지게차 운전자가 깔렸고, 이튿날 오전 10시 13분과 11시 14분에 차례로 숨진 채 발견됐다.... 오늘의 논쟁 고용주가 정하는 건강보험, 미국에서 다시 열린 질문 갤럽 조사에서 처음으로 미국인 과반이...",
-   "link": "https://newscham.net/130328/",
-   "originallink": "https://newscham.net/130328/",
-   "press": "newscham.net",
-   "pub": "2026-12-18 16:40",
-   "q": "30대 고용보험",
    "rel": false
   },
   {
@@ -1196,16 +1324,6 @@
    "press": "enewstoday.co.kr",
    "pub": "2026-12-18 19:13",
    "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "[시사천국] 술집 9년 새 반토막…\"술보다 밤이 사라지고 있다\"",
-   "desc": "근데 그게 무슨 말이냐면 내가 똑같이 1시간 일을 해도 이제 제조업에서는 100을 번다고 하면은 우리나라는 한... 그래서 저는 이제 이런 부분에서도 고용보험이 지금 가입된 사람이 1%가 안 되거든요. 자영업자 중에서....",
-   "link": "https://news.cpbc.co.kr/article/1177823?division=NAVER",
-   "originallink": "https://news.cpbc.co.kr/article/1177823?division=NAVER",
-   "press": "news.cpbc.co.kr",
-   "pub": "2026-12-18 23:56",
-   "q": "제조업 고용보험, 29세이하 고용보험, 30대 고용보험",
    "rel": false
   },
   {
@@ -1289,21 +1407,21 @@
    "rel": false
   },
   {
-   "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
-   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
-   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
-   "press": "wolyo.co.kr",
-   "pub": "2026-12-19 10:46",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "바이낸스 8.5조 원 해킹 뒤엔 북한 위장회사…'가짜' 블록체인스타트업",
    "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
    "link": "https://n.news.naver.com/mnews/article/055/0001411656?sid=104",
    "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630&plink=ORI&cooper=NAVER",
    "press": "news.sbs.co.kr",
+   "pub": "2026-12-19 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
+   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "press": "wolyo.co.kr",
    "pub": "2026-12-19 10:46",
    "q": "구직급여",
    "rel": false
@@ -1369,36 +1487,6 @@
    "rel": false
   },
   {
-   "title": "[특별좌담] “목소리는 근거로, 근거는 정책으로…서울, 중장년 경력에...",
-   "desc": "내일배움카드 훈련 성과를 보면 전기·전자·통신·설비 계열의 취업 성과가 높았다. 운영·관리, 규정 준수... 고용보험 같은 행정 데이터를 훈련 참여 기록과 연결하면 어떤 훈련이 어떤 일자리로 이어지고, 그 일이...",
-   "link": "https://n.news.naver.com/mnews/article/016/0002739315?sid=102",
-   "originallink": "https://biz.heraldcorp.com/article/10974872?ref=naver",
-   "press": "헤럴드경제",
-   "pub": "2026-12-19 21:58",
-   "q": "전자·통신 고용보험",
-   "rel": false
-  },
-  {
-   "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
-   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 1인당 지급액 181만원…노동시장 고령화에 정년연장도...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016509297?sid=101",
-   "originallink": "https://www.yna.co.kr/view/AKR20261219052600002?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-20 05:43",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "정년연장 첫 수혜 대상 11만명, 10년 뒤엔 60만명 넘긴다",
-   "desc": "2036년 수혜자 61만명으로 정점…제조업·상용직 집중 이 보고서는 고용보험 행정자료를 활용해 2024년 6월 기준 1968년생 취업자 61만4천명 가운데 외국인과 공무원, 월 60시간 미만 근로자, 계약직 등을 제외한...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016509294?sid=101",
-   "originallink": "https://www.yna.co.kr/view/AKR20261219043600002?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-20 05:43",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "실업급여, 3명 중 1명은 ‘60세 이상’ 수급자였다",
    "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하기 때문에 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 고령자 실업급여 지급액도 늘었다. 올해 10월 60세...",
    "link": "https://n.news.naver.com/mnews/article/005/0001892250?sid=101",
@@ -1406,16 +1494,6 @@
    "press": "국민일보",
    "pub": "2026-12-20 07:11",
    "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "'아빠는 계속 돈 벌 수 있잖아요'…우려했던 일 현실 되나",
-   "desc": "상대적으로 고용 안정성이 높은 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되면서... 보사연이 2024년 12월 발표한 '고령자고용 정책과 정년연장' 보고서의 고용보험 행정자료 분석이 근거다....",
-   "link": "https://n.news.naver.com/mnews/article/015/0005367660?sid=101",
-   "originallink": "https://www.hankyung.com/article/2026122006147",
-   "press": "한국경제",
-   "pub": "2026-12-20 07:28",
-   "q": "제조업 고용보험",
    "rel": false
   },
   {
@@ -1439,36 +1517,6 @@
    "rel": false
   },
   {
-   "title": "65세 정년연장 땐 2036년 61만명 …‘상용직 쏠림·청년 절벽’ 숙제",
-   "desc": "정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 예상된다.... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
-   "link": "https://n.news.naver.com/mnews/article/016/0002739342?sid=101",
-   "originallink": "https://biz.heraldcorp.com/article/10974896?ref=naver",
-   "press": "헤럴드경제",
-   "pub": "2026-12-20 08:20",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
-   "title": "'정년연장 첫 수혜' 11만명...2036년엔 61만명으로 불어난다",
-   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업에 집중될 전망이다. 정부는 재정경제부 중심의... 근거는 보사연이 지난 2024년 12월 발표한 '고령자고용 정책과 정년연장' 보고서의 고용보험 분석이다....",
-   "link": "https://n.news.naver.com/mnews/article/014/0005621729?sid=102",
-   "originallink": "https://www.fnnews.com/news/202612200813214822",
-   "press": "파이낸셜뉴스",
-   "pub": "2026-12-20 08:32",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
-   "title": "정년연장 첫 수혜 대상 11만명…10년 뒤엔 60만명 넘긴다",
-   "desc": "특히 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 예상되면서... 보고서는 고용보험 행정자료를 이용해 2024년 6월 기준 1968년생 취업자 61만4000명 가운데 외국인과 공무원, 월...",
-   "link": "https://n.news.naver.com/mnews/article/025/0003573795?sid=102",
-   "originallink": "https://www.joongang.co.kr/article/25489092",
-   "press": "중앙일보",
-   "pub": "2026-12-20 08:35",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "60세 이상 실업급여 총액 3531억원, 3명 중 1명 수령…17년 새 7배 육박",
    "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 고령자 실업급여 지급액도 늘었다. 올해 10월 60세...",
    "link": "https://n.news.naver.com/mnews/article/016/0002739349?sid=101",
@@ -1479,13 +1527,123 @@
    "rel": false
   },
   {
-   "title": "68년생부터 퇴직 늦어진다…내 정년은?",
-   "desc": "근무하는 고용보험 피보험자는 11만 1천595명으로 집계됐습니다. 1968년생 취업자 5명 중 1명에도 못 미치는... 혜택은 상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 집중될 것으로 보입니다. 2037년...",
-   "link": "https://n.news.naver.com/mnews/article/374/0000550360?sid=101",
-   "originallink": "https://biz.sbs.co.kr/article_hub/20000353892?division=NAVER",
-   "press": "biz.sbs.co.kr",
-   "pub": "2026-12-20 08:49",
-   "q": "제조업 고용보험",
+   "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다. 고령자 실업급여 지급액도 늘었다. 올해 10월 전국 60세...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000164370?sid=101",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
+   "press": "kookje.co.kr",
+   "pub": "2026-12-20 09:29",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“실업급여, 청년들이 챙기는 거 아니었어?”…수급자 3명 중 1명은 60세...",
+   "desc": "적극적으로 구직활동을 하는 경우 지급된다. 정년퇴직 역시 비자발적 이직에 해당한다. 고령층에 지급되는 실업급여 규모도 커졌다. 올해 10월 60세 이상에게 지급된 실업급여는 약 3531억원으로 집계됐다. 2009년...",
+   "link": "https://n.news.naver.com/mnews/article/009/0005780191?sid=102",
+   "originallink": "https://www.mk.co.kr/article/12238508",
+   "press": "매일경제",
+   "pub": "2026-12-20 10:32",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "대구 달성군, 내년 예산 1조1695억원 확정",
+   "desc": "복지 분야에서는 기초연금 118억원, 생계급여 168억원, 아동수당 75억원, 아이맞이지원금 38억원을 각각... 수요와 구직자를 연결한다.농업 분야에는 농민수당 43억2000만원을 편성했다. 올해보다 5억4000만원 늘어난...",
+   "link": "https://www.kbsm.net/news/view.php?idx=546754",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=546754",
+   "press": "kbsm.net",
+   "pub": "2026-12-20 12:44",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업급여도 고령화... 수급자 3명 중 1명은 60세 이상",
+   "desc": "뒤 구직활동을 하는 경우 지급된다. 정년퇴직 역시 비자발적 이직에 해당해 수급 요건을 충족하면 실업급여를 받을 수 있다. 고령층에 지급되는 실업급여 규모도 빠르게 커졌다. 올해 10월 60세 이상에게 지급된...",
+   "link": "https://n.news.naver.com/mnews/article/014/0005621828?sid=101",
+   "originallink": "https://www.fnnews.com/news/202612201337165389",
+   "press": "파이낸셜뉴스",
+   "pub": "2026-12-20 13:45",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "취준생에 최대 390만원 준다…“알바 한번 안해봤는데 가능해?” [나유...",
+   "desc": "국민취업지원제도는 고용보험에 가입하지 못했거나 실업급여 수급 요건을 충족하지 못한 구직자 등에게 취업지원서비스와 생계비를 지원하는 한국형 실업부조다. 구직촉진수당을 지급하는 Ⅰ유형은 소득과 재산...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739433?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10974914?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-20 14:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업급여 받는 3명 중 1명은 '60세 이상'",
+   "desc": "최근 구직급여(실업급여) 수급자 3명 중 1명이 60세 이상인 것으로 나타났다. 고령 인구 증가와 맞물려 일하는 노인은 늘었지만, 이들을 위한 안정적 일자리는 부족해 실직과 재취업을 반복하는 고령층이 많아진...",
+   "link": "https://n.news.naver.com/mnews/article/469/0000972508?sid=102",
+   "originallink": "https://www.hankookilbo.com/news/article/A2026122012210005293?did=NA",
+   "press": "한국일보",
+   "pub": "2026-12-20 14:21",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"17년 새 6.7배↑\"...실업급여 수급자 3명 중 1명 '60대 이상'",
+   "desc": "취업 상담받는 고령 구직자 [연합뉴스 자료사진] 노동시장 고령화가 가팔라지면서 실업급여를 받는 60세 이상 고령자가 전체 수급자의 3분의 1을 넘어섰다. 17년 사이 수급자 수가 7배 가까이 불어난 데 이어...",
+   "link": "http://www.seouleconews.com/news/articleView.html?idxno=95774",
+   "originallink": "http://www.seouleconews.com/news/articleView.html?idxno=95774",
+   "press": "seouleconews.com",
+   "pub": "2026-12-20 14:26",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"청년이 받는줄 알았는데…\" 실업급여 수급자 30%가 60세 이상",
+   "desc": "직장을 그만둔 근로자가 일할 의사와 능력을 갖추고 적극적으로 구직활동을 하는 경우에 지급된다. 여기서 비자발적인 이직에 정년퇴직도 포함돼 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다.",
+   "link": "https://n.news.naver.com/mnews/article/277/0005858746?sid=102",
+   "originallink": "https://view.asiae.co.kr/article/2026122014342759361",
+   "press": "아시아경제",
+   "pub": "2026-12-20 15:16",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "60세 이상 실업급여 수급자 19만명…전체 3명 중 1명, 17년 새 6.7배",
+   "desc": "적극적으로 구직할 때 지급된다. 정년퇴직도 비자발적 이직으로 분류돼 요건을 갖추면 지급 대상에 포함된다. 현재 60세인 법정 정년을 65세로 높이는 방안이 현실화할 경우 고령층의 실업급여 수급 규모와...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095434",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095434",
+   "press": "jnilbo.com",
+   "pub": "2026-12-20 16:57",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+   "desc": "적극적으로 구직활동을 하는 경우에 지급된다. 정년 퇴직도 비자발적인 이직에 해당하므로 요건을 충족하면 정년 퇴직자도 실업 급여를 받을 수 있다.고령자 실업급여 지급액도 늘었다. 올해 10월 60세...",
+   "link": "https://www.kbsm.net/news/view.php?idx=546672",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=546672",
+   "press": "kbsm.net",
+   "pub": "2026-12-20 20:26",
+   "q": "구직급여, 구직급여, 구직급여, 구직급여",
+   "rel": false
+  },
+  {
+   "title": "자영업 위한 일잘러 한눈에…단기 알바 모집 '급구'하세요",
+   "desc": "이후 채팅과 근로계약서 작성, 출퇴근 관리 기능을 추가하고, 근무가 끝난 뒤 구직자가 당일 급여를 받을 수 있도록 서비스를 확장했다. 신 대표는 \"단기 알바를 하는 분들에게는 당일 일당을 받는 게 중요하다\"며...",
+   "link": "https://n.news.naver.com/mnews/article/008/0005457913?sid=101",
+   "originallink": "https://www.mt.co.kr/future/2026/12/21/2026120814432272993",
+   "press": "머니투데이",
+   "pub": "2026-12-21 05:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "전국대학 총학 \"조희대 탄핵은 정치보복…23일 총궐기\"[간추린 주말 뉴...",
+   "desc": "실업급여 수급자 3명 중 1명은 60세 이상…지급액 월 3500억원 넘어 정부여당이 현행 60세인 법정 정년을 65세로 단계적 연장하는 방안을 추진하는 가운데, 구직급여(실업급여) 수급자 3명 중 1명이 60대 이상 고령층인...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014395323?sid=104",
+   "originallink": "https://www.newsis.com/view/NISX20261221_0003916645",
+   "press": "뉴시스",
+   "pub": "2026-12-21 06:30",
+   "q": "구직급여",
    "rel": false
   }
  ]
