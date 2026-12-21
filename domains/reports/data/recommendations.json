@@ -34820,5 +34820,23 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-20T14:06:13+09:00"
+ },
+ "bok-11068015": {
+  "pick": false,
+  "axis": "",
+  "why": "AI 데이터센터 지역 경제효과 추정, 직종별 고용영향 아님",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-21T15:49:56+09:00"
+ },
+ "kiet-pd387": {
+  "pick": false,
+  "axis": "",
+  "why": "중국 섬유산업 무역·FTA 경쟁력과 정책과제",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-21T15:49:56+09:00"
  }
 }
