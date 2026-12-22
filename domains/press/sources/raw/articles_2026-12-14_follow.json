@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-22 11:52",
+ "collected_at": "2026-12-22 18:30",
  "volume": {
-  "collected": 256,
-  "articles": 82,
-  "press": 67,
+  "collected": 281,
+  "articles": 84,
+  "press": 68,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29979,
+   "api_total": 29981,
    "fetched": 100,
    "truncated": false,
-   "in_window": 87,
-   "relevant": 82,
-   "new": 86
+   "in_window": 89,
+   "relevant": 84,
+   "new": 88
   },
   {
    "query": "구직급여",
-   "api_total": 95807,
+   "api_total": 95826,
    "fetched": 200,
    "truncated": false,
-   "in_window": 136,
+   "in_window": 155,
    "relevant": 4,
-   "new": 109
+   "new": 128
   },
   {
    "query": "구인배수",
@@ -44,21 +44,21 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18931,
+   "api_total": 18933,
    "fetched": 100,
    "truncated": false,
-   "in_window": 50,
+   "in_window": 52,
    "relevant": 17,
-   "new": 30
+   "new": 32
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8624,
+   "api_total": 8626,
    "fetched": 100,
    "truncated": false,
-   "in_window": 23,
+   "in_window": 25,
    "relevant": 6,
-   "new": 13
+   "new": 15
   },
   {
    "query": "비금속광물 고용보험",
@@ -98,20 +98,20 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4715,
+   "api_total": 4716,
    "fetched": 100,
    "truncated": false,
-   "in_window": 35,
-   "relevant": 24,
+   "in_window": 36,
+   "relevant": 25,
    "new": 8
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8138,
+   "api_total": 8139,
    "fetched": 100,
    "truncated": false,
-   "in_window": 21,
-   "relevant": 10,
+   "in_window": 22,
+   "relevant": 11,
    "new": 8
   }
  ],
@@ -935,6 +935,26 @@
    "pub": "2026-12-22 11:20",
    "q": "고용보험 가입자, 제조업 고용보험, 건설업 고용보험",
    "rel": true
+  },
+  {
+   "title": "종합병원·개원가 인력 쏠림…의료계 고용 양극화",
+   "desc": "진흥원은 29세 이하 감소세와 감소 폭 확대가 이어지고 있다고 봤지만, 어느 기관·직종에서 주로 줄었는지나 30대 편입 효과는 이번 자료만으로 구분하기 어렵다고 설명했다.생애 첫 고용보험 가입자도 1년...",
+   "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172655&ref=naverpc",
+   "originallink": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172655&ref=naverpc",
+   "press": "medicaltimes.com",
+   "pub": "2026-12-22 12:00",
+   "q": "고용보험 가입자, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[경제, 알고 보면] 내년 최저임금 월 223만원···직원 통장엔 198만원,...",
+   "desc": "올해 기준으로 근로자 10명 미만 사업장에서 월평균 보수 270만원 미만을 받는 신규 가입자와 그 사업주가 대상이다. 국민연금과 고용보험료의 80%를 최대 36개월간 지원하며, 재산과 소득 요건도 있다. 내년에...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751406",
+   "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=751406",
+   "press": "polinews.co.kr",
+   "pub": "2026-12-22 13:13",
+   "q": "고용보험 가입자",
+   "rel": true
   }
  ],
  "excluded": [
@@ -1329,21 +1349,21 @@
    "rel": false
   },
   {
-   "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
-   "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
-   "link": "https://www.newspim.com/news/view/20261217000548",
-   "originallink": "https://www.newspim.com/news/view/20261217000548",
-   "press": "뉴스핌",
-   "pub": "2026-12-17 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
    "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
    "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
    "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
    "press": "뉴시스",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
+   "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
+   "link": "https://www.newspim.com/news/view/20261217000548",
+   "originallink": "https://www.newspim.com/news/view/20261217000548",
+   "press": "뉴스핌",
    "pub": "2026-12-17 12:00",
    "q": "구직급여",
    "rel": false
@@ -1749,21 +1769,21 @@
    "rel": false
   },
   {
-   "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
-   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
-   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
-   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
-   "press": "wolyo.co.kr",
-   "pub": "2026-12-19 10:46",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "바이낸스 8.5조 원 해킹 뒤엔 북한 위장회사…'가짜' 블록체인스타트업",
    "desc": "시타랩은 구인 담당자들을 채용해 스테이블코인으로 급여를 지급하며 주요 가상화폐 기업 엔지니어를 스카우트하도록 독려했고, 이를 통해 9월 중국의 구직사이트 '마이마이'를 통해 바이낸스 엔지니어에게 접근할 수...",
    "link": "https://n.news.naver.com/mnews/article/055/0001411656?sid=104",
    "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900630&plink=ORI&cooper=NAVER",
    "press": "news.sbs.co.kr",
+   "pub": "2026-12-19 10:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'쪼개기 고용·잦은 해고' 사업장, 고용보험료 최대 40% 할증",
+   "desc": "해당 시점 이전 3년간 실업급여 수급 자격을 인정받은 이직자 중 단기 근속자 비율과 사업장에 부과된 실업급여 보험료 대비 구직급여 지급액 비율이 모두 일정 기준을 초과하면 할증 대상이 된다. 경험요율제가...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=322387",
+   "press": "wolyo.co.kr",
    "pub": "2026-12-19 10:46",
    "q": "구직급여",
    "rel": false
@@ -1959,21 +1979,21 @@
    "rel": false
   },
   {
-   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
-   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "press": "sentv.co.kr",
-   "pub": "2026-12-20 09:42",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "내후년 1968년생 11만명 정년연장 첫 수혜…2030년 26만명→2036년 61만명",
    "desc": "재고용 혜택을 받을 것으로 전망된다. 정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
    "link": "https://n.news.naver.com/mnews/article/087/0001239041?sid=102",
    "originallink": "https://www.kwnews.co.kr/article/20261220500168",
    "press": "kwnews.co.kr",
+   "pub": "2026-12-20 09:42",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
+   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "press": "sentv.co.kr",
    "pub": "2026-12-20 09:42",
    "q": "제조업 고용보험",
    "rel": false
@@ -2676,6 +2696,236 @@
    "press": "thetracker.co.kr",
    "pub": "2026-12-22 11:12",
    "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "10년 이상 건설임대주택 양도·법인세 중과배제기준 9억→12억",
+   "desc": "참여하는 구직자 등이 역량 개발에 전념할 수 있도록 훈련 참여수당 지원도 강화한다. 또한 고용24와... 주거급여를 지원하고, 지원범위를 기준중위소득의 48%에서 50%로 단계적으로 확대한다. 최저주거 기준은 평균...",
+   "link": "https://www.taxtimes.co.kr/news/article.html?no=278364",
+   "originallink": "https://www.taxtimes.co.kr/news/article.html?no=278364",
+   "press": "taxtimes.co.kr",
+   "pub": "2026-12-22 12:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "사람인베트남 \"中 '연봉 2배', 韓기업은?…연봉 2배 못줘도 베트남 인재...",
+   "desc": "구직자들은 급여 외 조건도 본다. 한국 중소기업의 급여가 대기업보다 낮더라도 '성과급 등 추가 보상'(52%)이나 '승진·교육 기회'(34%)가 있으면 입사하겠다는 답이 많았다. 성과 보상과 승진 경로를 분명히 보여주는...",
+   "link": "https://www.insidevina.com/news/articleView.html?idxno=44809",
+   "originallink": "https://www.insidevina.com/news/articleView.html?idxno=44809",
+   "press": "insidevina.com",
+   "pub": "2026-12-22 12:06",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업급여 신청기간 및 고용24 구직 등록 방법",
+   "desc": "일반적으로 실업급여라고 부르는 것은 구직급여를 의미한다. 일반 근로자가 실업급여를 받으려면 퇴직일 이전 18개월 동안 피보험단위기간이 통산 180일 이상이어야 한다. 피보험단위기간은 단순히 회사에 재직한...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306824",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16306824",
+   "press": "topstarnews.net",
+   "pub": "2026-12-22 12:14",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "실업급여 신청 조건·기간·금액?",
+   "desc": ", ai 이미지2027년 구직급여 하한액은 하루 6만 8,480원으로 오르지만 현행 상한액은 6만 8,100원에 머문다. 신청은 고용24와 고용센터 방문으로 하고 수급기간은 퇴직 다음 날부터 12개월이다. 주 6일 지급안은 법...",
+   "link": "https://www.bntnews.co.kr/article/view/bnt202612220205",
+   "originallink": "https://www.bntnews.co.kr/article/view/bnt202612220205",
+   "press": "bntnews.co.kr",
+   "pub": "2026-12-22 12:28",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[위클리오늘] 원주 청소년축제, 문화정책 공모 우수상",
+   "desc": "신청 자격은 구직 등록을 마친 18세 이상 원주시민으로, 기준중위소득 70% 이하이면서 재산가액이 4억 원... 근무 시간은 65세 미만은 주 30시간, 65세 이상은 주 20시간 이내이며, 급여는 시간당 1만 700원이 지급된다. 참여를...",
+   "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806484",
+   "originallink": "http://www.weeklytoday.com/news/articleView.html?idxno=806484",
+   "press": "weeklytoday.com",
+   "pub": "2026-12-22 13:04",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "대구 달성군, 본예산 2년 연속 1조 원 돌파",
+   "desc": "기초연금 118억 원, 생계급여 168억 원, 아동수당 75억 원, 아이맞이지원금 38억 원을 각각 증액 반영했으며... 기업과 구직자를 연계하는 일자리 지원을 강화한다. 농업인의 안정적인 소득 보장과 영농환경 개선을 위한...",
+   "link": "https://www.viva100.com/article/20261222500715",
+   "originallink": "https://www.viva100.com/article/20261222500715",
+   "press": "viva100.com",
+   "pub": "2026-12-22 13:08",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "3대 민생 프로젝트 50조원 투입…70%는 주거, 대부분 기존 공적주택 재원",
+   "desc": "국민취업지원제도에서 분리한 '청년 첫 취업지원제도'(16만명)를 만들고 구직촉진수당을 60만원에서... ◇ 주거 35조원…공적주택 21.8만호, 주거급여 181만 가구 '국민 주거권 보장'은 35조원 규모로 251만 가구를...",
+   "link": "https://n.news.naver.com/mnews/article/031/0001086164?sid=101",
+   "originallink": "http://www.inews24.com/view/9990851",
+   "press": "아이뉴스24",
+   "pub": "2026-12-22 13:10",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 민생에 50조 원 투입…소득·금융·주거 '3대 프로젝트' 추진",
+   "desc": "부산 해운대구 벡스코에서 열린 '2026 KB굿잡 부산 잡(JOB) 페스티벌'에서 구직자들이 채용공고 게시판을... 내년 48만 가구를 대상으로 영구임대주택의 스프링클러와 에어컨 설치를 늘리고, 주거급여 수급자의 노후주택...",
+   "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978482&call_from=naver_news",
+   "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148978482&call_from=naver_news",
+   "press": "korea.kr",
+   "pub": "2026-12-22 13:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "충북 건설사, 고용보험료로 실무교육 받는다…교육비 환급 지원",
+   "desc": "모든 사업주는 매달 고용안정·직업능력개발사업 보험료가 포함된 고용보험료를 납부한다. 하지만 중소·영세 건설업체는 전담 인력과 제도에 대한 정보 부족으로 훈련 지원 제도를 활용하지 못해 납부한 보험료를...",
+   "link": "https://n.news.naver.com/mnews/article/629/0000564322?sid=102",
+   "originallink": "https://news.tf.co.kr/read/life/2404319.htm",
+   "press": "news.tf.co.kr",
+   "pub": "2026-12-22 14:33",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "정부, 내년 50조원 투입해 '3대 민생 프로젝트' 추진…\"700만명 지원\"",
+   "desc": "청년의 취업 준비부터 경력 형성, 구직·매칭, 입직과 근속까지 단계별 지원을 확대하고 지역 및 주요... 영구임대주택의 스프링클러와 에어컨 설치를 확대하고 주거급여 수급자의 노후주택 수선 지원 물량도 기존...",
+   "link": "https://www.youthdaily.co.kr/news/article.html?no=231521",
+   "originallink": "https://www.youthdaily.co.kr/news/article.html?no=231521",
+   "press": "청년일보",
+   "pub": "2026-12-22 14:34",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 민생에 50조원 투입… 일자리·서민금융·주거 '3대 민생 프로젝트...",
+   "desc": "청년들의 훈련-경력-구직·매칭-입직·근속에 이르는 취업 단계별 지원체계를 확충하고... 주거급여 수급자들의 노후주택 수선도 대기물량 해소를 위해 지원물량을 2만호에서 2만5천호로 늘린다. 아울러, 역량있는...",
+   "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134998",
+   "originallink": "http://www.efnews.co.kr/news/articleView.html?idxno=134998",
+   "press": "efnews.co.kr",
+   "pub": "2026-12-22 15:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[2026 울산 남구 결산] 골목상권 살리고 산업 일자리 지키고…민생에 집...",
+   "desc": "울산시는 이 사업을 통해 석유화학 분야 구직·이직자 등에게 1인당 200만원의 취업장려금을 지급하고... 기초연금과 생계급여, 보육료 등을 포함한 사회복지 예산은 4,778억원으로 전체의 61.9%다. 남구가 의회에 제출한...",
+   "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071913",
+   "originallink": "https://www.iusm.co.kr/news/articleView.html?idxno=1071913",
+   "press": "iusm.co.kr",
+   "pub": "2026-12-22 15:12",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"일자리 정보, 한눈에 보세요\"…AI가 맞춤형 정보 추천",
+   "desc": "노동부는 9월부터 '실업급여 마일리지' 서비스를 시범 운영하고 있다. 이는 고용24에 기록된 재취업 활동을 토대로 구직자가 실업인정 요건을 충족했는지 알려주는 서비스다. 앞으로는 AI가 증빙서류를 1차적으로 점검해...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014400067?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261222_0003919584",
+   "press": "뉴시스",
+   "pub": "2026-12-22 15:30",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "흩어진 취업 정보 고용24에 모은다…AI가 맞춤 훈련과 일자리 추천",
+   "desc": "AI는 구직자의 경력과 희망 직무에 맞는 정보를 추천하면서 추천 이유도 설명한다. 원하는 과정을 고르면... 재취업활동 기록으로 실업인정 요건을 갖췄는지 알려 주는 실업급여 마일리지에 더해, 앞으로는 AI가...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003169401?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1730640/?sc=Naver",
+   "press": "dailian.co.kr",
+   "pub": "2026-12-22 15:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "원주시, '2027년 상반기 직접일자리사업' 참여자 모집",
+   "desc": "신청 자격은 구직 등록을 마친 18세 이상 원주시민으로, 기준중위소득 70% 이하면서 재산가액이 4억 원... 급여는 시간당 1만 700원이다. 참여를 희망하는 시민은 신분증을 지참해 주민등록상 주소지 행정복지센터를...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009359702?sid=102",
+   "originallink": "https://www.news1.kr/local/kangwon/6395383",
+   "press": "뉴스1",
+   "pub": "2026-12-22 15:55",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "흩어진 취업정보 통합… AI 맞춤 고용서비스 내년 12월부터 확대",
+   "desc": "구직자는 참여 조건과 지역, 기간, 비용을 비교할 수 있다. AI는 경력과 희망 직무에 맞는 프로그램을... 9월부터 시범 운영한 실업급여 마일리지는 고용24의 재취업활동 기록을 토대로 실업인정 요건 충족 여부를...",
+   "link": "https://www.ajunews.com/view/20261222155120882",
+   "originallink": "https://www.ajunews.com/view/20261222155120882",
+   "press": "아주경제",
+   "pub": "2026-12-22 15:56",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "반도체는 호황이라는데, 우리 집 살림은 왜 팍팍할까",
+   "desc": "임금과 급여, 고용주의 사회부담금 등을 포함하는 피용자보수 증가분은 80조원으로 전체의 16.4%였다. 같은... 민간부문에서도 교육훈련과 구직 지원의 비중이 크다. 전체 지원 대상 89만여명 가운데 교육훈련 대상자는...",
+   "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63870",
+   "originallink": "https://www.the-pr.co.kr/news/articleView.html?idxno=63870",
+   "press": "the-pr.co.kr",
+   "pub": "2026-12-22 16:18",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "“어디서 내란이냐” 본회의 난장판…주택3법 등 연내 처리 불투명",
+   "desc": "완화하는 고용보험법 개정안 등이 대표적이다. 증시 활성화와 산업 경쟁력 강화를 위한 입법 과제도 줄줄이 밀려 있다. 상장사 경영권 인수 과정에서 일정 지분 이상을 공개매수하도록 의무화하는 법안과 제조업의...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004695570?sid=100",
+   "originallink": "https://www.sedaily.com/article/20129885?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-22 17:47",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "‘고용24’ 직업훈련·일자리 통합 플랫폼으로 개편...AI가 취업·이직 ...",
+   "desc": "대전고용센터가 지난 5월부터 국민취업지원제도 참여자를 대상으로 시범사업을 진행한 결과, 집중지원형 구직자의 상담 시간은 기존보다 4배로 늘었다. 실업급여 수급자의 재취업활동을 토대로 실업인정 요건 충족...",
+   "link": "https://www.gosiweek.com/article/1065603286929918",
+   "originallink": "https://www.gosiweek.com/article/1065603286929918",
+   "press": "gosiweek.com",
+   "pub": "2026-12-22 17:58",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[여전히 비(悲)정규직⑦] 활동지원사 | 장애인 돌봄에 헌신한 17년…그 ...",
+   "desc": "제공기록지 제출을 위해 기관을 직접 방문해야 하는 장애인활동지원제도와 달리 장기요양의 경우 전용 애플리케이션을 통해 근무기록과 급여명세서를 확인하고 구인·구직 정보도 손쉽게 얻을 수 있었다. 장기요양기관...",
+   "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131899",
+   "originallink": "https://www.ntoday.co.kr/news/articleView.html?idxno=131899",
+   "press": "ntoday.co.kr",
+   "pub": "2026-12-22 18:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "정부, 내년 성장률 전망치 3.9%로 상향…경제정책 무게중심 ‘민생’으...",
+   "desc": "근속연수보다 직무와 숙련도를 임금에 반영하도록 기업의 임금체계 개편을 지원하고 고용보험 적용 기준은... 반도체 이을 7대 미래산업에 4조 원…제조업 AI 전환 본격화 산업 부문에서는 반도체에 이은 주력산업...",
+   "link": "https://kidd.co.kr/news/248582",
+   "originallink": "https://kidd.co.kr/news/248582",
+   "press": "kidd.co.kr",
+   "pub": "2026-12-22 18:06",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "이재명 정부, 2027년 청년 지원 확대",
+   "desc": "구직 단계에 있는 청년을 위한 지원도 강화된다. 정부는 기존 국민취업지원제도를 개편한 '청년 첫... 2027년부터 2029년까지 해당 연령의 무주택 근로자는 총급여 5500만원 초과~8000만원 이하 구간에서도 17%의...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307066",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16307066",
+   "press": "topstarnews.net",
+   "pub": "2026-12-22 18:08",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[2027 경제정책] '중대재해 예방' 포상금 도입···건설업 임금구분지급...",
+   "desc": "산업안전보건관리비 계상 의무는 내년 4월 건설업 원청, 2028년 조선업 등 다른 업종까지 확대할 예정이다. 일하는 부모를 위한 육아지원제도도 강화된다. 내년 6월부터 고용보험 육아휴직급여를 받지 못하는 1인...",
+   "link": "https://www.koscaj.com/news/articleView.html?idxno=328159",
+   "originallink": "https://www.koscaj.com/news/articleView.html?idxno=328159",
+   "press": "대한전문건설신문",
+   "pub": "2026-12-22 18:08",
+   "q": "건설업 고용보험",
    "rel": false
   }
  ]

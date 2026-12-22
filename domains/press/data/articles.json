@@ -17302,6 +17302,44 @@
      "전국민",
      "해소추진"
     ]
+   },
+   {
+    "title": "종합병원·개원가 인력 쏠림…의료계 고용 양극화",
+    "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172655&ref=naverpc",
+    "press": "medicaltimes.com",
+    "pub": "2026-12-22 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "진흥원 의료인력 분석 기사",
+    "hits": [],
+    "tone": [
+     "양극화"
+    ],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "개원",
+     "쏠림",
+     "의료계",
+     "종합병원"
+    ]
+   },
+   {
+    "title": "[경제, 알고 보면] 내년 최저임금 월 223만원···직원 통장엔 198만원,...",
+    "url": "https://www.polinews.co.kr/news/articleView.html?idxno=751406",
+    "press": "polinews.co.kr",
+    "pub": "2026-12-22 13:13",
+    "cites": false,
+    "judged": true,
+    "why": "최저임금·사회보험료 지원 해설",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "최저임금",
+     "통장엔"
+    ]
    }
   ]
  }
