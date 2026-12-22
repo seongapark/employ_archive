@@ -1734,6 +1734,23 @@
   "matched": []
  },
  {
+  "id": "kiet-pd388",
+  "org": "kiet",
+  "board": "kiet-podata",
+  "series": "정책자료",
+  "title": "AI 산업 생태계 현황과 정책적 시사점",
+  "authors": [
+   "김태영",
+   "이상현"
+  ],
+  "published": "2026-10-22",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/podataView?podata_no=388&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
   "id": "kiet-is871",
   "org": "kiet",
   "board": "kiet-issue",
