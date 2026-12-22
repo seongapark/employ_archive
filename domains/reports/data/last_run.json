@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-22T10:09:56+09:00",
+  "at": "2026-12-22T15:00:52+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
-      "parsed": 10,
-      "added": 0,
-      "details": 0,
+      "parsed": 20,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 311
+      "total": 312
     },
     "kli-review": {
       "ok": true,
@@ -163,9 +163,9 @@
     },
     "kiet-podata": {
       "ok": true,
-      "parsed": 14,
-      "added": 1,
-      "details": 1,
+      "parsed": 11,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -223,13 +223,13 @@
     },
     "kdi-focus": {
       "ok": true,
-      "parsed": 10,
-      "added": 0,
-      "details": 0,
+      "parsed": 21,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 346
+      "total": 347
     },
     "kdi-trends": {
       "ok": true,
@@ -303,13 +303,13 @@
     },
     "bok-note": {
       "ok": true,
-      "parsed": 100,
-      "added": 0,
-      "details": 0,
+      "parsed": 200,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 227
+      "total": 228
     },
     "bok-issue": {
       "ok": true,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3589,
+  "reports": 3592,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -378,15 +378,15 @@
         "missing": 1,
         "rate": 0.125
       },
+      "KDI FOCUS": {
+        "total": 347,
+        "missing": 45,
+        "rate": 0.13
+      },
       "연구보고서": {
         "total": 407,
         "missing": 13,
         "rate": 0.032
-      },
-      "KDI FOCUS": {
-        "total": 346,
-        "missing": 45,
-        "rate": 0.13
       },
       "현안분석": {
         "total": 33,
@@ -395,15 +395,15 @@
       }
     },
     "bok": {
+      "BOK 이슈노트": {
+        "total": 228,
+        "missing": 23,
+        "rate": 0.101
+      },
       "조사연구자료": {
         "total": 419,
         "missing": 409,
         "rate": 0.976
-      },
-      "BOK 이슈노트": {
-        "total": 227,
-        "missing": 23,
-        "rate": 0.101
       },
       "이슈분석·심층연구": {
         "total": 24,
@@ -443,9 +443,9 @@
         "rate": 1.0
       },
       "연구보고서": {
-        "total": 311,
-        "missing": 70,
-        "rate": 0.225
+        "total": 312,
+        "missing": 71,
+        "rate": 0.228
       },
       "고용영향평가브리프": {
         "total": 35,
@@ -512,7 +512,7 @@
     }
   },
   "abstract_missing_why": {
-    "요약 섹션 없음": 581,
+    "요약 섹션 없음": 582,
     "텍스트가 없는 스캔본": 319,
     "원문 없음": 50,
     "내려받기 실패: Failed to perform, curl: (6) Could not resolve host: www.bok.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.": 13,
@@ -524,22 +524,22 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 317171,
-    "abstracts_gzip": 3576416,
+    "reports_gzip": 317519,
+    "abstracts_gzip": 3578038,
     "abstracts_shards_gzip": {
-      "bok": 318575,
-      "kdi": 912306,
+      "bok": 319696,
+      "kdi": 912343,
       "keis": 259369,
       "kiet": 752729,
-      "kli": 1333437
+      "kli": 1333901
     }
   },
   "recommend": {
-    "judged": 3586,
+    "judged": 3589,
     "picked": 395,
     "unjudged": 3,
     "profile_version": "5a624049",
-    "title_only": 983,
-    "at": "2026-12-22T10:10:18+09:00"
+    "title_only": 984,
+    "at": "2026-12-22T15:01:41+09:00"
   }
 }

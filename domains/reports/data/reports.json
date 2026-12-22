@@ -39,6 +39,22 @@
   ]
  },
  {
+  "id": "bok-11068063",
+  "org": "bok",
+  "board": "bok-note",
+  "series": "BOK 이슈노트",
+  "title": "[제2026-40호] 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응을 중심으로",
+  "authors": [
+   "거시분석팀"
+  ],
+  "published": "2026-12-22",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&searchCnd=1&searchKwd=&depth2=201157&depth3=200433&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200433&pageIndex=1&programType=newsData&menuNo=200433&oldMenuNo=200433",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/d8bdd093e6c747308b0e0368f9ab9d79/1/d921195691f841aa8caf33b6974c7887.pdf",
+  "matched": []
+ },
+ {
   "id": "bok-11068015",
   "org": "bok",
   "board": "bok-research",
@@ -93,6 +109,22 @@
    "노사관계",
    "일자리정책"
   ]
+ },
+ {
+  "id": "kdi-19383",
+  "org": "kdi",
+  "board": "kdi-focus",
+  "series": "KDI FOCUS",
+  "title": "우리나라 녹색채권의 그리니엄 분석 및 정책 시사점",
+  "authors": [
+   "홍종수"
+  ],
+  "published": "2026-12-18",
+  "date_precision": "day",
+  "pages": 12,
+  "landing_url": "https://www.kdi.re.kr/research/focusView?pub_no=19383",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=4cw1o1QjKiUY%2FAITlS0uEg%3D%3D",
+  "matched": []
  },
  {
   "id": "kiet-is878",
@@ -453,6 +485,32 @@
   "file_url": "https://www.bok.or.kr/fileSrc/portal/40d5c87762264aa1b1c7e2bace889f1e/1/a3193c81fbe54f4ca4ad3dfbc73459e2.pdf",
   "matched": [
    "임금"
+  ]
+ },
+ {
+  "id": "kli-10327",
+  "org": "kli",
+  "board": "kli-research",
+  "series": "연구보고서",
+  "title": "2026 KLI 해외노동통계",
+  "authors": [
+   "손연정",
+   "김종욱",
+   "지상훈",
+   "임용빈",
+   "이기쁨",
+   "신진호"
+  ],
+  "published": "2026-11-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/rschRptpView.es?pblct_sn=10327&mid=a10102060000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_rsch_fld_no=",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=F7711AB795D7304F49258ED5000C92C7_2.pdf&fileNameOrg=2026 KLI 해외노동통계_web.pdf&filePath1=jsphome/DATA/pblctList/issue/F7711AB795D7304F49258ED5000C92C7",
+  "matched": [
+   "임금",
+   "근로시간",
+   "노사관계",
+   "일자리정책"
   ]
  },
  {

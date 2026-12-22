@@ -2109,5 +2109,55 @@
     "warnings": [
       "모델이 댄 쪽번호 12 이(가) 실제 11 쪽과 달라 고쳤다"
     ]
+  },
+  {
+    "org": "MOEF",
+    "published_at": "2026-12-22",
+    "indicator": "cpi",
+    "text": "ㅇ (’26년) 중동전쟁발 고유가 등으로 2.7% 상승",
+    "tags": [
+      "유가"
+    ],
+    "source_url": "https://www.moef.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&fileSn=3",
+    "source_page": 49,
+    "warnings": []
+  },
+  {
+    "org": "MOEF",
+    "published_at": "2026-12-22",
+    "indicator": "emp_change",
+    "text": "ㅇ (’26년) 중동전쟁에 따른 비용부담 증가 등으로 제조업‧건설업 고용\n감소폭 확대되며 취업자 증가폭 전년대비 축소된 12만명 전망",
+    "tags": [
+      "제조업고용",
+      "건설업고용"
+    ],
+    "source_url": "https://www.moef.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&fileSn=3",
+    "source_page": 48,
+    "warnings": []
+  },
+  {
+    "org": "MOEF",
+    "published_at": "2026-12-22",
+    "indicator": "emp_rate",
+    "text": "§ 고용률(’26년 62.8→’27년 63.0%)은 경기개선 파급효과에 따른 노동수요\n증가, 고령층·여성 경제활동 참여 확대 등으로 상승 전망",
+    "tags": [
+      "인구구조"
+    ],
+    "source_url": "https://www.moef.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&fileSn=3",
+    "source_page": 48,
+    "warnings": []
+  },
+  {
+    "org": "MOEF",
+    "published_at": "2026-12-22",
+    "indicator": "gdp_growth",
+    "text": "ㅇ (’26년) 반도체 發 수출‧설비투자가 성장 견인하며 3.8% 성장",
+    "tags": [
+      "수출",
+      "설비투자"
+    ],
+    "source_url": "https://www.moef.go.kr/com/cmm/fms/FileDown.do?atchFileId=ATCH_000000000033447&fileSn=3",
+    "source_page": 44,
+    "warnings": []
   }
 ]
