@@ -17198,6 +17198,110 @@
      "취업자",
      "하락"
     ]
+   },
+   {
+    "title": "충북 고용시장 한파...여성에 더 매서웠다",
+    "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119175",
+    "press": "충청매일",
+    "pub": "2026-12-21 19:02",
+    "cites": false,
+    "judged": true,
+    "why": "충북 지역 고용동향 토론회",
+    "hits": [
+     "성:여성"
+    ],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "매서웠",
+     "충북"
+    ]
+   },
+   {
+    "title": "[단독] 공공기관서 샌 개인정보 1000만건…62%가 이것 때문",
+    "url": "https://www.joongang.co.kr/article/25489649",
+    "press": "중앙일보",
+    "pub": "2026-12-22 05:00",
+    "cites": false,
+    "judged": true,
+    "why": "공공기관 개인정보 유출",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "개인정보",
+     "공공기관",
+     "때문",
+     "만건",
+     "이것"
+    ]
+   },
+   {
+    "title": "건설 불황에 외국인 일자리도 '한파'…제조ㆍ농촌으로 이동",
+    "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211404190940199",
+    "press": "dnews.co.kr",
+    "pub": "2026-12-22 06:22",
+    "cites": true,
+    "judged": true,
+    "why": "11월 건설업 40개월째 감소 인용",
+    "hits": [],
+    "tone": [
+     "한파"
+    ],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "농촌",
+     "불황",
+     "이동"
+    ]
+   },
+   {
+    "title": "[2027 경제정책] 청년 월세 지원 문턱 낮춘다...239만명에 일자리·훈련...",
+    "url": "https://www.newspim.com/news/view/20261221000857",
+    "press": "뉴스핌",
+    "pub": "2026-12-22 10:29",
+    "cites": false,
+    "judged": true,
+    "why": "2027 경제정책 청년 지원책",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "경제정책",
+     "낮춘",
+     "문턱",
+     "월세",
+     "훈련"
+    ]
+   },
+   {
+    "title": "[2027 경제정책] 전국민 산재보험 본격화…5인미만 사각지대 해소추진",
+    "url": "https://www.yna.co.kr/view/AKR20261222076800530?input=1195m",
+    "press": "연합뉴스",
+    "pub": "2026-12-22 11:20",
+    "cites": false,
+    "judged": true,
+    "why": "2027 경제정책 산재보험 확대",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "경제정책",
+     "본격화",
+     "사각지대",
+     "산재보험",
+     "전국민",
+     "해소추진"
+    ]
    }
   ]
  }
