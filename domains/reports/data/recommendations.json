@@ -34874,5 +34874,32 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-22T15:01:40+09:00"
+ },
+ "kiet-1192": {
+  "pick": false,
+  "axis": "",
+  "why": "특허 혁신지표와 TFP 연계, 고용 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-23T10:03:02+09:00"
+ },
+ "kiet-1191": {
+  "pick": false,
+  "axis": "",
+  "why": "탄소중립 핵심소재 확산 분석, 고용 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-23T10:03:02+09:00"
+ },
+ "kiet-1190": {
+  "pick": false,
+  "axis": "",
+  "why": "중소기업 수출 생존 추적, 고용 아닌 수출",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-23T10:03:02+09:00"
  }
 }
