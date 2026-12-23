@@ -34901,5 +34901,14 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-23T10:03:02+09:00"
+ },
+ "kiet-1193": {
+  "pick": false,
+  "axis": "",
+  "why": "MR-SAM 지역산업연관 승수 추정, 고용 결과변수 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-23T15:01:53+09:00"
  }
 }

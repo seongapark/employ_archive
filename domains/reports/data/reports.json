@@ -1,5 +1,24 @@
 [
  {
+  "id": "kiet-1193",
+  "org": "kiet",
+  "board": "kiet-report",
+  "series": "연구보고서",
+  "title": "머신러닝 기반 다지역 사회계정행렬(MR-SAM) 모형 구축 연구",
+  "authors": [
+   "최준석",
+   "조성민",
+   "이동규",
+   "이진면"
+  ],
+  "published": "2026-12-31",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/reportView?report_no=1193&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
   "id": "kiet-1192",
   "org": "kiet",
   "board": "kiet-report",
