@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T15:01:33+09:00",
+  "at": "2026-12-24T10:02:42+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -143,9 +143,9 @@
     },
     "kiet-report": {
       "ok": true,
-      "parsed": 60,
-      "added": 1,
-      "details": 1,
+      "parsed": 30,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
@@ -153,7 +153,7 @@
     },
     "kiet-redata": {
       "ok": true,
-      "parsed": 10,
+      "parsed": 9,
       "added": 0,
       "details": 0,
       "reached_cutoff": false,
@@ -163,13 +163,13 @@
     },
     "kiet-podata": {
       "ok": true,
-      "parsed": 11,
-      "added": 0,
-      "details": 0,
+      "parsed": 14,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 41
+      "total": 42
     },
     "kiet-paper": {
       "ok": true,
@@ -333,7 +333,7 @@
     }
   },
   "unregistered": [],
-  "reports": 3596,
+  "reports": 3597,
   "abstract_missing": {
     "kiet": {
       "연구보고서": {
@@ -352,7 +352,7 @@
         "rate": 0.092
       },
       "정책자료": {
-        "total": 41,
+        "total": 42,
         "missing": 0,
         "rate": 0.0
       },
@@ -524,22 +524,22 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 317827,
-    "abstracts_gzip": 3583889,
+    "reports_gzip": 317884,
+    "abstracts_gzip": 3584838,
     "abstracts_shards_gzip": {
       "bok": 319696,
       "kdi": 912343,
       "keis": 259369,
-      "kiet": 758580,
+      "kiet": 759529,
       "kli": 1333901
     }
   },
   "recommend": {
-    "judged": 3593,
+    "judged": 3594,
     "picked": 395,
     "unjudged": 3,
     "profile_version": "5a624049",
     "title_only": 984,
-    "at": "2026-12-23T15:01:53+09:00"
+    "at": "2026-12-24T10:02:57+09:00"
   }
 }

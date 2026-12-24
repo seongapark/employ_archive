@@ -4433,6 +4433,24 @@
   "matched": []
  },
  {
+  "id": "kiet-pd389",
+  "org": "kiet",
+  "board": "kiet-podata",
+  "series": "정책자료",
+  "title": "해외진출기업의 국내 복귀 및 투자 활성화 방안 연구",
+  "authors": [
+   "민혁기"
+  ],
+  "published": "2026-07-13",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/podataView?podata_no=389&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "임금"
+  ]
+ },
+ {
   "id": "kli-10296",
   "org": "kli",
   "board": "kli-review",

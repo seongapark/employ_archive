@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-23T15:01:55.031373+09:00",
+  "run_at": "2026-12-24T10:02:58.364998+09:00",
   "collectors": {
     "oecd": {
       "ok": false,
@@ -17,42 +17,42 @@
       "added": 0
     },
     "imf_update": {
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 2,
       "added": 0
     },
     "bok": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
     "kdi": {
-      "ok": false,
-      "fetched": 0,
+      "ok": true,
+      "fetched": 24,
       "added": 0
     },
     "kli": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
     "kiet": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
     "keis": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
     "moef": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
     "announce": {
-      "ok": false,
+      "ok": true,
       "fetched": 0,
       "added": 0
     },
@@ -65,15 +65,7 @@
   "conflicts": [],
   "errors": [
     "oecd: ValueError: Economic Outlook 120 의 발표일을 모른다 — oecd.EDITIONS 에 추가할 것",
-    "imf_update: DNSError: Failed to perform, curl: (6) Could not resolve host: www.moef.go.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "bok: DNSError: Failed to perform, curl: (6) Could not resolve host: www.bok.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "kdi: DNSError: Failed to perform, curl: (6) Could not resolve host: www.kdi.re.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "kli: DNSError: Failed to perform, curl: (6) Could not resolve host: www.kli.re.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "kiet: DNSError: Failed to perform, curl: (6) Could not resolve host: www.kiet.re.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "keis: DNSError: Failed to perform, curl: (6) Could not resolve host: www.keis.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "moef: DNSError: Failed to perform, curl: (6) Could not resolve host: www.moef.go.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "announce: DNSError: Failed to perform, curl: (6) Could not resolve host: www.bok.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-    "watch: DNSError: Failed to perform, curl: (6) Could not resolve host: www.moef.go.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    "watch: OECD 2026-12-04 회차가 없다 — 기재부 보도참고 「[보도참고] 경제협력개발기구, 12월 경제전망 발표」"
   ],
   "warnings": [],
   "blocked": {}
