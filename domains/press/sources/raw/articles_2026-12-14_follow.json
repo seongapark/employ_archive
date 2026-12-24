@@ -6,59 +6,59 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-23 10:45",
+ "collected_at": "2026-12-24 10:54",
  "volume": {
-  "collected": 293,
-  "articles": 84,
-  "press": 68,
+  "collected": 329,
+  "articles": 95,
+  "press": 74,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 29982,
-   "fetched": 100,
+   "api_total": 29994,
+   "fetched": 200,
    "truncated": false,
-   "in_window": 90,
-   "relevant": 84,
-   "new": 89
+   "in_window": 102,
+   "relevant": 95,
+   "new": 101
   },
   {
    "query": "구직급여",
-   "api_total": 95834,
+   "api_total": 95853,
    "fetched": 200,
    "truncated": false,
-   "in_window": 163,
+   "in_window": 182,
    "relevant": 4,
-   "new": 136
+   "new": 154
   },
   {
    "query": "구인배수",
-   "api_total": 2767,
+   "api_total": 2768,
    "fetched": 100,
    "truncated": false,
-   "in_window": 4,
+   "in_window": 5,
    "relevant": 3,
-   "new": 1
+   "new": 2
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18937,
+   "api_total": 18941,
    "fetched": 100,
    "truncated": false,
-   "in_window": 56,
-   "relevant": 17,
-   "new": 35
+   "in_window": 60,
+   "relevant": 18,
+   "new": 38
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8626,
+   "api_total": 8629,
    "fetched": 100,
    "truncated": false,
-   "in_window": 25,
+   "in_window": 28,
    "relevant": 6,
-   "new": 15
+   "new": 17
   },
   {
    "query": "비금속광물 고용보험",
@@ -71,11 +71,11 @@
   },
   {
    "query": "전자·통신 고용보험",
-   "api_total": 3759,
+   "api_total": 3760,
    "fetched": 100,
    "truncated": false,
-   "in_window": 8,
-   "relevant": 5,
+   "in_window": 9,
+   "relevant": 6,
    "new": 1
   },
   {
@@ -98,20 +98,20 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4717,
+   "api_total": 4718,
    "fetched": 100,
    "truncated": false,
-   "in_window": 37,
-   "relevant": 25,
+   "in_window": 38,
+   "relevant": 26,
    "new": 8
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8140,
+   "api_total": 8142,
    "fetched": 100,
    "truncated": false,
-   "in_window": 23,
-   "relevant": 11,
+   "in_window": 25,
+   "relevant": 12,
    "new": 8
   }
  ],
@@ -953,6 +953,116 @@
    "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=751406",
    "press": "polinews.co.kr",
    "pub": "2026-12-22 13:13",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[금융家] 보험 ⑰ㅣ 내년 장기요양보험료율 0.9994%…보험사 계리가정 분...",
+   "desc": "장기요양보험 (CG) (사진=연합뉴스) 내년 장기요양보험료율이 소득의 0.9994%로 정해지면서, 가입자 세대당... 한 고용보험료 부과 방식 변경 법안이 본회의 의결만을 앞두고 있다. 이 제도는 실업급여 수급이 많거나...",
+   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638578",
+   "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=638578",
+   "press": "cbci.co.kr",
+   "pub": "2026-12-23 10:56",
+   "q": "고용보험 가입자, 구직급여, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "3년 만에 직원 6배로…청년 SW 인재 적극 채용 [2026 헤럴드 일자리 대상...",
+   "desc": "올해 11월 말 기준 고용보험 가입자 134명 가운데 만 15~34세 청년은 106명으로 전체의 79.1%를 차지한다. 최근 1년간 신규 채용한 청년 중 현재 재직 중인 인원은 43명이다. 정규직 채용을 원칙으로 하며 올해 계약직...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002740907?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10978433?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-23 11:43",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "대구가톨릭대의료원 노사, 파업 29일 만에 임단협 잠정합의",
+   "desc": "대구가톨릭대의료원 노동자들은 사학연금 가입자로 고용보험을 통한 육아휴직급여를 받지 못해 상대적으로 적은 수당을 지급받아 왔다. 노조는 고용보험 기준에 맞춰 육아휴직수당을 지급할 것을 요구해 왔다. 노사는...",
+   "link": "https://www.newsmin.co.kr/news/140084/",
+   "originallink": "https://www.newsmin.co.kr/news/140084/",
+   "press": "newsmin.co.kr",
+   "pub": "2026-12-23 13:08",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "최저임금 1만700원 시대... 실질임금·고용안정 '이중과제'",
+   "desc": "보험료율은 올해 9.5%에서 내년 10%로 오른다. 사업주와 근로자가 보험료를 절반씩 부담하는 직장가입자의... 정부가 추진하는 고용보험 실업급여 보험료율 인상안까지 반영하면 월 급여에서 공제되는 사회보험료와...",
+   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928727",
+   "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928727",
+   "press": "chungnamilbo.co.kr",
+   "pub": "2026-12-23 14:36",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "\"반도체 호황 때 판 바꿔야\"…3대 메가프로젝트 성공 조건은 [현장에서...",
+   "desc": "지난달 반도체 수출액은 1년 전보다 264.9% 늘었지만 반도체 제조업의 고용보험 가입자는 8.0% 증가에 그쳤다. 과거 추세대로라면 16.1% 늘었어야 한다는 계산이다. AI 산업의 고용 효과도 크지 않다고 봤다. AI 관련 수출이...",
+   "link": "https://www.sisaon.co.kr/news/articleView.html?idxno=207230",
+   "originallink": "https://www.sisaon.co.kr/news/articleView.html?idxno=207230",
+   "press": "sisaon.co.kr",
+   "pub": "2026-12-23 14:48",
+   "q": "고용보험 가입자, 제조업 고용보험, 전자·통신 고용보험",
+   "rel": true
+  },
+  {
+   "title": "대구 동구, 중소기업 청년근로자 기숙사비 월 30만원 지원…참여 기업 ...",
+   "desc": "기숙사 이용자는 19~39세 정규직 청년 근로자로 고용보험에 가입자여야 한다. 6개월 미만 단기 근로 계약자는 제외한다. 지원 규모는 20개 기업, 청년근로자 50명 안팎이다. 참여 희망 기업은 신청서와 관련 서류를 동구...",
+   "link": "https://www.hidomin.com/news/articleView.html?idxno=735169",
+   "originallink": "https://www.hidomin.com/news/articleView.html?idxno=735169",
+   "press": "hidomin.com",
+   "pub": "2026-12-23 15:44",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[기획] 월세 70만원, 지원받아도 50만원은 내 몫… 청년 주거대책 '빈틈...",
+   "desc": "고용노동부 11월 고용행정 통계로 본 노동시장 동향 조사에 따르면, 29세 이하 고용보험 가입자는 219만1000명으로 지난해 대비 5만2000명 줄어 51개월 연속 감소했다. 이는 역대 최장기 감소세로, 노둥부는 \"경력자 채용이...",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034447",
+   "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2034447",
+   "press": "m-i.kr",
+   "pub": "2026-12-23 15:54",
+   "q": "고용보험 가입자, 29세이하 고용보험, 30대 고용보험",
+   "rel": true
+  },
+  {
+   "title": "대법, 골프 강사 근로자성 ‘부정’…“업무ㆍ근무시간 자율 선택”",
+   "desc": "(사진=뉴시스) 골프 강사가 사회보험 직장가입자에 해당하더라도 업무와 근무시간 선택에 자율권이 있다면... 2심은 \"A 씨가 회사 소속으로 고용보험ㆍ국민연금ㆍ건강보험에 가입했지만 이것만으로 곧바로 근로자성이...",
+   "link": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39858",
+   "originallink": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39858",
+   "press": "worklaw.co.kr",
+   "pub": "2026-12-23 16:36",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "보증받은 창업기업, 폐업 위험 절반 수준으로 감소",
+   "desc": "보증기업의 고용보험 가입자 수는 비교기업보다 8.4% 더 증가했다. 보증 전 직원 수가 같았다고 가정하면 이후 비교기업 직원이 100명일 때 보증기업은 108명 수준으로 늘어난 셈이다. 특히 수익성이 낮아 자금 사정이...",
+   "link": "https://n.news.naver.com/mnews/article/009/0005781919?sid=101",
+   "originallink": "https://www.mk.co.kr/article/12241424",
+   "press": "매일경제",
+   "pub": "2026-12-23 17:13",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "인천 여성 노동자 82% 업무에 AI 활용···교육 경험은 19%",
+   "desc": "회계·경리, 상담·안내 등 AI의 영향이 큰 여성 집중 직종은 고용보험 가입자 증감을 반기마다 점검하게 했다. 핵심 과제로는 현 직무를 한 단계 높이는 '인접직무 고도화'를 제시했다. 2027년 사무·행정, 돌봄·보건...",
+   "link": "https://www.incheontoday.com/news/articleView.html?idxno=328249",
+   "originallink": "https://www.incheontoday.com/news/articleView.html?idxno=328249",
+   "press": "incheontoday.com",
+   "pub": "2026-12-23 17:54",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "대구가톨릭대의료원 노사, 파업 29일 만에 잠정합의",
+   "desc": "사학연금 가입자인 병원 노동자들은 고용보험 육아휴직급여를 적용받지 못해 상대적으로 낮은 수준의 수당을 받아 왔다. 환자 이송체계도 개선한다. 그동안 환자이송팀 노동자 10명이 병원 전체의 환자 이송 업무를...",
+   "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238413",
+   "originallink": "https://www.labortoday.co.kr/news/articleView.html?idxno=238413",
+   "press": "labortoday.co.kr",
+   "pub": "2026-12-24 06:34",
    "q": "고용보험 가입자",
    "rel": true
   }
@@ -3039,12 +3149,262 @@
    "rel": false
   },
   {
-   "title": "630만원→2510만원, 지방 옮기는 공공기관 지원금 4배 가까이[2차 공공기...",
+   "title": "\"2510만원에 배우자 실업급여까지\"..지방 옮기는 공공기관 지원책 발표...",
    "desc": "이주 때문에 불가피하게 퇴직한 배우자를 실업급여 대상에 포함하고 구직 상담과 직업훈련을 지원한다. 공무원·교원 등 공공부문 배우자는 일방전입과 직급·직렬 요건 완화 등으로 전입을 돕는다. 국공립어린이집을...",
    "link": "https://n.news.naver.com/mnews/article/014/0005623542?sid=101",
    "originallink": "https://www.fnnews.com/news/202612231015078673",
    "press": "파이낸셜뉴스",
    "pub": "2026-12-23 10:20",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"일주일에 3일만 일하는데 '정규직'…상여금에 퇴직금까지\" 日기업들 무...",
+   "desc": "급여와 보상 체계도 차별화했다. 기본급은 실제 근무시간에 따라 달라지지만, 상여금과 퇴직금 산정 방식은... 원하는 구직자까지 확보해야 하는 과제를 안고 있다. 기업신용조사업체 데이코쿠데이터뱅크가 발표한...",
+   "link": "https://n.news.naver.com/mnews/article/277/0005860136?sid=104",
+   "originallink": "https://view.asiae.co.kr/article/2026122310493022971",
+   "press": "아시아경제",
+   "pub": "2026-12-23 10:51",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'630만원→2510만원' 이주직원 지원 4배 올린다… 주택 구입시 취득세 혜...",
+   "desc": "동반 이주로 불가피하게 퇴직한 배우자를 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련 등을 지원한다. 공무원이나 교원인 배우자의 경우 지방자치단체와 교육청 등의 협조를 통해 이전 지역으로의 전입을...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000196352?sid=101",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2322715",
+   "press": "daejonilbo.com",
+   "pub": "2026-12-23 10:58",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "공공기관 지방이전 지원금 4배로 확대, 아파트 특별공급 대신 임대주택",
+   "desc": "공공기관 지방이전으로 불가피하게 직장을 그만두는 배우자를 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련을 제공한다. 배우자가 공무원이나 교원 등 공공부문에 종사하는 경우에는 이전 지역으로 전입할 수...",
+   "link": "http://www.beyondpost.co.kr/view.php?ud=202612231059476359205868f676_30",
+   "originallink": "http://www.beyondpost.co.kr/view.php?ud=202612231059476359205868f676_30",
+   "press": "beyondpost.co.kr",
+   "pub": "2026-12-23 11:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "공공기관 이전 직원에 月 최대 90만원… 특공 빠지고 전용 임대주택 공...",
+   "desc": "지방 이전으로 불가피하게 퇴직하는 배우자는 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련 등을 통해 재취업을 지원한다. 공무원과 교원 등 공공부문 종사자인 배우자는 이전 지역으로 전입할 수 있도록...",
+   "link": "https://n.news.naver.com/mnews/article/366/0001213554?sid=101",
+   "originallink": "https://biz.chosun.com/policy/policy_sub/2026/12/23/ZHCNNX7FQZFP3MLGTTKQBLIEO4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "press": "조선일보",
+   "pub": "2026-12-23 11:08",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "국힘, 일몰법 8건도 전건 필리버스터…민생 입법 해 넘긴다",
+   "desc": "완화하는 고용보험법 개정안 등이 대표적이다. 증시 활성화와 산업 경쟁력 강화를 위한 입법 과제도 줄줄이 밀려 있다. 상장사 경영권 인수 과정에서 일정 지분 이상을 공개매수하도록 의무화하는 법안과 제조업의...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004695838?sid=100",
+   "originallink": "https://www.sedaily.com/article/20130159?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-23 11:15",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "단양군, 2027년도 국·도비 1978억 원 확보",
+   "desc": "청년의 구직활동과 지역 내 경제활동 참여를 뒷받침한다. 문화관광 분야는 세계지질공원 탐방로 조성사업... 보건복지 분야에서는 기초연금(314억원)과 생계급여(85억원)를 비롯해 노인일자리, 노인맞춤돌봄서비스...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201346",
+   "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1201346",
+   "press": "ggilbo.com",
+   "pub": "2026-12-23 11:24",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "174개 기관 지역이전…정부 \"한은 이전 검토 과정서 의견 제출\"",
+   "desc": "정부는 동반 이주로 불가피하게 퇴직한 배우자를 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련 등 재취업을 지원할 계획이다. 공무원과 교원 등 공공부문에 근무하는 배우자의 지역 전입도 지원한다. 국공립...",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200256",
+   "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7200256",
+   "press": "weekly.hankooki.com",
+   "pub": "2026-12-23 11:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "청년 취업자 49개월째 감소…11월 취업자 증가 9만명대로 '뚝'",
+   "desc": "전문과학기술서비스업도 6만5000명 늘었고, 제조업은 1만1000명 증가로 한 달 만에 플러스로 돌아섰다.... 이들은 고용동향의 '취업자'로 잡히지만 고용보험·퇴직급여·기업복지의 상당 부분에서 비켜나 있다. 정부는...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=99286",
+   "originallink": "https://www.eroun.net/news/articleView.html?idxno=99286",
+   "press": "eroun.net",
+   "pub": "2026-12-23 12:18",
+   "q": "제조업 고용보험, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "취약계층·저출산·농어촌지원 강화…전남광주 바뀌는 새해 제도는",
+   "desc": "기초생활보장수급자 생계 급여는 4인 가구 기준 월 207만8000원에서 221만7000원으로 오른다. 기초연금은 3단계... 미취업 청년 구직활동 수당과 온라인 수강권 지원 대상도 늘어난다. 농어촌 기본소득 확대…농어민수당...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014402244?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261223_0003920428",
+   "press": "뉴시스",
+   "pub": "2026-12-23 13:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "공공기관 지방이전 직원에 최대 2510만원…현금지원 4배 늘리고 아파트...",
+   "desc": "# 배우자 실업급여·자녀 우선 입학…가족동반 이주지원 공공기관 지방이전으로 불가피하게 직장을 그만두는 배우자를 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련 등을 통한 재취업 지원도 추진한다....",
+   "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103725",
+   "originallink": "https://www.newsian.co.kr/news/articleView.html?idxno=103725",
+   "press": "newsian.co.kr",
+   "pub": "2026-12-23 13:12",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "단양군 내년 국·도비 1978억 확보…전년보다 41% 증가",
+   "desc": "관광객의 소비가 지역 상권으로 이어지도록 하고 청년들의 구직활동과 경제활동 참여도 지원한다. 관광... 복지 분야에서는 기초연금 314억 원과 생계급여 85억 원을 비롯해 노인일자리, 노인맞춤돌봄서비스...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000196374?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2322665",
+   "press": "daejonilbo.com",
+   "pub": "2026-12-23 13:20",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "‘전원 필리버스터’ 나서는 국힘…소속의원 109명 총동원",
+   "desc": "완화하는 고용보험법 개정안 등은 연내 처리가 사실상 어려워졌다. 상장사 경영권 인수 과정에서 의무공개매수 제도를 도입하는 법안과 제조업의 인공지능(AI) 전환을 지원하는 법안, 기업의 ‘피터팬 증후군’을 해소하기...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004695901?sid=100",
+   "originallink": "https://www.sedaily.com/article/20130241?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-23 14:16",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "기후·노동 분야 행정입법 33건 개선 필요…상위법 불일치 13건",
+   "desc": "통상임금 정의 법률에 명시…건설업 안전보건 공시 근거 마련해야 고용·노동 분야에서는 근로자의 임금과 산업안전, 고용보험 등에 관한 제도 개선 의견이 제시됐다. 국회 법제실은 연장·야간·휴일근로 가산임금 등의...",
+   "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17894",
+   "originallink": "https://www.esgeconomy.com/news/articleView.html?idxno=17894",
+   "press": "esgeconomy.com",
+   "pub": "2026-12-23 14:36",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "취업·주거·금융·법률 상담 한곳에서…천안 통합 고용서비스 출범",
+   "desc": "실업급여를 위해 잠시 들르는 곳을 넘어, 일하는 삶의 곁을 지키는 든든한 버팀목이 될 것\"이라고 말했다. 이어 \"청년이 지역에서 꿈을 펼치고, 중장년의 경험이 다시 빛날 수 있도록 일할 기회를 넓혀, 구직자와 기업이...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014402797?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261223_0003920718",
+   "press": "뉴시스",
+   "pub": "2026-12-23 15:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "일자리부터 빚·주거 상담까지…천안서 통합 고용서비스 출범",
+   "desc": "실업급여를 위해 잠시 들르는 곳을 넘어, 일하는 삶의 곁을 지키는 든든한 버팀목이 될 것\"이라며 \"청년이 지역에서 꿈을 펼치고 중장년의 경험이 다시 빛날 수 있도록 일할 기회를 넓혀 구직자와 기업이 함께 성장하는...",
+   "link": "https://www.ajunews.com/view/20261223144107556",
+   "originallink": "https://www.ajunews.com/view/20261223144107556",
+   "press": "아주경제",
+   "pub": "2026-12-23 15:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "천안서 취업부터 주거·금융·법률 상담까지 원스톱 지원…통합 고용서...",
+   "desc": "충남 천안 지역의 구직자들이 앞으로는 일자리 상담은 물론 주거와 금융, 가족, 법률 문제까지 한곳에서... 이어 고용센터가 실업급여를 받기 위해 잠시 들르는 공간을 넘어 일하는 삶의 곁을 지키는 든든한 버팀목으로...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306817",
+   "originallink": "https://www.widedaily.com/news/articleView.html?idxno=306817",
+   "press": "widedaily.com",
+   "pub": "2026-12-23 15:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[기획] 43조로 불어난 청년정책, 지원 늘어도 체감은 제자리",
+   "desc": "매일일보 = 이용 기자   |  청년층의 구직난과 자산 격차가 깊어지면서 정부가 일자리와 자산 형성, 주거를... 지금까지는 총급여 7500만원 이하, 가구 중위소득 200% 이하여야 가입할 수 있었지만 2027년 모집부터는 만 19...",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2034454",
+   "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2034454",
+   "press": "m-i.kr",
+   "pub": "2026-12-23 15:54",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "노무법인명문, ‘건설업 고용·산재보험 확정정산 완전정복’ 전자책 배...",
+   "desc": "건설업 4대보험·확정정산 분야를 다루는 노무법인명문(대표 공인노무사 이진화)이 건설사 실무자를 위한 확정정산 대응 가이드 책자 『건설업 고용·산재보험 확정정산 완전정복』을 무료 배포한다고 밝혔다.최근...",
+   "link": "https://www.kbsm.net/news/view.php?idx=547379",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=547379",
+   "press": "kbsm.net",
+   "pub": "2026-12-23 16:38",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[보험 뉴스브리핑] 손해보험협회, 실손보험료 평균 9.2% 인상",
+   "desc": "가입자는 보험계약을 실제로 갱신하는 시기에 보험사가 보내는 보험료 갱신 안내장 등에서 조정 수준을... □ 롯데손해보험, 장애인 고용 챌린지 최우수상 롯데손해보험은 금융감독원과 한국장애인고용공단 등 4곳이...",
+   "link": "https://www.asiatime.co.kr/article/20261223500469",
+   "originallink": "https://www.asiatime.co.kr/article/20261223500469",
+   "press": "asiatime.co.kr",
+   "pub": "2026-12-23 17:30",
+   "q": "고용보험 가입자",
+   "rel": false
+  },
+  {
+   "title": "최대 2510만원 지원…특공 없이 임대주택 공급",
+   "desc": "지방 이전으로 불가피하게 퇴직하는 배우자를 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련을 지원한다. 보육·교육 분야에서는 국공립·직장어린이집 확충과 야간 연장 어린이집 등 영유아 틈새돌봄을...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004696064?sid=101",
+   "originallink": "https://www.sedaily.com/article/20130446?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-23 18:13",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "중소기업 취업 청년, 5년 간 소득세 90% 감면…연 200만 원 한도",
+   "desc": "총급여 8000만 원 이하인 무주택 세대주 등이 요건을 갖춘 주택에 월세로 거주하면 연 1000만 원 한도에서... 서울 중구 대한상공회의소에서 열린 2026 청년 커리어 페어에서 구직자들이 입장하고 있다. 2026.12.7.(ⓒ뉴스1...",
+   "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news",
+   "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148978646&call_from=naver_news",
+   "press": "korea.kr",
+   "pub": "2026-12-23 18:18",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "174개 공공기관 이전…마사회 떠나는 과천 반발",
+   "desc": "지방 이전으로 퇴직하는 배우자는 실업급여 지급 대상에 포함하고 구직 상담과 직업훈련 등을 통해 재취업을 지원합니다. [홍지선 / 국토교통부 장관: 공공기관 이전이 지역활력 제고로 이어지려면 종사자와 가족들이...",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548178",
+   "originallink": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548178",
+   "press": "obsnews.co.kr",
+   "pub": "2026-12-23 20:18",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "정부, 내년 민생에 약 50조원 투입…일자리·금융·주거 지원 확대",
+   "desc": "취업을 준비하는 청년의 직업훈련부터 실무 경험, 구직과 취업 이후 근속까지 단계별 지원을 강화할... 정부는 영구임대주택의 소방·냉방시설 확충과 노후주택 수선 등을 추진하고 주거급여를 내년 181만 가구에...",
+   "link": "https://www.dailyt.co.kr/article/view/dlt202612230022",
+   "originallink": "https://www.dailyt.co.kr/article/view/dlt202612230022",
+   "press": "dailyt.co.kr",
+   "pub": "2026-12-23 22:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "2030년까지 50세 이상 근로자 250만명 줄어든다…전자부품은 절반 이탈",
+   "desc": "신규 구직 한 건당 구인 인원을 나타내는 구인배수는 0.67에서 0.36으로 떨어졌다. 구직 100건당 신규 구인 인원이 67명에서 36명으로 감소한 것으로 2010년 이후 가장 낮은 수준이다. 지난해 공식 실업률은 2.8...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612231322467521de3f0aa1be_7",
+   "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612231322467521de3f0aa1be_7",
+   "press": "thepowernews.co.kr",
+   "pub": "2026-12-24 08:46",
+   "q": "구인배수",
+   "rel": false
+  },
+  {
+   "title": "경력 없어도 월 267만 원 받고 AI까지 배울 수 있는 일자리가 있다고?",
+   "desc": "수준의 급여와 인공지능 직무교육을 결합한 실무 일자리 규모를 대폭 키웠다. 서울시는 23일 내년 서울... 김현우 서울시 경제실장은 인공지능 전환으로 기업이 요구하는 직무 역량이 빠르게 달라지는 만큼 구직자들...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3791878",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3791878",
+   "press": "gukjenews.com",
+   "pub": "2026-12-24 09:38",
    "q": "구직급여",
    "rel": false
   }
