@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T10:02:42+09:00",
+  "at": "2026-12-24T15:01:04+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -163,9 +163,9 @@
     },
     "kiet-podata": {
       "ok": true,
-      "parsed": 14,
-      "added": 1,
-      "details": 1,
+      "parsed": 12,
+      "added": 0,
+      "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
