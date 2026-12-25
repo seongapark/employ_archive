@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-24 18:16",
+ "collected_at": "2026-12-25 18:28",
  "volume": {
-  "collected": 349,
-  "articles": 106,
-  "press": 81,
+  "collected": 355,
+  "articles": 108,
+  "press": 83,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 30005,
+   "api_total": 30007,
    "fetched": 200,
    "truncated": false,
-   "in_window": 113,
-   "relevant": 106,
-   "new": 112
+   "in_window": 115,
+   "relevant": 108,
+   "new": 114
   },
   {
    "query": "구직급여",
-   "api_total": 95855,
+   "api_total": 95858,
    "fetched": 200,
    "truncated": false,
-   "in_window": 184,
+   "in_window": 187,
    "relevant": 4,
-   "new": 156
+   "new": 159
   },
   {
    "query": "구인배수",
@@ -44,19 +44,19 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18952,
+   "api_total": 18955,
    "fetched": 100,
    "truncated": false,
-   "in_window": 71,
-   "relevant": 22,
-   "new": 43
+   "in_window": 74,
+   "relevant": 23,
+   "new": 44
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8633,
+   "api_total": 8634,
    "fetched": 100,
    "truncated": false,
-   "in_window": 32,
+   "in_window": 33,
    "relevant": 7,
    "new": 19
   },
@@ -1175,6 +1175,26 @@
    "pub": "2026-12-24 18:10",
    "q": "고용보험 가입자",
    "rel": true
+  },
+  {
+   "title": "“자동차·가전부품 부산 ‘다크팩토리’ 구축 도전”",
+   "desc": "태광물산의 고용보험 가입자 수는 2024년 말 46명에서 2025년 말 55명으로 약 19.6% 증가했다. 특히 여성 근로자가 37명으로 전체의 67.3%를 차지한다. 유연근무제와 기숙사 구내식당 휴게공간 등을 운영하고 출산휴가와...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000164902?sid=102",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2100&key=20261225.22017008294",
+   "press": "kookje.co.kr",
+   "pub": "2026-12-24 19:35",
+   "q": "고용보험 가입자, 제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "화성특례시, '그냥드림'으로 폐업 소상공인 발굴·지원",
+   "desc": "정부의 고용보험 가입자 대상 실업급여 문턱 완화와 별도로, 시는 보험 사각지대에 놓였거나 제도를 알지 못해 신청하지 못하는 사람을 찾아간다. 신규 예산을 쓰기보다는 이미 마련된 국·도·시 제도가 현장까지...",
+   "link": "http://www.ttlnews.com/news/articleView.html?idxno=3175663",
+   "originallink": "http://www.ttlnews.com/news/articleView.html?idxno=3175663",
+   "press": "ttlnews.com",
+   "pub": "2026-12-25 16:36",
+   "q": "고용보험 가입자, 제조업 고용보험",
+   "rel": true
   }
  ],
  "excluded": [
@@ -2199,21 +2219,21 @@
    "rel": false
   },
   {
-   "title": "내후년 1968년생 11만명 정년연장 첫 수혜…2030년 26만명→2036년 61만명",
-   "desc": "재고용 혜택을 받을 것으로 전망된다. 정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
-   "link": "https://n.news.naver.com/mnews/article/087/0001239041?sid=102",
-   "originallink": "https://www.kwnews.co.kr/article/20261220500168",
-   "press": "kwnews.co.kr",
-   "pub": "2026-12-20 09:42",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
    "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
    "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
    "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
    "press": "sentv.co.kr",
+   "pub": "2026-12-20 09:42",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "내후년 1968년생 11만명 정년연장 첫 수혜…2030년 26만명→2036년 61만명",
+   "desc": "재고용 혜택을 받을 것으로 전망된다. 정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
+   "link": "https://n.news.naver.com/mnews/article/087/0001239041?sid=102",
+   "originallink": "https://www.kwnews.co.kr/article/20261220500168",
+   "press": "kwnews.co.kr",
    "pub": "2026-12-20 09:42",
    "q": "제조업 고용보험",
    "rel": false
@@ -2819,21 +2839,21 @@
    "rel": false
   },
   {
-   "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원",
-   "desc": "7% 높이고, 신청 없이도 복지급여를 선제적으로 지원할 수 있도록 관련 체계를 정비한다. 기초생활보장 수급 기준을 개선하고, 자활근로와 국민취업지원제도 간 연계를 강화해 하반기 중 직업훈련 및 구직활동 지원 등...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016513438?sid=102",
-   "originallink": "https://www.yna.co.kr/view/AKR20261221154600530?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-22 10:32",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "첫째 1000만원·4인 생계급여 월 221만원…내년 복지 이렇게 바뀐다",
    "desc": "4인 가구 생계급여는 월 최대 221만7000원으로 오른다. 부모와 따로 사는 저소득 청년은 본인 몫의... 자활근로와 국민취업지원제도의 연계를 강화해 저소득층의 직업훈련과 구직활동 지원도 확대할 방침이다.",
    "link": "https://n.news.naver.com/mnews/article/018/0006429160?sid=102",
    "originallink": "https://www.edaily.co.kr/News/Read?newsId=03319366645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "press": "이데일리",
+   "pub": "2026-12-22 10:32",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원",
+   "desc": "7% 높이고, 신청 없이도 복지급여를 선제적으로 지원할 수 있도록 관련 체계를 정비한다. 기초생활보장 수급 기준을 개선하고, 자활근로와 국민취업지원제도 간 연계를 강화해 하반기 중 직업훈련 및 구직활동 지원 등...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016513438?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261221154600530?input=1195m",
+   "press": "연합뉴스",
    "pub": "2026-12-22 10:32",
    "q": "구직급여",
    "rel": false
@@ -3606,6 +3626,46 @@
    "press": "siminilbo.co.kr",
    "pub": "2026-12-24 17:50",
    "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "월 55만원 벌겠다고 줄 섰다…노인들 몰린 '이 일자리'",
+   "desc": "노인 지하철 무임승차 혜택을 활용해 물건을 배송하는 ‘실버택배’를 놓고 구직 경쟁이 치열해지고 있다.... 올해 11월 기준 지하철택배 사업단 참여자의 평균 연령은 74.1세, 월평균 급여는 55만2821원이다. 서울...",
+   "link": "https://n.news.naver.com/mnews/article/015/0005369683?sid=102",
+   "originallink": "https://www.hankyung.com/article/2026122413751",
+   "press": "한국경제",
+   "pub": "2026-12-25 06:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "영암군 일자리 3년 연속 수상…'양적 강세' 다음은 질적 전환",
+   "desc": "취업자 수(3만 8,600명→3만 8,000명), 상용근로자 수(2만 300명→1만 8,000명), 고용보험 피보험자 수(3만 100명→2만 8,000명) 역시 보수적으로 설정됐다. 대내외 제조업 불확실성을 반영한 현실적 조정이라고 볼 수도 있으나...",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=328623",
+   "originallink": "https://www.ppss.kr/news/articleView.html?idxno=328623",
+   "press": "ppss.kr",
+   "pub": "2026-12-25 06:18",
+   "q": "제조업 고용보험, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[Biz&Law] 고영테크놀러지 美법인, 연령차별 해고로 피소… 오너 2세도 ...",
+   "desc": "채용과 해고, 급여, 승진 등 고용 전반에 적용된다. 원고는 고영아메리카의 연령차별과 직장 내 괴롭힘이... 미국 연방 고용상 연령차별금지법(ADEA): 1967년 제정된 미국 연방법으로 40세 이상 근로자와 구직자에 대한...",
+   "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=734116",
+   "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=734116",
+   "press": "THE Biz",
+   "pub": "2026-12-25 09:48",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "뉴저지주 실업수당 상한액 상향",
+   "desc": "2027년 기준 실업급여 신청자는 기준 기간 동안 20주 이상 주당 최소 319달러를 벌었거나 피보험 임금 총액... 수급 자격을 유지하려면 노동 능력과 취업 의사를 갖추고 적극적으로 구직 활동에 나서야 하며, 매주...",
+   "link": "https://www.koreadaily.com/article/20261224210916216",
+   "originallink": "https://www.koreadaily.com/article/20261224210916216",
+   "press": "koreadaily.com",
+   "pub": "2026-12-25 14:10",
+   "q": "구직급여",
    "rel": false
   }
  ]
