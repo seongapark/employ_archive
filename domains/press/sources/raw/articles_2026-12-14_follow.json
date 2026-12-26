@@ -6,10 +6,10 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-25 18:28",
+ "collected_at": "2026-12-26 10:45",
  "volume": {
-  "collected": 355,
-  "articles": 108,
+  "collected": 357,
+  "articles": 109,
   "press": 83,
   "queries": 11
  },
@@ -17,21 +17,21 @@
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 30007,
+   "api_total": 30008,
    "fetched": 200,
    "truncated": false,
-   "in_window": 115,
-   "relevant": 108,
-   "new": 114
+   "in_window": 116,
+   "relevant": 109,
+   "new": 115
   },
   {
    "query": "구직급여",
-   "api_total": 95858,
+   "api_total": 95859,
    "fetched": 200,
    "truncated": false,
-   "in_window": 187,
+   "in_window": 188,
    "relevant": 4,
-   "new": 159
+   "new": 160
   },
   {
    "query": "구인배수",
@@ -1194,6 +1194,16 @@
    "press": "ttlnews.com",
    "pub": "2026-12-25 16:36",
    "q": "고용보험 가입자, 제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "근로복지공단, 129명 규모 추진단 가동…\"산재 처리 120일로, 사회보험 ...",
+   "desc": "사업소득자 40개 직종에 고용보험을 적용하기 위한 실태조사와 법령 개정도 지원한다. 중소기업 노동자의 노후소득을 위한 푸른씨앗은 올해 22만3000명인 가입자를 2030년 160만 명으로 늘리는 것이 목표다. 문제는 이를...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=99287",
+   "originallink": "https://www.eroun.net/news/articleView.html?idxno=99287",
+   "press": "eroun.net",
+   "pub": "2026-12-25 20:06",
+   "q": "고용보험 가입자",
    "rel": true
   }
  ],
@@ -2839,21 +2849,21 @@
    "rel": false
   },
   {
-   "title": "첫째 1000만원·4인 생계급여 월 221만원…내년 복지 이렇게 바뀐다",
-   "desc": "4인 가구 생계급여는 월 최대 221만7000원으로 오른다. 부모와 따로 사는 저소득 청년은 본인 몫의... 자활근로와 국민취업지원제도의 연계를 강화해 저소득층의 직업훈련과 구직활동 지원도 확대할 방침이다.",
-   "link": "https://n.news.naver.com/mnews/article/018/0006429160?sid=102",
-   "originallink": "https://www.edaily.co.kr/News/Read?newsId=03319366645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-   "press": "이데일리",
-   "pub": "2026-12-22 10:32",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "[2027 경제정책] 첫째 출산에 1천만원…소득하위 30% 기초연금 추가지원",
    "desc": "7% 높이고, 신청 없이도 복지급여를 선제적으로 지원할 수 있도록 관련 체계를 정비한다. 기초생활보장 수급 기준을 개선하고, 자활근로와 국민취업지원제도 간 연계를 강화해 하반기 중 직업훈련 및 구직활동 지원 등...",
    "link": "https://n.news.naver.com/mnews/article/001/0016513438?sid=102",
    "originallink": "https://www.yna.co.kr/view/AKR20261221154600530?input=1195m",
    "press": "연합뉴스",
+   "pub": "2026-12-22 10:32",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "첫째 1000만원·4인 생계급여 월 221만원…내년 복지 이렇게 바뀐다",
+   "desc": "4인 가구 생계급여는 월 최대 221만7000원으로 오른다. 부모와 따로 사는 저소득 청년은 본인 몫의... 자활근로와 국민취업지원제도의 연계를 강화해 저소득층의 직업훈련과 구직활동 지원도 확대할 방침이다.",
+   "link": "https://n.news.naver.com/mnews/article/018/0006429160?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=03319366645681144&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "press": "이데일리",
    "pub": "2026-12-22 10:32",
    "q": "구직급여",
    "rel": false
@@ -3665,6 +3675,16 @@
    "originallink": "https://www.koreadaily.com/article/20261224210916216",
    "press": "koreadaily.com",
    "pub": "2026-12-25 14:10",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "러 “전쟁터 안 보내” 각서 미끼로 외국 청년들 모아 ‘총알받이’ 투...",
+   "desc": "보고서에 따르면, 러시아의 한 민간 기업은 외국인 구직자 30명에게 취업 초청장을 보내면서 “러시아군에... 전장에 투입되자마자 목숨을 잃는 경우가 상당수라서 거액 급여나 시민권이 별 의미가 없다는 지적도...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004017610?sid=104",
+   "originallink": "https://www.chosun.com/international/international_general/2026/12/26/6SJYM5IY5BAZPDKVLEUTZCVALM/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-26 00:35",
    "q": "구직급여",
    "rel": false
   }
