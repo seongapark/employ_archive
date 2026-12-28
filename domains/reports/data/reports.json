@@ -98,6 +98,22 @@
   ]
  },
  {
+  "id": "bok-11068248",
+  "org": "bok",
+  "board": "bok-intl",
+  "series": "국제경제이슈",
+  "title": "수출증가의 동인 변화: 글로벌 투자 수요의 영향 확대",
+  "authors": [
+   "국제무역팀"
+  ],
+  "published": "2026-12-28",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/B0000565/view.do?nttId=11068248&searchCnd=1&searchKwd=&depth2=201157&depth3=201757&date=&sdate=&edate=&sort=1&pageUnit=100&depth=201757&pageIndex=1&programType=newsData&menuNo=201757&oldMenuNo=201757",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/8b28131b9c194288b8e295162bc0967b/1/309cab1faa574b53adb9f509058281cc.pdf",
+  "matched": []
+ },
+ {
   "id": "bok-11068063",
   "org": "bok",
   "board": "bok-note",
@@ -335,6 +351,60 @@
   "file_url": "https://www.bok.or.kr/fileSrc/portal/ed36a23ed9ac440eb327390e44c33593/1/fc81597a59f5420f9c2b18c7a946d522.hwp",
   "matched": [
    "지역고용",
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kdi-19222",
+  "org": "kdi",
+  "board": "kdi-report",
+  "series": "연구보고서",
+  "title": "은행업 경쟁에 대한 연구: 대환대출 플랫폼 도입을 중심으로",
+  "authors": [
+   "김미루",
+   "윤장수"
+  ],
+  "published": "2026-12-14",
+  "date_precision": "day",
+  "pages": 171,
+  "landing_url": "https://www.kdi.re.kr/research/reportView?pub_no=19222",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=v6PEAkA0e%2Bp7PtEgM1NDPw%3D%3D",
+  "matched": []
+ },
+ {
+  "id": "kdi-19216",
+  "org": "kdi",
+  "board": "kdi-report",
+  "series": "연구보고서",
+  "title": "중립금리 추세적 변화의 요인과 시사점",
+  "authors": [
+   "김미루",
+   "김지운",
+   "신승룡"
+  ],
+  "published": "2026-12-14",
+  "date_precision": "day",
+  "pages": 77,
+  "landing_url": "https://www.kdi.re.kr/research/reportView?pub_no=19216",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=f2St9OW5AfeUd1Hyyo5AtQ%3D%3D",
+  "matched": []
+ },
+ {
+  "id": "kdi-19199",
+  "org": "kdi",
+  "board": "kdi-report",
+  "series": "연구보고서",
+  "title": "통화정책이 소비에 미치는 채널에 대한 연구: 비동질적 경제주체 모형에 기반하여",
+  "authors": [
+   "마창석"
+  ],
+  "published": "2026-12-14",
+  "date_precision": "day",
+  "pages": 87,
+  "landing_url": "https://www.kdi.re.kr/research/reportView?pub_no=19199",
+  "file_url": "https://www.kdi.re.kr/file/download?atch_no=4FOnr22FWt8rwEYgRqScxg%3D%3D",
+  "matched": [
+   "임금",
    "일자리정책"
   ]
  },
@@ -2159,6 +2229,24 @@
   "matched": [
    "일자리정책"
   ]
+ },
+ {
+  "id": "kiet-pd390",
+  "org": "kiet",
+  "board": "kiet-podata",
+  "series": "정책자료",
+  "title": "경제안보 관점에서 분석한 국별 개발협력 체제 비교와 시사점 - 일본, 중국 사례를 중심으로",
+  "authors": [
+   "임소영",
+   "최정환",
+   "박소희"
+  ],
+  "published": "2026-09-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/podataView?podata_no=390&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
  },
  {
   "id": "kiet-ec3387",

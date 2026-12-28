@@ -85,5 +85,31 @@
     "abstract_tried": true,
     "abstract_note": "요약 섹션 없음",
     "collected_at": "2026-11-12T15:00:46+09:00"
+  },
+  {
+    "id": "bok-11068248",
+    "org": "bok",
+    "board": "bok-intl",
+    "series": "국제경제이슈",
+    "title": "수출증가의 동인 변화: 글로벌 투자 수요의 영향 확대",
+    "authors": [
+      "국제무역팀"
+    ],
+    "published": "2026-12-28",
+    "date_precision": "day",
+    "pages": null,
+    "landing_url": "https://www.bok.or.kr/portal/bbs/B0000565/view.do?nttId=11068248&searchCnd=1&searchKwd=&depth2=201157&depth3=201757&date=&sdate=&edate=&sort=1&pageUnit=100&depth=201757&pageIndex=1&programType=newsData&menuNo=201757&oldMenuNo=201757",
+    "file_url": "https://www.bok.or.kr/fileSrc/portal/8b28131b9c194288b8e295162bc0967b/1/309cab1faa574b53adb9f509058281cc.pdf",
+    "abstract": null,
+    "toc": [
+      "□ 1990년대 중후반과 2000년대 초중반 글로벌 투자확대기에 우리 수출은 반도체 등 IT 중간재가 주력 품목으로 부상(1990년대)하고, 철강, 기계 등 비IT 장치산업으로 품목이 다각화(2000년대)되는 구조적 변화를 경험한 바",
+      "□ 최근 글로벌 투자는 장기 부진에서 벗어나 기술혁신, 공급망 재편, 에너지/안보 수요 주도의 새로운 확대 국면에 진입한 것으로 보이며, 이에 따라 우리 수출에서 투자연계수출 비중이 증가하고 투자 수혜 산업의 저변도 확대",
+      "□ 특히 금번 투자 확대기에는 1) 투자와 소비 모두 호조를 보였던 과거와 달리 소비보다는 투자가 세계경제 성장을 주도하고 있으며, 2) 과거 투자 증가를 뒷받침했던 세계경제 통합이 아닌, 국가간 경쟁과 안보환경 변화가 투자 증가 요인으로 작용",
+      "□ 이러한 차이점으로 인해 금번 투자 확대기 우리 수출은 1) 투자 의존도 심화에 따른 수출 변동성 확대, 2) 중국에서 미국으로의 수출 중심축 이동, 3) 지정학적 요인에 대한 민감도 증대와 같은 특징을 나타낼 것으로 보임",
+      "자세한 내용은 첨부파일을 참고하여 주시기 바랍니다."
+    ],
+    "abstract_tried": true,
+    "abstract_note": "요약 섹션 없음",
+    "collected_at": "2026-12-28T15:03:52+09:00"
   }
 ]
