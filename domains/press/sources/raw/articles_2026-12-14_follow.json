@@ -6,32 +6,32 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-27 18:23",
+ "collected_at": "2026-12-28 10:42",
  "volume": {
-  "collected": 369,
-  "articles": 112,
-  "press": 85,
+  "collected": 385,
+  "articles": 114,
+  "press": 86,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 30011,
+   "api_total": 30013,
    "fetched": 200,
    "truncated": false,
-   "in_window": 119,
-   "relevant": 112,
-   "new": 118
+   "in_window": 121,
+   "relevant": 114,
+   "new": 120
   },
   {
    "query": "구직급여",
-   "api_total": 95865,
-   "fetched": 200,
+   "api_total": 95877,
+   "fetched": 300,
    "truncated": false,
-   "in_window": 194,
+   "in_window": 206,
    "relevant": 4,
-   "new": 166
+   "new": 177
   },
   {
    "query": "구인배수",
@@ -44,12 +44,12 @@
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18957,
+   "api_total": 18959,
    "fetched": 100,
    "truncated": false,
-   "in_window": 76,
-   "relevant": 23,
-   "new": 46
+   "in_window": 78,
+   "relevant": 24,
+   "new": 47
   },
   {
    "query": "건설업 고용보험",
@@ -98,21 +98,21 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4721,
+   "api_total": 4722,
    "fetched": 100,
    "truncated": false,
-   "in_window": 41,
-   "relevant": 27,
+   "in_window": 42,
+   "relevant": 28,
    "new": 8
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8145,
+   "api_total": 8147,
    "fetched": 100,
    "truncated": false,
-   "in_window": 28,
+   "in_window": 30,
    "relevant": 13,
-   "new": 8
+   "new": 10
   }
  ],
  "articles": [
@@ -1235,6 +1235,26 @@
    "pub": "2026-12-27 12:18",
    "q": "고용보험 가입자",
    "rel": true
+  },
+  {
+   "title": "청년 취업자 49개월째 내리막… 46%는 임금 낮은 비정규직",
+   "desc": "고용노동부에 따르면 지난달 29세 이하 고용보험 상시 가입자는 219만1000명으로 1년 전보다 5만2500명 줄었다. 51개월 연속 감소세다. 인구 감소의 여파도 있지만 일자리 자체가 줄어든 영향이 크다. 취업 문턱을...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003772798?sid=102",
+   "originallink": "https://www.donga.com/news/Society/article/all/20261227/135273150/2",
+   "press": "동아일보",
+   "pub": "2026-12-28 04:34",
+   "q": "고용보험 가입자, 제조업 고용보험, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[차지혁 캡틴, 대한민국의 운명을 다시 설계하다] 국가 혁신 회로도 (14...",
+   "desc": "응우옌 반 하이는 십 년 동안 한 번도 밀리지 않고 국민연금, 건강보험, 고용보험, 소득세를 꼬박꼬박 냈고... 【김왕식 평론가】 정책 설계의 디테일을 살펴보면, 캡틴께서는 기존 복지 수급자나 연금 가입자들의 불안과...",
+   "link": "https://www.econotelling.com/news/articleView.html?idxno=22011",
+   "originallink": "https://www.econotelling.com/news/articleView.html?idxno=22011",
+   "press": "econotelling.com",
+   "pub": "2026-12-28 08:00",
+   "q": "고용보험 가입자",
+   "rel": true
   }
  ],
  "excluded": [
@@ -2259,21 +2279,21 @@
    "rel": false
   },
   {
-   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
-   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "press": "sentv.co.kr",
-   "pub": "2026-12-20 09:42",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "내후년 1968년생 11만명 정년연장 첫 수혜…2030년 26만명→2036년 61만명",
    "desc": "재고용 혜택을 받을 것으로 전망된다. 정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
    "link": "https://n.news.naver.com/mnews/article/087/0001239041?sid=102",
    "originallink": "https://www.kwnews.co.kr/article/20261220500168",
    "press": "kwnews.co.kr",
+   "pub": "2026-12-20 09:42",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
+   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "press": "sentv.co.kr",
    "pub": "2026-12-20 09:42",
    "q": "제조업 고용보험",
    "rel": false
@@ -3806,6 +3826,146 @@
    "press": "busan.com",
    "pub": "2026-12-27 18:17",
    "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "화성특례시, 2027년 1단계 희망내일사업 155명 모집…내년 2월 근무 시작",
+   "desc": "급여에는 시간당 12,750원인 2027년 화성시 생활임금을 적용한다. 하루 임금으로 만 65세 미만에게는 63,750원... 구직등록을 마친 실업자나 정기소득이 없는 일용근로자가 대상이다. 소득·재산 요건도 충족해야 한다....",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3793809",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3793809",
+   "press": "gukjenews.com",
+   "pub": "2026-12-27 20:50",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[한국보건산업진흥원2026년 창업도약패키지 선정기업] 데이터로 ‘진짜...",
+   "desc": "단순 요양보호사 구인·구직이 아니라 ‘검증된 전문 돌봄인력’을 육성하고 이들의 역량에 최적화 된... “실제로 케어런츠가 실행한 프리미엄 매칭 파일럿에서 보호사들의 매칭률은 시장 평균 대비 4배, 급여는 약 30...",
+   "link": "https://magazine.hankyung.com/job-joy/article/202612262712d",
+   "originallink": "https://magazine.hankyung.com/job-joy/article/202612262712d",
+   "press": "한국경제",
+   "pub": "2026-12-27 21:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "전남광주, 내년 133개 시책 개편… 농어촌 기본소득·복지 확대",
+   "desc": "청년 구직활동 수당 지급 대상은 1500명에서 1700명으로 늘어나고 미취업 청년 온라인 수강권 지원 인원은... 4인 가구 기준 기초생활보장 생계급여는 월 207만 8000원에서 221만 7000원으로 인상되며 치매치료관리비 지원...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3461035",
+   "originallink": "https://www.newscj.com/news/articleView.html?idxno=3461035",
+   "press": "천지일보",
+   "pub": "2026-12-27 22:58",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[이병희 한국노동연구원장] \"대기업 중심 성장 산업정책, 노동존중과 균...",
+   "desc": "제조업 대기업 생산직에서는 피지컬 AI의 영향에 대한 우려가 크다. 반대로 돌봄 분야에서는 AI가 인력 부족을... 내년 임금노동자의 고용보험 적용을 소득기반으로 전환하더라도 개인 단위 전환과 부분 실업급여 도입 등 할...",
+   "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238432",
+   "originallink": "https://www.labortoday.co.kr/news/articleView.html?idxno=238432",
+   "press": "labortoday.co.kr",
+   "pub": "2026-12-28 06:34",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "식당 폐업으로 실직한 60대…AI 면접 지원받아 공공기관 정규직 취업",
+   "desc": "경험한 30대 청년 B씨의 장기근속을 도운 송수민 의정부고용센터 상담사에게 돌아갔다. B(31)씨는... 대전고용센터는 '국민취업지원제도 AI 고용센터 시범사업'을 통해 구직자의 고용보험 가입 이력과 직업훈련 기록...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014408879?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261228_0003925135",
+   "press": "뉴시스",
+   "pub": "2026-12-28 09:00",
+   "q": "30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[정책포커스] 정부, '3대 민생 프로젝트' 추진…2027년 50조원 규모 재정...",
+   "desc": "청년들의 훈련-경력-구직·매칭-입직·근속에 이르는 취업 단계별 지원체계를 확충하고... 주거급여 수급자들의 노후주택 수선도 대기물량 해소를 위해 지원물량을 2만호에서 2만 5천호로 늘린다. 전월세 부담 완화......",
+   "link": "http://www.sisacast.kr/news/articleView.html?idxno=103674",
+   "originallink": "http://www.sisacast.kr/news/articleView.html?idxno=103674",
+   "press": "sisacast.kr",
+   "pub": "2026-12-28 09:10",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "식당 폐업으로 실직한 60대, AI 모의면접 거쳐 공공기관 정규직 입사",
+   "desc": "개인부문 대상은 60대 실직자의 재취업을 이끈 김수현 지에스씨넷 서울구로지점 상담사와 30대 청년의... 센터는 '국민취업지원제도 AI 고용센터 시범사업'을 추진하며 구직자의 고용보험 가입 이력, 직업훈련 기록...",
+   "link": "https://www.widedaily.com/news/articleView.html?idxno=306921",
+   "originallink": "https://www.widedaily.com/news/articleView.html?idxno=306921",
+   "press": "widedaily.com",
+   "pub": "2026-12-28 09:36",
+   "q": "30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "당정, 청년 일자리 연석회의… \"청년취업에 총력 다할 것\"",
+   "desc": "경력, 구직, 입직에 이르는 전 과정에 걸친 단계별 지원 체계를 더욱 단단히 보강하겠다\"고 밝혔다. 이... 청년 대표로 참석한 김용민 자립준비지원단체 '온결' 대표는 취업에 따른 기초생활보장 급여 감소 부담을 덜어줄...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3461097",
+   "originallink": "https://www.newscj.com/news/articleView.html?idxno=3461097",
+   "press": "천지일보",
+   "pub": "2026-12-28 10:12",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "당정 \"청년취업에 총력\"…청년대표 \"기초수급 제도 보완\"",
+   "desc": "경력, 구직, 입직에 이르는 전 과정에 걸친 단계별 지원 체계를 더욱 단단히 보강하겠다\"고 밝혔습니다. 이... 기초생활보장 급여 정책 개선을 요구했습니다. 김용민 대표는 취업 초기 근로소득 공제 확대, 취업 후 급여 감소...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001413566?sid=100",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008912172&plink=ORI&cooper=NAVER",
+   "press": "news.sbs.co.kr",
+   "pub": "2026-12-28 10:22",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "당정, 청년 일자리 총력전…청년 대표 \"기초수급 제도 보완해야\"",
+   "desc": "이 부총리는 \"훈련, 경력, 구직, 입직에 이르는 전 과정에 걸친 단계별 지원 체계를 더욱 단단히 보강하겠다\"고... 기초생활보장 급여 체계의 개선을 건의했다. 김 대표는 취업 초기 근로소득 공제 폭을 넓히고, 일자리를 얻은...",
+   "link": "https://www.hg-times.com/news/articleView.html?idxno=308189",
+   "originallink": "https://www.hg-times.com/news/articleView.html?idxno=308189",
+   "press": "hg-times.com",
+   "pub": "2026-12-28 10:24",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "당정 \"청년 취업에 총력\"…청년대표 \"기초수급 제도 보완\" 당부",
+   "desc": "경력, 구직, 입직에 이르는 전 과정에 걸친 단계별 지원 체계를 더욱 단단히 보강하겠다\"고 밝혔습니다. 이... 기초생활보장 급여 정책 개선을 요구했습니다. 김용민 대표는 취업 초기 근로소득 공제 확대, 취업 후 급여 감소...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000940361?sid=100",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261228102555TbK",
+   "press": "yonhapnewstv.co.kr",
+   "pub": "2026-12-28 10:26",
+   "q": "구직급여, 구직급여",
+   "rel": false
+  },
+  {
+   "title": "당정 \"청년취업에 총력\"…\"직무 숙련 중심으로 임금체계 개편\"",
+   "desc": "경력, 구직, 입직에 이르는 전 과정에 걸친 단계별 지원 체계를 더욱 단단히 보강하겠다\"고 밝혔다. 이... 기초생활보장 급여 정책 개선을 요구했다. 이어 ▲취업 초기 근로소득 공제 확대 ▲취업 후 급여 감소 완충 기간...",
+   "link": "http://www.seouleconews.com/news/articleView.html?idxno=95897",
+   "originallink": "http://www.seouleconews.com/news/articleView.html?idxno=95897",
+   "press": "seouleconews.com",
+   "pub": "2026-12-28 10:28",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "당·정·청년 연석회의,  청년 일자리 현실 집중",
+   "desc": "/사진=이용우 기자 더불어민주당과 정부는 28일 오전 국회의원회관에서  청년 구직자들과 일자리 연석회의를... 기초생활보장 급여를 수급하는 청년들에게는 일을 시작하기 전부터 고민이 있다\"고 전했다. 김용민 청년은...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3794069",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3794069",
+   "press": "gukjenews.com",
+   "pub": "2026-12-28 10:28",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "당정청, 청년 일자리 확대 총력…공공기관 채용 늘리고 AI 직무교육 강화",
+   "desc": "정부는 청년 고용 지원을 교육·훈련, 경력 형성, 구직, 취업으로 이어지는 단계별 체계로 강화한다는... 청년 대표로 참석한 김용민 자립준비지원단체 '온결' 대표는 취업 초기 근로소득 공제 확대와 취업 후 급여 감소를...",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898678",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898678",
+   "press": "hansbiz.co.kr",
+   "pub": "2026-12-28 10:32",
+   "q": "구직급여",
    "rel": false
   }
  ]
