@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-28T09:33:59+09:00",
+  "at": "2026-12-28T10:00:40+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
@@ -192,13 +192,13 @@
       "total": 132
     },
     "kiet-economy": {
-      "ok": false,
-      "parsed": 0,
+      "ok": true,
+      "parsed": 30,
       "added": 0,
       "details": 0,
       "reached_cutoff": false,
       "skipped_old": 0,
-      "error": "Failed to perform, curl: (6) Could not resolve host: www.kiet.re.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+      "error": null,
       "total": 447
     },
     "kdi-report": {
