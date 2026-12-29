@@ -34964,5 +34964,32 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-28T15:04:10+09:00"
+ },
+ "kiet-is879": {
+  "pick": false,
+  "axis": "",
+  "why": "기업 수익성 양극화, 고용 변수 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-29T10:01:08+09:00"
+ },
+ "bok-11068267": {
+  "pick": false,
+  "axis": "",
+  "why": "제목만, 반도체 경기의 지역경제 파급",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-29T10:01:08+09:00"
+ },
+ "kiet-pp838": {
+  "pick": false,
+  "axis": "",
+  "why": "한계기업 위기·정상화 요인, 고용 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-29T10:01:08+09:00"
  }
 }

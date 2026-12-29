@@ -98,6 +98,39 @@
   ]
  },
  {
+  "id": "kiet-is879",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "K자형 산업·기업 양극화의 특징과 정책 방향",
+  "authors": [
+   "이준",
+   "김지현"
+  ],
+  "published": "2026-12-28",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=879&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
+ },
+ {
+  "id": "bok-11068267",
+  "org": "bok",
+  "board": "bok-research",
+  "series": "조사연구자료",
+  "title": "반도체 경기변동이 관련 산업 및 충남경제에 미치는 효과",
+  "authors": [
+   "대전세종충남본부"
+  ],
+  "published": "2026-12-28",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11068267&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
+  "file_url": "https://www.bok.or.kr/fileSrc/portal/549faa34502e469a92580f24237f810f/1/c043509addf84b4dafcd2afa4938a9d8.hwpx",
+  "matched": []
+ },
+ {
   "id": "bok-11068248",
   "org": "bok",
   "board": "bok-intl",
@@ -2491,6 +2524,25 @@
   "landing_url": "https://www.bok.or.kr/portal/bbs/P0000800/view.do?nttId=11065179&searchCnd=1&searchKwd=&depth2=201157&depth3=200560&date=&sdate=&edate=&sort=1&pageUnit=100&depth=200560&pageIndex=1&programType=newsData&menuNo=200560&oldMenuNo=200560",
   "file_url": "https://www.bok.or.kr/fileSrc/portal/243b897699d54c59bd1079e3b580b3b0/1/035ad70a2d2240508fd8d457ee654629.hwp",
   "matched": []
+ },
+ {
+  "id": "kiet-pp838",
+  "org": "kiet",
+  "board": "kiet-paper",
+  "series": "이슈페이퍼",
+  "title": "기업·산업 위기 분석 체계 구축 연구",
+  "authors": [
+   "송단비",
+   "천가현"
+  ],
+  "published": "2026-09-28",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/paperView?paper_no=838&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": [
+   "지역고용"
+  ]
  },
  {
   "id": "bok-11065027",
