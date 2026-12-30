@@ -18051,26 +18051,6 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-    "url": "https://view.asiae.co.kr/article/2026122808272079092",
-    "press": "아시아경제",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "중기부 소상공인 지원예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "강화",
-     "경영안전망",
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
     "title": "소상공인 건강검진 받으면 최대 10만 원 지원…청년창업 안심보험 신설",
     "url": "https://www.news1.kr/industry/sb-founded/6399739",
     "press": "뉴스1",
@@ -18094,22 +18074,23 @@
     ]
    },
    {
-    "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
-    "url": "https://biz.chosun.com/industry/business-venture/2026/12/28/SRAGHZN6UVBNRIBS2QHHVI4ZXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "press": "조선일보",
-    "pub": "2026-12-28 12:01",
+    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+    "url": "https://view.asiae.co.kr/article/2026122808272079092",
+    "press": "아시아경제",
+    "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 정책자금·보험료 지원",
+    "why": "중기부 소상공인 지원예산 기사",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
-     "대출이자",
+     "강화",
+     "경영안전망",
      "소상공인",
      "정책자금",
-     "중기부"
+     "투입"
     ]
    },
    {
@@ -18129,6 +18110,25 @@
      "문닫",
      "소상공인",
      "역대급"
+    ]
+   },
+   {
+    "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
+    "url": "https://biz.chosun.com/industry/business-venture/2026/12/28/SRAGHZN6UVBNRIBS2QHHVI4ZXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "press": "조선일보",
+    "pub": "2026-12-28 12:01",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 정책자금·보험료 지원",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "대출이자",
+     "소상공인",
+     "정책자금",
+     "중기부"
     ]
    },
    {
@@ -18714,6 +18714,99 @@
      "사람",
      "일하",
      "제자리"
+    ]
+   },
+   {
+    "title": "[겉도는 일자리 정책] ②청년 고용률 6년 만 최저…실무는 구인난, 훈련...",
+    "url": "https://www.mediapen.com/news/view/1148066",
+    "press": "mediapen.com",
+    "pub": "2026-12-30 15:56",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 가입자 2만5천명 감소·구직급여 지급액 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "겉도",
+     "고용률",
+     "구인난",
+     "실무",
+     "최저",
+     "훈련"
+    ]
+   },
+   {
+    "title": "취업 준비부터 내집 마련까지⋯새해 청년 정책금융 줄줄이 출격",
+    "url": "http://www.inews24.com/view/9993642",
+    "press": "아이뉴스24",
+    "pub": "2026-12-30 16:07",
+    "cites": false,
+    "judged": true,
+    "why": "청년 정책금융 상품 소개",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "내집",
+     "새해",
+     "정책금융",
+     "준비",
+     "줄줄",
+     "출격"
+    ]
+   },
+   {
+    "title": "[이슈 포커스] AI 호황에 수출은 사상 최대인데…청년 취업문 왜 좁아지...",
+    "url": "https://www.hellot.net/news/article.html?no=117492",
+    "press": "hellot.net",
+    "pub": "2026-12-30 17:14",
+    "cites": true,
+    "judged": true,
+    "why": "제조업 29세 이하 가입자 1만6천명 감소 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "사상",
+     "수출",
+     "이슈",
+     "최대인데",
+     "취업문",
+     "포커스",
+     "호황"
+    ]
+   },
+   {
+    "title": "국민연금·고용보험·청년적금까지…내년부터 달라지는 제도는",
+    "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2324230",
+    "press": "daejonilbo.com",
+    "pub": "2026-12-30 17:28",
+    "cites": false,
+    "judged": true,
+    "why": "내년 시행 제도 개편 안내",
+    "hits": [
+     "연령:청년",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "국민연금",
+     "달라",
+     "제도",
+     "청년적금"
     ]
    }
   ]
