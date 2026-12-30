@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-30T10:10:37.288782+09:00",
+  "run_at": "2026-12-30T15:23:36.227793+09:00",
   "collectors": {
     "eaps": {
       "ok": true,
@@ -10,8 +10,8 @@
     },
     "est": {
       "ok": true,
-      "fetched": 918,
-      "added": 0,
+      "fetched": 943,
+      "added": 25,
       "updated": 0,
       "rejected": 0
     },
@@ -36,11 +36,11 @@
       "summaries_pending": 0
     },
     "est": {
-      "months": 54,
-      "added": 0,
-      "attachments_filled": 0,
+      "months": 55,
+      "added": 1,
+      "attachments_filled": 1,
       "pending": 0,
-      "summaries_filled": 0,
+      "summaries_filled": 1,
       "summaries_empty": 0,
       "summaries_pending": 0
     },
