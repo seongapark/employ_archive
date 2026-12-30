@@ -34991,5 +34991,41 @@
   "model": "claude-opus-5",
   "profile_version": "5a624049",
   "judged_at": "2026-12-29T10:01:08+09:00"
+ },
+ "kli-10329": {
+  "pick": false,
+  "axis": "",
+  "why": "노동패널 28차 조사 과정·표본유지율 정리, 새 분석 아님",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-30T10:06:44+09:00"
+ },
+ "kli-10328": {
+  "pick": false,
+  "axis": "",
+  "why": "사업체패널 기초분석, 초록 없고 제목에 방법 없음",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-30T10:06:44+09:00"
+ },
+ "kiet-is881": {
+  "pick": false,
+  "axis": "",
+  "why": "해외투자 산업안보 관리체계, 고용 변수 없음",
+  "basis": "abstract",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-30T10:06:44+09:00"
+ },
+ "kli-10331": {
+  "pick": false,
+  "axis": "",
+  "why": "두루누리 재정소요 예측, 고용보험료 지원 재정 추계",
+  "basis": "title",
+  "model": "claude-opus-5",
+  "profile_version": "5a624049",
+  "judged_at": "2026-12-30T10:06:44+09:00"
  }
 }

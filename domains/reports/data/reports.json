@@ -1,5 +1,59 @@
 [
  {
+  "id": "kli-10329",
+  "org": "kli",
+  "board": "kli-research",
+  "series": "연구보고서",
+  "title": "제28차(2025)년도 한국 가구와 개인의 경제활동 : 한국노동패널 기초분석보고서",
+  "authors": [
+   "김기홍",
+   "이지은",
+   "정현상",
+   "김홍준",
+   "권익성"
+  ],
+  "published": "2026-12-31",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/rschRptpView.es?pblct_sn=10329&mid=a10102060000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_rsch_fld_no=",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=F73F6BC895E6465449258EDC0042F8DE_3.pdf&fileNameOrg=제28차(2025)년도 한국노동패널 기초분석보고서.pdf&filePath1=jsphome/DATA/pblctList/issue/F73F6BC895E6465449258EDC0042F8DE",
+  "matched": [
+   "청년고용",
+   "고령자",
+   "임금",
+   "근로시간",
+   "고용형태",
+   "일자리정책"
+  ]
+ },
+ {
+  "id": "kli-10328",
+  "org": "kli",
+  "board": "kli-research",
+  "series": "연구보고서",
+  "title": "6~10차년도 사업체패널조사 기초분석보고서",
+  "authors": [
+   "김기홍",
+   "김정우",
+   "김기민",
+   "김나영"
+  ],
+  "published": "2026-12-31",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/rschRptpView.es?pblct_sn=10328&mid=a10102060000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_rsch_fld_no=",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=782FCDE78675107549258EDC002BD4B5_3.pdf&fileNameOrg=6~10차년도 사업체패널조사 기초분석보고서_web.pdf&filePath1=jsphome/DATA/pblctList/issue/782FCDE78675107549258EDC002BD4B5",
+  "matched": [
+   "고령자",
+   "여성고용",
+   "임금",
+   "근로시간",
+   "고용형태",
+   "노사관계",
+   "직업훈련"
+  ]
+ },
+ {
   "id": "kiet-1193",
   "org": "kiet",
   "board": "kiet-report",
@@ -96,6 +150,24 @@
    "임금",
    "일자리정책"
   ]
+ },
+ {
+  "id": "kiet-is881",
+  "org": "kiet",
+  "board": "kiet-issue",
+  "series": "i-KIET",
+  "title": "산업안보 관점의 한국형 해외투자 관리·지원체계 구축",
+  "authors": [
+   "신현모",
+   "조재한",
+   "차민영"
+  ],
+  "published": "2026-12-29",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kiet.re.kr/research/issueView?issue_no=881&skey=&sval=&pg=1&pp=30",
+  "file_url": null,
+  "matched": []
  },
  {
   "id": "kiet-is879",
@@ -2225,6 +2297,25 @@
    "임금",
    "근로시간",
    "일자리정책"
+  ]
+ },
+ {
+  "id": "kli-10331",
+  "org": "kli",
+  "board": "kli-research",
+  "series": "연구보고서",
+  "title": "두루누리 사업 확대 지원을 위한 재정 소요 예측",
+  "authors": [
+   "고영우",
+   "김문정"
+  ],
+  "published": "2026-09-30",
+  "date_precision": "day",
+  "pages": null,
+  "landing_url": "https://www.kli.re.kr/kli/rschRptpView.es?pblct_sn=10331&mid=a10102060000&nPage=1&sch_yr=&sch_type=&sch_keyword=&sch_rsch_fld_no=",
+  "file_url": "https://www.kli.re.kr/kliFileDownload?fileName=C748DBB0B7B7FEF849258EDC00449EAE_3.pdf&fileNameOrg=두루누리 사업 확대 지원을 위한 재정 소요 예측.pdf&filePath1=jsphome/DATA/pblctList/issue/C748DBB0B7B7FEF849258EDC00449EAE",
+  "matched": [
+   "고용보험"
   ]
  },
  {

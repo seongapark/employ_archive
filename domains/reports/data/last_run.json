@@ -1,15 +1,15 @@
 {
-  "at": "2026-12-29T15:00:39+09:00",
+  "at": "2026-12-30T10:00:56+09:00",
   "boards": {
     "kli-research": {
       "ok": true,
-      "parsed": 10,
-      "added": 0,
-      "details": 0,
+      "parsed": 20,
+      "added": 3,
+      "details": 3,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 312
+      "total": 315
     },
     "kli-review": {
       "ok": true,
@@ -183,13 +183,13 @@
     },
     "kiet-issue": {
       "ok": true,
-      "parsed": 30,
-      "added": 0,
-      "details": 0,
+      "parsed": 60,
+      "added": 1,
+      "details": 1,
       "reached_cutoff": false,
       "skipped_old": 0,
       "error": null,
-      "total": 133
+      "total": 134
     },
     "kiet-economy": {
       "ok": true,
@@ -333,8 +333,50 @@
     }
   },
   "unregistered": [],
-  "reports": 3605,
+  "reports": 3609,
   "abstract_missing": {
+    "kli": {
+      "연구보고서": {
+        "total": 315,
+        "missing": 73,
+        "rate": 0.232
+      },
+      "고용노동브리프": {
+        "total": 14,
+        "missing": 14,
+        "rate": 1.0
+      },
+      "고용영향평가브리프": {
+        "total": 35,
+        "missing": 35,
+        "rate": 1.0
+      },
+      "국제노동브리프": {
+        "total": 53,
+        "missing": 53,
+        "rate": 1.0
+      },
+      "노동리뷰": {
+        "total": 71,
+        "missing": 71,
+        "rate": 1.0
+      },
+      "패널브리프": {
+        "total": 12,
+        "missing": 12,
+        "rate": 1.0
+      },
+      "노동정책연구": {
+        "total": 23,
+        "missing": 23,
+        "rate": 1.0
+      },
+      "임금정보브리프": {
+        "total": 49,
+        "missing": 49,
+        "rate": 1.0
+      }
+    },
     "kiet": {
       "연구보고서": {
         "total": 164,
@@ -342,7 +384,7 @@
         "rate": 0.043
       },
       "i-KIET": {
-        "total": 133,
+        "total": 134,
         "missing": 0,
         "rate": 0.0
       },
@@ -436,48 +478,6 @@
         "rate": 1.0
       }
     },
-    "kli": {
-      "고용노동브리프": {
-        "total": 14,
-        "missing": 14,
-        "rate": 1.0
-      },
-      "연구보고서": {
-        "total": 312,
-        "missing": 71,
-        "rate": 0.228
-      },
-      "고용영향평가브리프": {
-        "total": 35,
-        "missing": 35,
-        "rate": 1.0
-      },
-      "국제노동브리프": {
-        "total": 53,
-        "missing": 53,
-        "rate": 1.0
-      },
-      "노동리뷰": {
-        "total": 71,
-        "missing": 71,
-        "rate": 1.0
-      },
-      "패널브리프": {
-        "total": 12,
-        "missing": 12,
-        "rate": 1.0
-      },
-      "노동정책연구": {
-        "total": 23,
-        "missing": 23,
-        "rate": 1.0
-      },
-      "임금정보브리프": {
-        "total": 49,
-        "missing": 49,
-        "rate": 1.0
-      }
-    },
     "keis": {
       "산업일자리 전환 지도": {
         "total": 6,
@@ -512,7 +512,7 @@
     }
   },
   "abstract_missing_why": {
-    "요약 섹션 없음": 583,
+    "요약 섹션 없음": 585,
     "텍스트가 없는 스캔본": 319,
     "원문 없음": 50,
     "내려받기 실패: Failed to perform, curl: (6) Could not resolve host: www.bok.or.kr. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.": 13,
@@ -524,22 +524,22 @@
     "파일이 너무 큼(72MB)": 1
   },
   "sizes": {
-    "reports_gzip": 318644,
-    "abstracts_gzip": 3594012,
+    "reports_gzip": 319183,
+    "abstracts_gzip": 3602332,
     "abstracts_shards_gzip": {
       "bok": 320196,
       "kdi": 916485,
       "keis": 259369,
-      "kiet": 764061,
-      "kli": 1333901
+      "kiet": 765340,
+      "kli": 1340942
     }
   },
   "recommend": {
-    "judged": 3602,
+    "judged": 3606,
     "picked": 395,
     "unjudged": 3,
     "profile_version": "5a624049",
-    "title_only": 986,
-    "at": "2026-12-29T10:01:08+09:00"
+    "title_only": 988,
+    "at": "2026-12-30T10:06:44+09:00"
   }
 }
