@@ -17973,67 +17973,6 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-    "url": "https://view.asiae.co.kr/article/2026122808272079092",
-    "press": "아시아경제",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "중기부 소상공인 지원예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "강화",
-     "경영안전망",
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
-    "title": "소상공인 건강검진 받으면 최대 10만 원 지원…청년창업 안심보험 신설",
-    "url": "https://www.news1.kr/industry/sb-founded/6399739",
-    "press": "뉴스1",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "소상공인 건강검진·보험 신설",
-    "hits": [
-     "연령:청년"
-    ],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "건강검진",
-     "소상공인",
-     "신설",
-     "안심보험",
-     "청년창업",
-     "최대"
-    ]
-   },
-   {
-    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
-    "press": "m-i.kr",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "소상공인 정책자금 확대",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
     "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
     "url": "https://www.yna.co.kr/view/AKR20261228061800030?input=1195m",
     "press": "연합뉴스",
@@ -18094,38 +18033,83 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-    "url": "https://www.sedaily.com/article/20131563?ref=naver",
-    "press": "서울경제",
-    "pub": "2026-12-28 12:01",
+    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
+    "press": "m-i.kr",
+    "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 지원 예산 기사",
+    "why": "소상공인 정책자금 확대",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
      "소상공인",
-     "정책자금"
+     "정책자금",
+     "투입"
     ]
    },
    {
-    "title": "“건강검진 받으면 최대 10만원”…소상공인 지원 확대",
-    "url": "https://biz.heraldcorp.com/article/10981119?ref=naver",
-    "press": "헤럴드경제",
-    "pub": "2026-12-28 12:01",
+    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+    "url": "https://view.asiae.co.kr/article/2026122808272079092",
+    "press": "아시아경제",
+    "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 건강검진 지원",
+    "why": "중기부 소상공인 지원예산 기사",
     "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "강화",
+     "경영안전망",
+     "소상공인",
+     "정책자금",
+     "투입"
+    ]
+   },
+   {
+    "title": "소상공인 건강검진 받으면 최대 10만 원 지원…청년창업 안심보험 신설",
+    "url": "https://www.news1.kr/industry/sb-founded/6399739",
+    "press": "뉴스1",
+    "pub": "2026-12-28 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 건강검진·보험 신설",
+    "hits": [
+     "연령:청년"
+    ],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
      "건강검진",
      "소상공인",
+     "신설",
+     "안심보험",
+     "청년창업",
      "최대"
+    ]
+   },
+   {
+    "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
+    "url": "https://biz.chosun.com/industry/business-venture/2026/12/28/SRAGHZN6UVBNRIBS2QHHVI4ZXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+    "press": "조선일보",
+    "pub": "2026-12-28 12:01",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 정책자금·보험료 지원",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "대출이자",
+     "소상공인",
+     "정책자금",
+     "중기부"
     ]
    },
    {
@@ -18148,22 +18132,38 @@
     ]
    },
    {
-    "title": "중기부, 내년 소상공인 정책자금 4.5조 공급…대출이자도 지원",
-    "url": "https://biz.chosun.com/industry/business-venture/2026/12/28/SRAGHZN6UVBNRIBS2QHHVI4ZXE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-    "press": "조선일보",
+    "title": "“건강검진 받으면 최대 10만원”…소상공인 지원 확대",
+    "url": "https://biz.heraldcorp.com/article/10981119?ref=naver",
+    "press": "헤럴드경제",
     "pub": "2026-12-28 12:01",
     "cites": false,
     "judged": true,
-    "why": "소상공인 정책자금·보험료 지원",
+    "why": "소상공인 건강검진 지원",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
-     "대출이자",
+     "건강검진",
      "소상공인",
-     "정책자금",
-     "중기부"
+     "최대"
+    ]
+   },
+   {
+    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+    "url": "https://www.sedaily.com/article/20131563?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-28 12:01",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원 예산 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "소상공인",
+     "정책자금"
     ]
    },
    {
@@ -18443,6 +18443,277 @@
     "kw": [
      "가입기준",
      "보험료율"
+    ]
+   },
+   {
+    "title": "내년부터 月80만원 이상 벌면 고용보험 가입",
+    "url": "https://biz.heraldcorp.com/article/10982770?ref=naver",
+    "press": "헤럴드경제",
+    "pub": "2026-12-29 13:01",
+    "cites": false,
+    "judged": true,
+    "why": "고용보험 가입기준 개편 해설",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": []
+   },
+   {
+    "title": "고용보험, 내년부터 월 80만원 벌면 가입…실업급여 보험료율 2%로",
+    "url": "https://www.mt.co.kr/economy/2026/12/29/2026122913113370108",
+    "press": "머니투데이",
+    "pub": "2026-12-29 13:31",
+    "cites": false,
+    "judged": true,
+    "why": "가입기준·보험료율 제도 개편",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "보험료율"
+    ]
+   },
+   {
+    "title": "고용보험 가입 기준 ‘월 60시간→월 80만원’…내년부터 시행",
+    "url": "https://www.dailian.co.kr/news/view/1733200/?sc=Naver",
+    "press": "dailian.co.kr",
+    "pub": "2026-12-29 13:43",
+    "cites": false,
+    "judged": true,
+    "why": "가입기준 80만원 전환 설명",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "시행"
+    ]
+   },
+   {
+    "title": "고용보험 기준, '시간'서 '보수'로…월 합산 80만원 이상",
+    "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100470",
+    "press": "shinailbo.co.kr",
+    "pub": "2026-12-29 14:56",
+    "cites": false,
+    "judged": true,
+    "why": "가입기준 보수 전환 해설",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "보수",
+     "합산"
+    ]
+   },
+   {
+    "title": "월 80만원 벌면 고용보험 가입 대상…사업주, 매월 근로자보수 신고해야",
+    "url": "https://www.fnnews.com/news/202612291446352900",
+    "press": "파이낸셜뉴스",
+    "pub": "2026-12-29 15:37",
+    "cites": false,
+    "judged": true,
+    "why": "사업주 보수신고 의무 등 제도",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "근로자보수",
+     "사업주",
+     "신고해야"
+    ]
+   },
+   {
+    "title": "\"'주 15시간' 벽 허무는 고용보험\" 29일 정부, 국무회의서 개정안 의결…...",
+    "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522135",
+    "press": "newsworker.co.kr",
+    "pub": "2026-12-29 18:04",
+    "cites": false,
+    "judged": true,
+    "why": "국무회의 개정안 의결 보도",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "개정안",
+     "국무회의",
+     "의결",
+     "허무"
+    ]
+   },
+   {
+    "title": "‘월급에서 더 떼갑니다’…내년부터 직장인 고용보험 실업급여 보험료...",
+    "url": "https://www.munhwa.com/article/11642098?ref=naver",
+    "press": "문화일보",
+    "pub": "2026-12-29 19:28",
+    "cites": false,
+    "judged": true,
+    "why": "실업급여 보험료율 인상 부담",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "떼갑니",
+     "보험료",
+     "월급",
+     "직장인"
+    ]
+   },
+   {
+    "title": "소상공인 검진 10만원 지원 청년 휴폐업 정책보험 신설",
+    "url": "https://www.kmib.co.kr/article/20261229501861",
+    "press": "국민일보",
+    "pub": "2026-12-30 00:28",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원 예산·정책보험",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "검진",
+     "소상공인",
+     "신설",
+     "정책보험",
+     "휴폐업"
+    ]
+   },
+   {
+    "title": "올해 건설사 5698곳 폐업, 20년 만에 최대",
+    "url": "https://www.chosun.com/economy/real_estate/2026/12/30/CHBY37TZUFE4XHLD4GQWGWBUEA/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "press": "조선일보",
+    "pub": "2026-12-30 00:34",
+    "cites": true,
+    "judged": true,
+    "why": "가입자 20만명대 증가·건설업 40개월 감소 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "건설사",
+     "최대",
+     "폐업"
+    ]
+   },
+   {
+    "title": "신입 공고 반토막…AI가 좁힌 취업문",
+    "url": "https://www.mt.co.kr/economy/2026/12/30/2026122216261537768",
+    "press": "머니투데이",
+    "pub": "2026-12-30 04:05",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 가입자 5만2천명 감소 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "반토막",
+     "신입",
+     "취업문"
+    ]
+   },
+   {
+    "title": "비용에 희생된 창작의 가치… ‘딸깍’에도 필요한 노동의 가치 [AI 창작...",
+    "url": "https://www.seoul.co.kr/news/plan/AI-Creation-Reimagine/2026/12/30/20261230016002?wlog_tag3=naver",
+    "press": "서울신문",
+    "pub": "2026-12-30 05:03",
+    "cites": false,
+    "judged": true,
+    "why": "AI 창작 기획, 직군별 별도 분석",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "AI",
+     "가치",
+     "딸깍"
+    ]
+   },
+   {
+    "title": "충북 1인당 생산 전국 5위, 도민 소득은 평균 밑",
+    "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=366242",
+    "press": "ccreview.co.kr",
+    "pub": "2026-12-30 06:20",
+    "cites": false,
+    "judged": true,
+    "why": "충북 지역경제 보고서",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "도민",
+     "소득",
+     "전국",
+     "충북"
+    ]
+   },
+   {
+    "title": "'월 소득 80만원 이상' 내년부터 고용보험 가입자",
+    "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238477",
+    "press": "labortoday.co.kr",
+    "pub": "2026-12-30 06:34",
+    "cites": false,
+    "judged": true,
+    "why": "내년 시행 가입기준 안내",
+    "hits": [
+     "지표:가입자",
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "소득"
+    ]
+   },
+   {
+    "title": "[PPSS 분석] 일하는 사람은 늘었지만 보호는 제자리…고용보험 개편의 ...",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=329199",
+    "press": "ppss.kr",
+    "pub": "2026-12-30 10:19",
+    "cites": false,
+    "judged": true,
+    "why": "고용보험 개편 논평·분석",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "PPSS",
+     "개편",
+     "보호",
+     "사람",
+     "일하",
+     "제자리"
     ]
    }
   ]
