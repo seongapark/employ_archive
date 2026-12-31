@@ -17973,28 +17973,6 @@
     ]
    },
    {
-    "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
-    "url": "https://www.yna.co.kr/view/AKR20261228061800030?input=1195m",
-    "press": "연합뉴스",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "소상공인 지원사업 내용",
-    "hits": [
-     "연령:청년"
-    ],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "건강검진",
-     "소상공인",
-     "천만원",
-     "최대",
-     "폐업시"
-    ]
-   },
-   {
     "title": "'소상공인 살리기' 팔 걷는다…내년 총 8.5조 투입",
     "url": "https://www.newsis.com/view/NISX20261228_0003925132",
     "press": "뉴시스",
@@ -18033,6 +18011,28 @@
     ]
    },
    {
+    "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
+    "url": "https://www.yna.co.kr/view/AKR20261228061800030?input=1195m",
+    "press": "연합뉴스",
+    "pub": "2026-12-28 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원사업 내용",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "건강검진",
+     "소상공인",
+     "천만원",
+     "최대",
+     "폐업시"
+    ]
+   },
+   {
     "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
     "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
     "press": "m-i.kr",
@@ -18045,6 +18045,26 @@
     "stance": "중립",
     "focus": "",
     "kw": [
+     "소상공인",
+     "정책자금",
+     "투입"
+    ]
+   },
+   {
+    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+    "url": "https://view.asiae.co.kr/article/2026122808272079092",
+    "press": "아시아경제",
+    "pub": "2026-12-28 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "중기부 소상공인 지원예산 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "강화",
+     "경영안전망",
      "소상공인",
      "정책자금",
      "투입"
@@ -18074,42 +18094,20 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-    "url": "https://view.asiae.co.kr/article/2026122808272079092",
-    "press": "아시아경제",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "중기부 소상공인 지원예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "강화",
-     "경영안전망",
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
-    "title": "\"문닫고 건강검진땐 10만원\"…내년 소상공인 역대급 지원",
-    "url": "https://www.newsis.com/view/NISX20261228_0003925373",
-    "press": "뉴시스",
+    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+    "url": "https://www.sedaily.com/article/20131563?ref=naver",
+    "press": "서울경제",
     "pub": "2026-12-28 12:01",
     "cites": false,
     "judged": true,
-    "why": "소상공인 지원 확대 기사",
+    "why": "소상공인 지원 예산 기사",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
-     "건강검진땐",
-     "문닫",
      "소상공인",
-     "역대급"
+     "정책자금"
     ]
    },
    {
@@ -18132,6 +18130,25 @@
     ]
    },
    {
+    "title": "\"문닫고 건강검진땐 10만원\"…내년 소상공인 역대급 지원",
+    "url": "https://www.newsis.com/view/NISX20261228_0003925373",
+    "press": "뉴시스",
+    "pub": "2026-12-28 12:01",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원 확대 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "건강검진땐",
+     "문닫",
+     "소상공인",
+     "역대급"
+    ]
+   },
+   {
     "title": "“건강검진 받으면 최대 10만원”…소상공인 지원 확대",
     "url": "https://biz.heraldcorp.com/article/10981119?ref=naver",
     "press": "헤럴드경제",
@@ -18147,23 +18164,6 @@
      "건강검진",
      "소상공인",
      "최대"
-    ]
-   },
-   {
-    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-    "url": "https://www.sedaily.com/article/20131563?ref=naver",
-    "press": "서울경제",
-    "pub": "2026-12-28 12:01",
-    "cites": false,
-    "judged": true,
-    "why": "소상공인 지원 예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "소상공인",
-     "정책자금"
     ]
    },
    {
@@ -18807,6 +18807,106 @@
      "달라",
      "제도",
      "청년적금"
+    ]
+   },
+   {
+    "title": "부산, 새해 생활정책 확 바뀐다···일자리·복지·교통 50가지 변화",
+    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440452",
+    "press": "daily.hankooki.com",
+    "pub": "2026-12-31 09:44",
+    "cites": false,
+    "judged": true,
+    "why": "부산시 새해 생활정책 변화 소개",
+    "hits": [],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "교통",
+     "바뀐",
+     "변화",
+     "부산",
+     "새해",
+     "생활정책"
+    ]
+   },
+   {
+    "title": "청년 취업시 최대 1800만원⋯건설ㆍ조선업은 600만원 추가 [새해 달라지...",
+    "url": "https://www.etoday.co.kr/news/view/2666574",
+    "press": "이투데이",
+    "pub": "2026-12-31 10:00",
+    "cites": false,
+    "judged": true,
+    "why": "새해 달라지는 청년취업·육아휴직 제도",
+    "hits": [
+     "산업:조선업(기타운송장비)",
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "달라",
+     "새해",
+     "최대",
+     "취업시"
+    ]
+   },
+   {
+    "title": "창작자 AI 구독료 지원…예술인 복지 확대[새해 달라지는 것]",
+    "url": "https://www.newsis.com/view/NISX20261230_0003930146",
+    "press": "뉴시스",
+    "pub": "2026-12-31 10:00",
+    "cites": false,
+    "judged": true,
+    "why": "예술인 복지제도 확대 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "AI",
+     "구독료",
+     "달라",
+     "새해",
+     "창작자"
+    ]
+   },
+   {
+    "title": "임신부 ‘지옥철’ 피해 출근하면…회사에 월 20만원 준다",
+    "url": "https://www.edaily.co.kr/News/Read?newsId=02223846645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+    "press": "이데일리",
+    "pub": "2026-12-31 10:02",
+    "cites": false,
+    "judged": true,
+    "why": "육아휴직급여 대상 확대 제도 개편",
+    "hits": [],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "임신부",
+     "지옥철",
+     "피해"
+    ]
+   },
+   {
+    "title": "내년 산재보험료율 1.47% 동결…노무제공자 일부 조정",
+    "url": "http://www.srtimes.kr/news/articleView.html?idxno=221775",
+    "press": "srtimes.kr",
+    "pub": "2026-12-31 10:46",
+    "cites": false,
+    "judged": true,
+    "why": "산재보험료율 동결 등 사회보험료 결정",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "동결",
+     "산재보험료율",
+     "일부",
+     "조정"
     ]
    }
   ]
