@@ -6,59 +6,59 @@
   "2026-12-15",
   "2027-01-04"
  ],
- "collected_at": "2026-12-31 10:56",
+ "collected_at": "2027-01-01 11:08",
  "volume": {
-  "collected": 629,
-  "articles": 162,
-  "press": 107,
+  "collected": 683,
+  "articles": 172,
+  "press": 113,
   "queries": 11
  },
  "truncated_queries": [],
  "queries": [
   {
    "query": "고용보험 가입자",
-   "api_total": 30073,
+   "api_total": 30060,
    "fetched": 200,
    "truncated": false,
-   "in_window": 181,
-   "relevant": 162,
-   "new": 180
+   "in_window": 191,
+   "relevant": 172,
+   "new": 190
   },
   {
    "query": "구직급여",
-   "api_total": 96037,
-   "fetched": 400,
+   "api_total": 95882,
+   "fetched": 500,
    "truncated": false,
-   "in_window": 366,
+   "in_window": 408,
    "relevant": 5,
-   "new": 325
+   "new": 364
   },
   {
    "query": "구인배수",
-   "api_total": 2770,
+   "api_total": 2768,
    "fetched": 100,
    "truncated": false,
-   "in_window": 7,
+   "in_window": 8,
    "relevant": 3,
-   "new": 3
+   "new": 4
   },
   {
    "query": "제조업 고용보험",
-   "api_total": 18986,
+   "api_total": 18976,
    "fetched": 200,
    "truncated": false,
-   "in_window": 105,
+   "in_window": 109,
    "relevant": 28,
-   "new": 68
+   "new": 69
   },
   {
    "query": "건설업 고용보험",
-   "api_total": 8667,
+   "api_total": 8665,
    "fetched": 100,
    "truncated": false,
-   "in_window": 66,
+   "in_window": 72,
    "relevant": 11,
-   "new": 32
+   "new": 34
   },
   {
    "query": "비금속광물 고용보험",
@@ -71,16 +71,16 @@
   },
   {
    "query": "전자·통신 고용보험",
-   "api_total": 3763,
+   "api_total": 3762,
    "fetched": 100,
    "truncated": false,
-   "in_window": 12,
+   "in_window": 13,
    "relevant": 7,
-   "new": 2
+   "new": 3
   },
   {
    "query": "기계장비 고용보험",
-   "api_total": 1922,
+   "api_total": 1921,
    "fetched": 100,
    "truncated": false,
    "in_window": 3,
@@ -98,19 +98,19 @@
   },
   {
    "query": "29세이하 고용보험",
-   "api_total": 4725,
+   "api_total": 4726,
    "fetched": 100,
    "truncated": false,
-   "in_window": 45,
-   "relevant": 31,
+   "in_window": 46,
+   "relevant": 32,
    "new": 8
   },
   {
    "query": "30대 고용보험",
-   "api_total": 8159,
+   "api_total": 8154,
    "fetched": 100,
    "truncated": false,
-   "in_window": 42,
+   "in_window": 43,
    "relevant": 14,
    "new": 11
   }
@@ -1297,16 +1297,6 @@
    "rel": true
   },
   {
-   "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-   "desc": "자영업자 고용보험료 지원 규모는 올해 4만2000명에서 2027년 5만5000명으로 확대한다. 산재보험에 가입한... 창업 5년 미만의 청년 소상공인이 대상이며, 창업 기간에 따라 보험료의 80% 또는 60%를 지원한다. 가입자는...",
-   "link": "https://n.news.naver.com/mnews/article/277/0005861501?sid=101",
-   "originallink": "https://view.asiae.co.kr/article/2026122808272079092",
-   "press": "아시아경제",
-   "pub": "2026-12-28 12:00",
-   "q": "고용보험 가입자",
-   "rel": true
-  },
-  {
    "title": "소상공인 건강검진 받으면 최대 10만 원 지원…청년창업 안심보험 신설",
    "desc": "자영업자 고용보험료 지원 규모는 올해 4만 2000명에서 내년 5만 5000명으로 확대한다. 산재보험에 가입한... 대상으로 보험료의 60~80%를 지원한다. 창업 1~2년 차는 보험료의 80%, 3~5년 차는 60%를 지원받을 수 있다. 가입자...",
    "link": "https://n.news.naver.com/mnews/article/421/0009367714?sid=101",
@@ -1317,12 +1307,12 @@
    "rel": true
   },
   {
-   "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-   "desc": "약 4만 8000명의 보험료 60~80%를 지원하며 가입자는 폐업 시 최대 2000만 원을 받을 수 있다. 자영업자 고용보험료 지원 대상은 올해 4만 2000명에서 내년 5만 5000명으로 늘린다. 산재보험료 지원도 새로 도입한다. 성장...",
-   "link": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101",
-   "originallink": "https://www.sedaily.com/article/20131563?ref=naver",
-   "press": "서울경제",
-   "pub": "2026-12-28 12:01",
+   "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+   "desc": "자영업자 고용보험료 지원 규모는 올해 4만2000명에서 2027년 5만5000명으로 확대한다. 산재보험에 가입한... 창업 5년 미만의 청년 소상공인이 대상이며, 창업 기간에 따라 보험료의 80% 또는 60%를 지원한다. 가입자는...",
+   "link": "https://n.news.naver.com/mnews/article/277/0005861501?sid=101",
+   "originallink": "https://view.asiae.co.kr/article/2026122808272079092",
+   "press": "아시아경제",
+   "pub": "2026-12-28 12:00",
    "q": "고용보험 가입자",
    "rel": true
   },
@@ -1352,6 +1342,16 @@
    "link": "https://n.news.naver.com/mnews/article/016/0002742309?sid=101",
    "originallink": "https://biz.heraldcorp.com/article/10981119?ref=naver",
    "press": "헤럴드경제",
+   "pub": "2026-12-28 12:01",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+   "desc": "약 4만 8000명의 보험료 60~80%를 지원하며 가입자는 폐업 시 최대 2000만 원을 받을 수 있다. 자영업자 고용보험료 지원 대상은 올해 4만 2000명에서 내년 5만 5000명으로 늘린다. 산재보험료 지원도 새로 도입한다. 성장...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004697116?sid=101",
+   "originallink": "https://www.sedaily.com/article/20131563?ref=naver",
+   "press": "서울경제",
    "pub": "2026-12-28 12:01",
    "q": "고용보험 가입자",
    "rel": true
@@ -1403,6 +1403,16 @@
    "originallink": "https://www.etnews.com/20261228000374",
    "press": "전자신문",
    "pub": "2026-12-28 15:50",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[2027년 달라지는 것들①] 국민연금 더 내고 월세 공제 더 받는다",
+   "desc": "가입자 세대당 월평균 1만9029원에서 2만129원으로 1100원 늘어난다. 새해에는 고용보험료도 오른다. 실업급여 보험료율이 1.8%에서 2.0%가 되고, 절반은 직장인 몫이다. 월급 300만원이면 1년에 3만6000원을 더 내는 꼴이다....",
+   "link": "http://www.newskr.kr/news/articleView.html?idxno=109325",
+   "originallink": "http://www.newskr.kr/news/articleView.html?idxno=109325",
+   "press": "newskr.kr",
+   "pub": "2026-12-28 16:50",
    "q": "고용보험 가입자",
    "rel": true
   },
@@ -1697,21 +1707,21 @@
    "rel": true
   },
   {
-   "title": "청년 취업시 최대 1800만원⋯건설ㆍ조선업은 600만원 추가 [새해 달라지...",
-   "desc": "기존에는 고용보험 가입자를 중심으로 육아휴직급여를 지원해 자영업자 등의 육아기 소득 공백을 보전하는 데 한계가 있었다. 이와 함께 출산전후휴가 급여 상한액은 30일 기준 220만원에서 225만원으로 인상된다....",
-   "link": "https://www.etoday.co.kr/news/view/2666574",
-   "originallink": "https://www.etoday.co.kr/news/view/2666574",
-   "press": "이투데이",
-   "pub": "2026-12-31 10:00",
-   "q": "고용보험 가입자",
-   "rel": true
-  },
-  {
    "title": "창작자 AI 구독료 지원…예술인 복지 확대[새해 달라지는 것]",
    "desc": "국민연금은 예술활동증명 유효자 및 예술인 고용보험 가입자까지 확대한다. 건강검진에는 대상자에게 인당 20만원 지원이 신설됐다. 정부의 휴가지원도 받게된다. 근로자에서 노동자로 휴가지원 범위가 확대되면서...",
    "link": "https://n.news.naver.com/mnews/article/003/0014416699?sid=103",
    "originallink": "https://www.newsis.com/view/NISX20261230_0003930146",
    "press": "뉴시스",
+   "pub": "2026-12-31 10:00",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "청년 취업시 최대 1800만원⋯건설ㆍ조선업은 600만원 추가 [새해 달라지...",
+   "desc": "기존에는 고용보험 가입자를 중심으로 육아휴직급여를 지원해 자영업자 등의 육아기 소득 공백을 보전하는 데 한계가 있었다. 이와 함께 출산전후휴가 급여 상한액은 30일 기준 220만원에서 225만원으로 인상된다....",
+   "link": "https://www.etoday.co.kr/news/view/2666574",
+   "originallink": "https://www.etoday.co.kr/news/view/2666574",
+   "press": "이투데이",
    "pub": "2026-12-31 10:00",
    "q": "고용보험 가입자",
    "rel": true
@@ -1733,6 +1743,96 @@
    "originallink": "http://www.srtimes.kr/news/articleView.html?idxno=221775",
    "press": "srtimes.kr",
    "pub": "2026-12-31 10:46",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[새해 달라지는 것] 실거주 종부세 공제 14억·국민연금 10%·아동수당 1...",
+   "desc": "일정 소득 이하의 청년 가입자에게는 납입액의 10%를 연간 200만원 한도에서 추가로 소득공제해 준다. 당초... [사진=연합뉴스] ◇ 고용보험 가입 기준, 근로시간에서 소득으로 고용보험 가입 기준이 기존 월 60시간 이상...",
+   "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318990",
+   "originallink": "https://www.straightnews.co.kr/news/articleView.html?idxno=318990",
+   "press": "straightnews.co.kr",
+   "pub": "2026-12-31 11:26",
+   "q": "고용보험 가입자, 제조업 고용보험",
+   "rel": true
+  },
+  {
+   "title": "농어촌 기본소득 36개 군으로 2배 확대… 4인 가구 매달 60만원",
+   "desc": "80만원)으로 고용보험에 가입할 수 있게 된다. 햇살론을 1년간 성실히 갚으면 이자 절반이 환급되고... 또한 고령 농업인의 노후 보장을 위해 국민연금 지역가입자 농업인의 연금보험료 월 최대 지원금이 기존 50...",
+   "link": "https://www.kenews.co.kr/news/article.html?no=90407",
+   "originallink": "https://www.kenews.co.kr/news/article.html?no=90407",
+   "press": "kenews.co.kr",
+   "pub": "2026-12-31 11:36",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "2027년 달라지는 민생제도…국민연금·고용보험·세제 개편",
+   "desc": "정부는 고용보험 사각지대 해소와 무주택 근로자의 주거비 부담 완화를 위한 사회보험·세제 개편도... 국민연금 보험료율은 올해 9.5%에서 내년 10%로 높아진다. 직장가입자는 근로자와 사업주가 각각 5%를...",
+   "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78549",
+   "originallink": "https://www.newswhoplus.com/news/articleView.html?idxno=78549",
+   "press": "newswhoplus.com",
+   "pub": "2026-12-31 11:40",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "결혼하면 100만원·지방 취업 청년에 최대 1800만원 지급",
+   "desc": "고용보험 사각지대 해소 차원에서 짧게 혹은 여러 곳에서 일해도 소득을 기준으로 고용보험에 가입할 수... 신규 가입자 규모를 올해 2만5000명에서 내년 3만5000명으로 늘린다. 또 청년 지원을 위해 청년월세 지원...",
+   "link": "https://www.viva100.com/article/20261231500357",
+   "originallink": "https://www.viva100.com/article/20261231500357",
+   "press": "viva100.com",
+   "pub": "2026-12-31 14:14",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일...",
+   "desc": "건강보험 가입자의 연간 외래진료 횟수가 300회를 초과하면 301회째부터 본인부담률 90%를 적용한다. 기존... ◇ 고용보험 소득 기준 전환, 산업재해 발생 기업 과징금 강화 월 근로시간이 60시간 미만이더라도 월...",
+   "link": "https://www.newswhoplus.com/news/articleView.html?idxno=78618",
+   "originallink": "https://www.newswhoplus.com/news/articleView.html?idxno=78618",
+   "press": "newswhoplus.com",
+   "pub": "2027-01-01 00:00",
+   "q": "고용보험 가입자, 구직급여",
+   "rel": true
+  },
+  {
+   "title": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 '고심'",
+   "desc": "지난해 11월 29세 이하 청년층 고용보험 가입자도 전년대비 51개월 연속 감소하며 역대 최장 감소 기록을 이어갔는데, 고용노동부는 청년 인구 감소뿐 아니라 기업의 경력직 선호와 AI 확산으로 고용 수요 자체가 줄고...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000941728?sid=102",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/MYH20270101062941s8Z",
+   "press": "yonhapnewstv.co.kr",
+   "pub": "2027-01-01 06:30",
+   "q": "고용보험 가입자, 29세이하 고용보험",
+   "rel": true
+  },
+  {
+   "title": "[2027 신년기획] 지원은 늘고 부담도 커진다…새해 달라지는 국민의 일...",
+   "desc": "국민연금 보험료율은 기존 9.5%에서 10%로 인상된다. 월 소득 300만원인 직장가입자의 경우 본인 부담... 여러 사업장에서 단시간 근무하는 근로자에 대해서도 소득을 합산해 고용보험 가입 여부를 판단하는 방식이...",
+   "link": "https://www.ppss.kr/news/articleView.html?idxno=329532",
+   "originallink": "https://www.ppss.kr/news/articleView.html?idxno=329532",
+   "press": "ppss.kr",
+   "pub": "2027-01-01 08:55",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+   "desc": "국민연금 보험료율도 9.5%에서 10%로 인상된다. 직장가입자는 보험료를 회사와 절반씩 부담한다. 월 소득이... 고용보험에 가입한 노무제공자와 예술인은 남녀 모두 지원 대상에 포함된다. 세부 신청 요건과 지급 절차는...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492637?sid=103",
+   "originallink": "https://www.khan.co.kr/article/202701011100001",
+   "press": "경향신문",
+   "pub": "2027-01-01 11:00",
+   "q": "고용보험 가입자",
+   "rel": true
+  },
+  {
+   "title": "[신년사2027] 박승원 광명시장, 유치 불발에도 '돔시티' 꿈 이어간다",
+   "desc": "민선 9기가 마무리되는 오는 2030년까지 달성할 고용지표로는 ▲고용률 70.1% ▲상용근로자 11만 6000명 ▲고용보험 가입자 8만명을 제시했다. 일자리 규모와 함께 근로자의 고용 안정성을 시정의 성과로 관리하겠다는...",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201619",
+   "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7201619",
+   "press": "weekly.hankooki.com",
+   "pub": "2027-01-01 11:02",
    "q": "고용보험 가입자",
    "rel": true
   }
@@ -2129,21 +2229,21 @@
    "rel": false
   },
   {
-   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
-   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
-   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
-   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
-   "press": "뉴시스",
-   "pub": "2026-12-17 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "내년부터 국민취업지원 구직촉진수당 월 65만원…5만원 인상",
    "desc": "덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 고용노동부 정부세종청사 [사진=고용노동부] 2021년 제도 도입 당시 생계급여 수준을 고려해 월 50만원으로 결정됐고, 현 정부 출범 이후 올해...",
    "link": "https://www.newspim.com/news/view/20261217000548",
    "originallink": "https://www.newspim.com/news/view/20261217000548",
    "press": "뉴스핌",
+   "pub": "2026-12-17 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년 구직촉진수당 월 65만원 오른다…최대 390만원 지급",
+   "desc": "구직촉진수당은 국민취업지원제도에 참여한 저소득 구직자가 일자리를 찾는 동안 생계 부담을 덜고 구직활동에 집중할 수 있도록 최대 6개월간 지급하는 수당이다. 2021년 제도 도입 당시 생계급여 수준을 고려해 월...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014389636?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261217_0003912587",
+   "press": "뉴시스",
    "pub": "2026-12-17 12:00",
    "q": "구직급여",
    "rel": false
@@ -2759,21 +2859,21 @@
    "rel": false
   },
   {
-   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
-   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
-   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
-   "press": "sentv.co.kr",
-   "pub": "2026-12-20 09:42",
-   "q": "제조업 고용보험",
-   "rel": false
-  },
-  {
    "title": "내후년 1968년생 11만명 정년연장 첫 수혜…2030년 26만명→2036년 61만명",
    "desc": "재고용 혜택을 받을 것으로 전망된다. 정년연장 혜택이 상대적으로 고용이 안정된 상용근로자와 제조업... ‘11만명’은 보사연이 2024년 12월 발표한 ‘고령자고용 정책과 정년연장’ 연구보고서의 고용보험...",
    "link": "https://n.news.naver.com/mnews/article/087/0001239041?sid=102",
    "originallink": "https://www.kwnews.co.kr/article/20261220500168",
    "press": "kwnews.co.kr",
+   "pub": "2026-12-20 09:42",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "정년연장 수혜자 2036년 61만명 전망…제조업·상용직에 집중",
+   "desc": "상대적으로 고용이 안정된 상용근로자와 제조업 종사자에게 혜택이 집중될 것으로 예상되는 가운데... 한국보건사회연구원이 고용보험 행정자료를 분석한 결과 2024년 6월 기준 1968년생 취업자 61만4000명 가운데...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612200012",
+   "press": "sentv.co.kr",
    "pub": "2026-12-20 09:42",
    "q": "제조업 고용보험",
    "rel": false
@@ -5059,21 +5159,21 @@
    "rel": false
   },
   {
-   "title": "'킹산직' 어디가 좋을까…기아 종합평가 1위, 워라밸은 현대차",
-   "desc": "06점으로 1위…SK하이닉스·현대차 뒤이어 기아 사내문화·경영진, SK하이닉스 급여·승진, 현대차 워라밸... 이와 관련해 잡플래닛 관계자는 \"생산직 구직자도 연봉과 함께 워라밸, 조직문화, 승진 기회를 따져 기업을...",
-   "link": "https://www.news2day.co.kr/article/20261229500092",
-   "originallink": "https://www.news2day.co.kr/article/20261229500092",
-   "press": "news2day.co.kr",
-   "pub": "2026-12-29 11:26",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "'킹산직' 대기업 생산직 만족도 분석..1위 기아, 급여 1위 SK하이닉스 제...",
    "desc": "급여·복지에서 강세를 보인 SK하이닉스에 0.12점 앞섰다. 이번 분석은 이른바 '킹산직'으로 불리는 제조 대기업 생산직의 실제 근무 만족도를 구직자가 데이터로...",
    "link": "http://www.breaknews.com/1264864",
    "originallink": "http://www.breaknews.com/1264864",
    "press": "breaknews.com",
+   "pub": "2026-12-29 11:26",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'킹산직' 어디가 좋을까…기아 종합평가 1위, 워라밸은 현대차",
+   "desc": "06점으로 1위…SK하이닉스·현대차 뒤이어 기아 사내문화·경영진, SK하이닉스 급여·승진, 현대차 워라밸... 이와 관련해 잡플래닛 관계자는 \"생산직 구직자도 연봉과 함께 워라밸, 조직문화, 승진 기회를 따져 기업을...",
+   "link": "https://www.news2day.co.kr/article/20261229500092",
+   "originallink": "https://www.news2day.co.kr/article/20261229500092",
+   "press": "news2day.co.kr",
    "pub": "2026-12-29 11:26",
    "q": "구직급여",
    "rel": false
@@ -5909,21 +6009,21 @@
    "rel": false
   },
   {
-   "title": "\"사람 필요한데 못 구해\"…사업체 미충원 인원 4년 만에 증가세",
-   "desc": "사업체가 요구하는 경력을 갖춘 지원자가 없거나 근로조건이 구직자의 기대에 미치지 못하는 등... 임금 총액이 감소한 데는 작년에는 10월이었던 추석이 올해는 9월에 포함돼 명절 상여금 등 특별급여가 줄어든...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016527702?sid=102",
-   "originallink": "https://www.yna.co.kr/view/AKR20261230090200530?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-30 12:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
    "title": "4년 연속 줄어든 채용계획… 300인 이상 기업은 13%나 감소",
    "desc": "사업체가 제시하는 임금수준 등 근로조건이 구직자의 기대와 맞지 않는다는 응답도 21.1%에 달했다.... 지난해 10월이었던 추석이 올해는 9월에 포함되면서 명절 상여금 등 특별급여가 감소한 영향이다. 실제...",
    "link": "https://n.news.naver.com/mnews/article/003/0014414718?sid=102",
    "originallink": "https://www.newsis.com/view/NISX20261230_0003929078",
    "press": "뉴시스",
+   "pub": "2026-12-30 12:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"사람 필요한데 못 구해\"…사업체 미충원 인원 4년 만에 증가세",
+   "desc": "사업체가 요구하는 경력을 갖춘 지원자가 없거나 근로조건이 구직자의 기대에 미치지 못하는 등... 임금 총액이 감소한 데는 작년에는 10월이었던 추석이 올해는 9월에 포함돼 명절 상여금 등 특별급여가 줄어든...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016527702?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261230090200530?input=1195m",
+   "press": "연합뉴스",
    "pub": "2026-12-30 12:00",
    "q": "구직급여",
    "rel": false
@@ -5989,6 +6089,16 @@
    "rel": false
   },
   {
+   "title": "진천군, '일자리에서 정착까지' ··· 민선9기 고용정책 청사진 제시",
+   "desc": "군은 산업단지 집적과 고용 성장의 성과를 바탕으로 제조업 편중, 거주지와 일터의 불일치, 청년층 이탈 등... 청년 고용률 48.5%, 여성 고용률 67.3% 달성과 함께 상용근로자와 고용보험 피보험자를 늘려 고용의 안정성과...",
+   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
+   "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
+   "press": "ggilbo.com",
+   "pub": "2026-12-30 13:28",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
    "title": "진천군, '일자리에서 정착까지' 민선 9기 고용정책 청사진 제시",
    "desc": "제조업 편중, 거주지·일터 불일치, 청년층 이탈 등 노동시장 구조적 과제 해소에도 나선다. 목표치는... 청년 고용률 48.5%와 여성 고용률 67.3%를 달성하고 상용근로자와 고용보험 피보험자를 늘려 고용의 질도...",
    "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2459159",
@@ -6006,16 +6116,6 @@
    "press": "ggilbo.com",
    "pub": "2026-12-30 13:28",
    "q": "제조업 고용보험, 30대 고용보험",
-   "rel": false
-  },
-  {
-   "title": "진천군, '일자리에서 정착까지' ··· 민선9기 고용정책 청사진 제시",
-   "desc": "군은 산업단지 집적과 고용 성장의 성과를 바탕으로 제조업 편중, 거주지와 일터의 불일치, 청년층 이탈 등... 청년 고용률 48.5%, 여성 고용률 67.3% 달성과 함께 상용근로자와 고용보험 피보험자를 늘려 고용의 안정성과...",
-   "link": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
-   "originallink": "https://www.ggilbo.com/news/articleView.html?idxno=1202552",
-   "press": "ggilbo.com",
-   "pub": "2026-12-30 13:28",
-   "q": "제조업 고용보험",
    "rel": false
   },
   {
@@ -6189,6 +6289,16 @@
    "rel": false
   },
   {
+   "title": "꿈꾸는 직업까지 몇 년 걸릴까…AI가 경력 경로 그린다",
+   "desc": "구직자는 자기소개서 초안을 작성할 때 AI의 도움을 받고, 구인기업은 공고 등록부터 지원자 분석까지 한 화면에서 처리할 수 있다. 고용센터 직원의 실업급여 등 민원상담과 민간 취업포털의 거짓 의심 구인광고...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009374019?sid=101",
+   "originallink": "https://www.news1.kr/economy/trend/6403894",
+   "press": "뉴스1",
+   "pub": "2026-12-31 09:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
    "title": "꿈꾸던 직업 갖기까지 얼마나 걸릴까…AI가 그려주는 경력지도",
    "desc": "취업이나 이직을 준비하는 구직자가 원하는 직업을 갖기 위해 어떤 경력을 쌓아야 하고 얼마나 시간이... 고용센터 직원에게는 실업급여 등 고용정책 관련 민원에 대한 답변과 근거 법령을 제공하는 AI 민원상담...",
    "link": "https://n.news.naver.com/mnews/article/119/0003172666?sid=102",
@@ -6204,16 +6314,6 @@
    "link": "https://n.news.naver.com/mnews/article/016/0002743739?sid=101",
    "originallink": "https://biz.heraldcorp.com/article/10984861?ref=naver",
    "press": "헤럴드경제",
-   "pub": "2026-12-31 09:01",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "꿈꾸는 직업까지 몇 년 걸릴까…AI가 경력 경로 그린다",
-   "desc": "구직자는 자기소개서 초안을 작성할 때 AI의 도움을 받고, 구인기업은 공고 등록부터 지원자 분석까지 한 화면에서 처리할 수 있다. 고용센터 직원의 실업급여 등 민원상담과 민간 취업포털의 거짓 의심 구인광고...",
-   "link": "https://n.news.naver.com/mnews/article/421/0009374019?sid=101",
-   "originallink": "https://www.news1.kr/economy/trend/6403894",
-   "press": "뉴스1",
    "pub": "2026-12-31 09:01",
    "q": "구직급여",
    "rel": false
@@ -6279,21 +6379,11 @@
    "rel": false
   },
   {
-   "title": "[새해 달라지는 것] 자영업자·프리랜서도 육아수당…고용보험 개편",
-   "desc": "육아휴직급여 사각지대에 있던 1인 자영업자와 특수고용노동자·프리랜서 등에게 육아수당 150만원을... 저소득 구직 청년에게 주는 구직촉진수당은 월 60만원에서 65만원으로 오른다. ▲ 청년 AI 첫 일자리 경력 지원...",
-   "link": "https://n.news.naver.com/mnews/article/001/0016529404?sid=102",
-   "originallink": "https://www.yna.co.kr/view/AKR20261230126500530?input=1195m",
-   "press": "연합뉴스",
-   "pub": "2026-12-31 10:00",
-   "q": "구직급여",
-   "rel": false
-  },
-  {
-   "title": "'월 80만원' 벌면 고용보험 가입…연차 5일까지 '반차'로[새해 달라지는...",
-   "desc": "내년 6월부터는 그동안 육아휴직급여를 받지 못했던 1인 자영업자와 특수형태근로종사자(특고), 프리랜서... 취업 경험이 없는 청년도 맞춤형 취업지원서비스를 받을 수 있으며 저소득 청년의 구직촉진수당은 월...",
-   "link": "https://n.news.naver.com/mnews/article/003/0014416679?sid=102",
-   "originallink": "https://www.newsis.com/view/NISX20261231_0003930639",
-   "press": "뉴시스",
+   "title": "‘반차’ 법적 보장, 고용보험 가입 기준 ‘소득’으로[2027 달라지는 것...",
+   "desc": "새해 ‘첫 취업 도전’ 청년도 구직촉진수당…비수도권 취업하면 최대 1800만원 지원 청년고용 한파가... 최저임금 인상에 따라 새해 출산전후휴가 급여 상한액이 30일 기준 220만원에서 225만원으로 오른다. 배우자...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492390?sid=102",
+   "originallink": "https://www.khan.co.kr/article/202612311000031",
+   "press": "경향신문",
    "pub": "2026-12-31 10:00",
    "q": "구직급여, 건설업 고용보험",
    "rel": false
@@ -6309,13 +6399,23 @@
    "rel": false
   },
   {
-   "title": "‘반차’ 법적 보장, 고용보험 가입 기준 ‘소득’으로[2027 달라지는 것...",
-   "desc": "새해 ‘첫 취업 도전’ 청년도 구직촉진수당…비수도권 취업하면 최대 1800만원 지원 청년고용 한파가... 최저임금 인상에 따라 새해 출산전후휴가 급여 상한액이 30일 기준 220만원에서 225만원으로 오른다. 배우자...",
-   "link": "https://n.news.naver.com/mnews/article/032/0003492390?sid=102",
-   "originallink": "https://www.khan.co.kr/article/202612311000031",
-   "press": "경향신문",
+   "title": "'월 80만원' 벌면 고용보험 가입…연차 5일까지 '반차'로[새해 달라지는...",
+   "desc": "내년 6월부터는 그동안 육아휴직급여를 받지 못했던 1인 자영업자와 특수형태근로종사자(특고), 프리랜서... 취업 경험이 없는 청년도 맞춤형 취업지원서비스를 받을 수 있으며 저소득 청년의 구직촉진수당은 월...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014416679?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261231_0003930639",
+   "press": "뉴시스",
    "pub": "2026-12-31 10:00",
    "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[새해 달라지는 것] 자영업자·프리랜서도 육아수당…고용보험 개편",
+   "desc": "육아휴직급여 사각지대에 있던 1인 자영업자와 특수고용노동자·프리랜서 등에게 육아수당 150만원을... 저소득 구직 청년에게 주는 구직촉진수당은 월 60만원에서 65만원으로 오른다. ▲ 청년 AI 첫 일자리 경력 지원...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016529404?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261230126500530?input=1195m",
+   "press": "연합뉴스",
+   "pub": "2026-12-31 10:00",
+   "q": "구직급여",
    "rel": false
   },
   {
@@ -6339,17 +6439,7 @@
    "rel": false
   },
   {
-   "title": "새해 달라지는 것...첫째 낳으면 1000만원. 저소득 노인 기초연금은 월...",
-   "desc": "이에 따라 생계급여 월 최대 금액은 4인 가구 221만7563원으로 작년보다 13 만9247원 늘어난다. ▲유아... ▲구직촉진수당=월 60만원에서 65만원으로 인상된다. ▲청년 문화관람료=1인당 연 15만원(비수도권은 20만원)을...",
-   "link": "https://n.news.naver.com/mnews/article/023/0004018544?sid=101",
-   "originallink": "https://www.chosun.com/economy/economy_general/2026/12/31/IAPRMN2VZBCODF46MQBMJXNL74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-   "press": "조선일보",
-   "pub": "2026-12-31 10:02",
-   "q": "구직급여, 건설업 고용보험",
-   "rel": false
-  },
-  {
-   "title": "내년 최저임금 1만700원, 첫째 낳으면 1000만원·저소득 노인 기초연금 ...",
+   "title": "최저임금 1만700원 … 첫째 낳으면 1000만원·저소득 노인 기초연금 38만...",
    "desc": "생계급여 최대액은 13만9247원 늘어난 221만7563원이 된다. 혼인신고를 한 부부에게는 100만원을 지급한다.... 구직촉진수당은 월 65만원, 청년문화패스는 연 15만~20만원으로 오른다. ◇ 전자주총 의무화 … 자사주...",
    "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150057.html",
    "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150057.html",
@@ -6359,8 +6449,18 @@
    "rel": false
   },
   {
+   "title": "새해 달라지는 것들... 첫째 낳으면 1000만원, 기초연금 월 38만원",
+   "desc": "이에 따라 생계급여 월 최대 금액은 4인 가구 221만7563원으로 작년보다 13만9247원 늘어난다. ▲생애 첫... ▲구직촉진수당=월 60만원에서 65만원으로 인상된다. ▲청년 문화관람료=1인당 연 15만원(비수도권은 20만원)을...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004018544?sid=101",
+   "originallink": "https://www.chosun.com/economy/economy_general/2026/12/31/IAPRMN2VZBCODF46MQBMJXNL74/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "press": "조선일보",
+   "pub": "2026-12-31 10:02",
+   "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
    "title": "지방 취업 청년 최대 1800만원…반차도 법으로 보장",
-   "desc": "편의점에서 월 40만원, 식당에서 월 60만원을 버는 아르바이트생도 가입할 수 있어 구직급여를 받을 수 있게 된다. 6월 10일부터는 연차휴가 중 연 5일까지 반차로 쓸 수 있다. 연차를 청구하거나 썼다는 이유로 해고...",
+   "desc": "편의점에서 월 40만원, 식당에서 월 60만원을 버는 아르바이트생도 가입할 수 있어 구직급여를 받을 수 있게 된다. 6월 10일부터는 연차휴가 중 연 5일까지 반차로 쓸 수 있다. 지금은 연차를 하루 단위로 쓰는 것이...",
    "link": "https://n.news.naver.com/mnews/article/018/0006433227?sid=102",
    "originallink": "https://www.edaily.co.kr/News/Read?newsId=02302566645684096&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
    "press": "이데일리",
@@ -6399,13 +6499,453 @@
    "rel": false
   },
   {
-   "title": "출산하면 최대 2천만원·결혼하면 100만원…18세 첫 국민연금 국가 부담",
+   "title": "[2027년 이렇게 달라진다] 출산 최대 2천만원·결혼 100만원…18세 첫 국...",
    "desc": "7월부터 제조 분야 AI 교육에 참여하는 구직자에게 월 100만원을 지원하고 중소기업 인턴 근무 기회를... 주거 분야에서는 1월부터 총급여 8000만원 이하 무주택자의 월세 세액공제 대상 금액 한도를 연 1400만원으로...",
    "link": "http://www.4th.kr/news/articleView.html?idxno=2125303",
    "originallink": "http://www.4th.kr/news/articleView.html?idxno=2125303",
    "press": "4th.kr",
    "pub": "2026-12-31 10:54",
    "q": "구직급여, 제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "미취업 청년 맞춤형 지원…‘월 80만원’ 벌면 알바도 고용보험",
+   "desc": "고용노동부는 이러한 변경으로 실업 때 구직급여를 지급받을 수 있는 안전망이 강화되고 고용보험 사각지대를 해소할 수 있을 것으로 기대한다. 다단계 도급 구조가 만연한 건설·조선업에서 하청노동자의 임금 체불을...",
+   "link": "https://n.news.naver.com/mnews/article/028/0002839355?sid=102",
+   "originallink": "https://www.hani.co.kr/arti/society/labor/1294475.html",
+   "press": "한겨레",
+   "pub": "2026-12-31 11:04",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[새해 달라지는 제도] K-브랜드 정부인증제 시행하고 자영업자·프리랜...",
+   "desc": "◆ 고용·노동 분야 내년 6월부터 고용보험 육아휴직급여 사각지대에 있던 1인 자영업자와 특수고용노동자... 저소득 구직 청년에게 주는 구직촉진수당은 월 60만원에서 65만원으로 오른다. 정규직 전환 지원 대상...",
+   "link": "https://www.livebiz.today/news/articleView.html?idxno=208270",
+   "originallink": "https://www.livebiz.today/news/articleView.html?idxno=208270",
+   "press": "livebiz.today",
+   "pub": "2026-12-31 11:10",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "\"월급보다 밥이 좋다?\"⋯직장인 꼽은 회사 장점 3년째 '식대' 1위",
+   "desc": "복지(10.9%)와 급여·월급(10.4%), 워라밸(9.9%)이 뒤를 이었다. 연봉 관련 불만 언급 비중은 2024년 9.4%에서 올해 7.6%로 감소했다. 반면 체계·시스템은 단점 키워드 4위에서 3위로, 성장은 14위에서 11위로 상승했다. 구직...",
+   "link": "https://n.news.naver.com/mnews/article/031/0001088546?sid=101",
+   "originallink": "http://www.inews24.com/view/9993943",
+   "press": "아이뉴스24",
+   "pub": "2026-12-31 11:20",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "잡플래닛, 기업리뷰 1000만 건 돌파… 연말 결산 리포트 발행",
+   "desc": "9%)와 급여·월급(10.4%)을 앞섰다. 워라밸(일과 삶의 균형)을 장점으로 언급한 비율은 2024년 9.2%에서 올해... 조명하고, 구직자가 자신에게 맞는 기업과 커리어를 선택할 수 있도록 신뢰도 높은 정보를 제공해 나갈...",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900200",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900200",
+   "press": "hansbiz.co.kr",
+   "pub": "2026-12-31 11:26",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내년부터 월 80만원만 벌어도 고용보험…6월엔 '반차' 법제화",
+   "desc": "가입 기간과 이직 사유 등 요건을 갖추면 단시간 노동자도 실직했을 때 구직급여를 받는다. 이른바 '반차' 제도도 법제화된다. 6월 10일부터는 노동자가 1년에 5일까지 반일 단위로 연차를 청구하면 사용자가 이를...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009374479?sid=101",
+   "originallink": "https://www.news1.kr/economy/trend/6404253",
+   "press": "뉴스1",
+   "pub": "2026-12-31 11:33",
+   "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "월 80만원 이상 벌면 ‘N잡러’도 고용보험 가입 [2027 새해 달라지는 것...",
+   "desc": "출산 전후 휴가 급여 상한액은 30일 기준 225만원으로 오른다. ▶지방 취업 청년 장려금 최대 2.5배로... 저소득 청년에게 지급하는 구직촉진수당은 월 60만원에서 65만원으로 오른다. 정부의 인공지능(AI) 교육·훈련을...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002743914?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10985244?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2026-12-31 11:34",
+   "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "지방 취업 최대 1800만원·월세공제 238만원…2027년 달라지는 혜택",
+   "desc": "저소득 청년의 구직촉진수당은 월 60만원에서 65만원으로 인상된다. 지방 중소기업 취업 청년의 소득세... ◆ 주거·양육·교통｜월세 세액공제 확대…생활비 부담 완화 총급여 8000만원 이하 무주택 근로자의...",
+   "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200943",
+   "originallink": "https://www.mstoday.co.kr/news/articleView.html?idxno=200943",
+   "press": "mstoday.co.kr",
+   "pub": "2026-12-31 11:34",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "알바천국, 영화 '고딩형사' 예매권 100명 증정 이벤트",
+   "desc": "| 서울=한스경제 김종효 기자 | 구인·구직 아르바이트 전문 포털 알바천국(대표 우태경)이 내년 1월 13일... 실제 급여의 2배를 알바 응원금으로 지급해 총 3배의 알바비를 벌 수 있도록 한 프로모션이다.",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900224",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=900224",
+   "press": "hansbiz.co.kr",
+   "pub": "2026-12-31 11:34",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "'정미년' 1인 가구 정책 확대…'혼삶' 지원망 두터워진다",
+   "desc": "총급여 8000만원 이하 등 공제 요건을 충족하는 청년 근로자에게는 2029년까지 17%의 공제율이 적용된다.... 특히 취업 경험 여부에 따른 진입 문턱을 낮추고 지원 요건을 충족하는 저소득 청년에게 지급하는 구직촉진...",
+   "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52487",
+   "originallink": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52487",
+   "press": "1conomynews.co.kr",
+   "pub": "2026-12-31 11:50",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "2027년 노동법 이렇게 바뀐다…‘소득 기준’ 고용보험부터 ‘위험성평...",
+   "desc": "최저임금은 시간당 1만700원으로 오르고, 고용보험 적용 기준은 근로시간에서 소득으로 바뀐다. 상시 50인... 이는 상시 50인 이상(건설업은 공사금액 50억 원 이상) 사업장에 적용된다. 50인 미만(건설업은 공사금액 50억...",
+   "link": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=123&in_cate2=0&gopage=1&bi_pidx=39796",
+   "originallink": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=123&in_cate2=0&gopage=1&bi_pidx=39796",
+   "press": "worklaw.co.kr",
+   "pub": "2026-12-31 12:02",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "AI가 목표 직업까지 경력경로 설계",
+   "desc": "AI 자기소개서 작성 지원은 구직자의 자기소개서 초안을 작성하고 보완사항을 추천한다. 스마트 채용관리는 기업이 구인공고 등록과 채용 진행상황, 지원자 분석을 돕는다. AI 민원상담은 고용센터 직원에게 실업급여 등...",
+   "link": "https://www.naeil.com/news/read/614249?ref=naver",
+   "originallink": "https://www.naeil.com/news/read/614249?ref=naver",
+   "press": "naeil.com",
+   "pub": "2026-12-31 13:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "AI 역량 찾는 채용공고, 디자인 직무가 개발 직무 앞질렀다",
+   "desc": "복지(10.9%)와 급여(10.4%)가 뒤를 이었고, 일과 삶의 균형은 2024년 6위에서 올해 4위로 올랐다. 반면 자유로운... 구직자의 관심은 화장품과 반도체 기업에 몰렸다. 올해 잡플래닛에서 가장 많이 검색된 기업 10곳 가운데...",
+   "link": "https://platum.kr/archives/302643",
+   "originallink": "https://platum.kr/archives/302643",
+   "press": "platum.kr",
+   "pub": "2026-12-31 13:10",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "새해 내 생활을 바꿀 정책 350건…일자리부터 결혼·육아·노후까지",
+   "desc": "총급여 8000만 원 이하 무주택자의 세액공제 대상 연간 월세액 한도는 1000만 원에서 1400만 원으로 늘어나고... 부산시청에서 열린 2025 부산청년 글로벌 취업박람회에서 청년 구직자들이 채용 기업안내판을 살펴보고...",
+   "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056&call_from=naver_news",
+   "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148979056&call_from=naver_news",
+   "press": "korea.kr",
+   "pub": "2026-12-31 13:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "새해부터는①…첫차 출근 교통비 50% 환급·청년패스 34세까지",
+   "desc": "장기간 직업훈련에 성실히 참여하는 구직자에게는 월 50만~150만 크레딧의 훈련참여수당도 추가 지원할... 총급여 8000만원 이하 무주택자에게 적용하는 월세세액공제의 공제 한도는 연 1000만원에서 1400만원으로...",
+   "link": "https://www.newstree.kr/article/view/ntr202612310008",
+   "originallink": "https://www.newstree.kr/article/view/ntr202612310008",
+   "press": "newstree.kr",
+   "pub": "2026-12-31 13:56",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "2027년 이렇게 달라집니다…정책 변경 350건 담은 책자 발간",
+   "desc": "구직 중인 저소득 청년에게는 생계 부담 없이 구직에 집중할 수 있도록 구직촉진수당도 지원된다. 기존과... 부모급여와 첫만남 이용권은 아이맞이지원금으로 확대 개편된다. 출생 순위와 거주지역에 따라 차등 지원해...",
+   "link": "https://n.news.naver.com/mnews/article/088/0001048866?sid=101",
+   "originallink": "https://www.imaeil.com/page/view/2026123110132194224",
+   "press": "imaeil.com",
+   "pub": "2026-12-31 14:25",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "새해 혼인신고하면 100만원 지원…월세 세액공제 한도 1400만원으로",
+   "desc": "7월부터는 제조 분야 AI 관련 구직자에게 월 100만원의 교육 지원금을 제공하고 중소기업 인턴십과... 주거비 부담 완화를 위해 총급여 8000만원 이하 무주택자에게 적용되는 월세 세액공제 대상 월세액 한도는 연...",
+   "link": "https://www.thepowernews.co.kr/view.php?ud=202612311422505621de3f0aa1be_7",
+   "originallink": "https://www.thepowernews.co.kr/view.php?ud=202612311422505621de3f0aa1be_7",
+   "press": "thepowernews.co.kr",
+   "pub": "2026-12-31 14:26",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[2027 중국전망] 칭화대 석학 리다오쿠이 '中 내년경제 반등, 금리지준율...",
+   "desc": "섬유와 신발 등 노동집약형 제조업과 서비스업에 대해서는 감세 혜택을 제공하고 신규 고용 기업의 사회보험료를 재정으로 지원하는 방안도 제안했다. 인간 간의 접촉이 중요한 서비스업이 향후 노동력 이동의 주요...",
+   "link": "https://www.newspim.com/news/view/20261231000655",
+   "originallink": "https://www.newspim.com/news/view/20261231000655",
+   "press": "뉴스핌",
+   "pub": "2026-12-31 14:45",
+   "q": "제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[새해달라지는것] 혼인·출산·청년 지원 늘고 반차 법제화",
+   "desc": "급여는 현금과 지역사랑상품권으로 절반씩 지급된다. 1~6월 출생아는 7월에 차액을 소급해 받는다. 같은... 1월부터 취업 경험이 없는 저소득 미취업 청년에게 최대 6개월간 월 65만원의 구직촉진수당을 지급하는 청년...",
+   "link": "https://www.newscj.com/news/articleView.html?idxno=3462310",
+   "originallink": "https://www.newscj.com/news/articleView.html?idxno=3462310",
+   "press": "천지일보",
+   "pub": "2026-12-31 15:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "AI가 목표 직업까지 가는 길 알려줘…고용24 '잡케어+' 개시",
+   "desc": "지난해 고용24 이용자 2319명을 대상으로 실시한 설문조사에서도 구직자의 39.3%는 직업·진로 선택과... 고용센터 직원은 'AI 민원상담' 서비스를 통해 실업급여 등 고용정책 관련 질문에 대한 답변과 근거 법령, 업무...",
+   "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148979116&call_from=naver_news",
+   "originallink": "https://www.korea.kr/news/policyNewsView.do?newsId=148979116&call_from=naver_news",
+   "press": "korea.kr",
+   "pub": "2026-12-31 15:14",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "직장인이 꼽은 좋은 회사 조건 1위는 '밥'…기업은 AI 인재 찾는다",
+   "desc": "점심 제공과 식대 지원, 구내식당 등 식사 관련 표현이 복지(10.9%)와 급여·월급(10.4%)을 제치고 3년 연속... 구직자들의 관심은 K뷰티와 반도체 기업에 집중됐다. 올해 잡플래닛 기업 검색어 상위 10개 기업 가운데 뷰티...",
+   "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=323044",
+   "originallink": "https://www.wolyo.co.kr/news/articleView.html?idxno=323044",
+   "press": "wolyo.co.kr",
+   "pub": "2026-12-31 15:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "잡플래닛 \"누적 리뷰 1,083만 건 돌파\"…직장인 최고 복지는 '식사·식대...",
+   "desc": "9%)와 급여·월급(10.4%)을 앞섰다. 워라밸 언급률도 2024년 9.2%에서 올해 9.9%로 오르며 6위에서 4위로... 잡플래닛 관계자는 \"1000만 건을 넘어선 기업 리뷰 데이터를 바탕으로 변화하는 일터의 모습을 조명하고, 구직자...",
+   "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118320",
+   "originallink": "https://www.thedailypost.kr/news/articleView.html?idxno=118320",
+   "press": "thedailypost.kr",
+   "pub": "2026-12-31 15:46",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "잡플래닛, 기업리뷰 1000만건 분석…직장인 '식대'·기업 'AI 역량' 주목",
+   "desc": "복지(10.9%)와 급여·월급(10.4%)이 뒤를 이었다. 워라밸(일과 삶의 균형)의 긍정적 언급 비율은 2024년 9.2%에서... 구직자들의 관심은 K-뷰티와 반도체 기업에 집중됐다. 올해 기업 검색어 상위 10곳 중 뷰티기업이 4곳...",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101260",
+   "originallink": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101260",
+   "press": "shinailbo.co.kr",
+   "pub": "2026-12-31 15:58",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "새해 달라지는 정책 350건…청년 일자리부터 노후까지",
+   "desc": "총급여 8000만원 이하 무주택자의 세액공제 대상 연간 월세액 한도는 1000만원에서 1400만원으로 늘어나고... 지난 7일 부산 남구청 대강당에서 열린 '2027 노인일자리 박람회'에서 구직을 희망하는 어르신들이 신청서...",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7201550",
+   "originallink": "https://weekly.hankooki.com/news/articleView.html?idxno=7201550",
+   "press": "weekly.hankooki.com",
+   "pub": "2026-12-31 16:22",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[이슈] 직장인이 꼽은 회사 장점 3년 연속 '식사·식대' 1위...잡플래닛...",
+   "desc": "9%)와 급여·월급(10.4%)을 앞섰다. 워라밸(일과 삶의 균형)에 대한 관심도 높아졌다. 장점에서 워라밸을... ◆ 구직자 'K-뷰티·반도체' 주목… 기업은 AI 역량 요구 올해 잡플래닛 기업 검색어 톱 10에는 뷰티 기업...",
+   "link": "http://www.paxetv.com/news/articleView.html?idxno=290709",
+   "originallink": "http://www.paxetv.com/news/articleView.html?idxno=290709",
+   "press": "paxetv.com",
+   "pub": "2026-12-31 16:36",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "50대 초보인데 “5개월 하고 3074만원 벌어”…SK하닉 건설현장 월급 공...",
+   "desc": "SK하이닉스 용인 공사 현장에 뛰어든 한 50대 남성은 5개월간 3000만원이 넘는 급여를 받았다고 밝혀 화제다. 초보도 일당 15만~18만원…숙련공은 30만원까지 31일 알바몬과 키워크, 당근알바 등 구인구직 플랫폼에...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004698492?sid=102",
+   "originallink": "https://www.sedaily.com/article/20133202?ref=naver",
+   "press": "서울경제",
+   "pub": "2026-12-31 16:52",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "월급부터 노후까지…2027년, 내 삶은 어떻게 달라질까",
+   "desc": "고용보험의 실업급여 보험료율도 1.8%에서 2%로 인상된다. 건강보험료율은 7.19%로 동결됐다. ▲'직장인들3... 일정 요건을 충족한 저소득 구직 청년에게는 월 65만원씩 최대 6개월간 구직촉진수당을 지급한다. 지방 중소...",
+   "link": "https://www.goodnews1.com/news/articleView.html?idxno=468168",
+   "originallink": "https://www.goodnews1.com/news/articleView.html?idxno=468168",
+   "press": "goodnews1.com",
+   "pub": "2026-12-31 17:44",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "익산시, 청년·신중년 신규 채용기업에 1인당 최대 840만원",
+   "desc": "이상의 급여를 지급해야 한다. 채용 대상은 익산시에 주민등록을 둔 미취업자로, 청년은 18~39세, 신중년은... 지역경제 활성화의 중요한 기반\"이라며 \"기업과 구직자의 수요를 반영한 일자리 정책을 추진하겠다\"고 말했다.",
+   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519799",
+   "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=519799",
+   "press": "pinpointnews.co.kr",
+   "pub": "2026-12-31 18:02",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[2027년 바뀌는 정책] ②일자리부터 육아까지...생활 지원 확대",
+   "desc": "제조 분야 AI 관련 직종에 취업하려는 구직자에게 월 100만원의 교육 지원금을 지급하고, 중소기업 취업과... 7월 1일부터 부모급여와 첫만남이용권을 확대·개편한 '아이맞이지원금'이 도입된다. 출생 순위와 거주...",
+   "link": "http://www.00news.co.kr/news/articleView.html?idxno=109207",
+   "originallink": "http://www.00news.co.kr/news/articleView.html?idxno=109207",
+   "press": "00news.co.kr",
+   "pub": "2026-12-31 18:30",
+   "q": "구직급여, 제조업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "최저임금 1만700원으로…지역 국립대 신입생 등록금 무료(의약학계열 제...",
+   "desc": "그간 고용보험 육아휴직급여에서 배제됐던 1인 자영업자와 특수고용노동자·프리랜서 등에게 6월부터... 자산총액 2조 원 이상인 상장회사는 전자주주총회를 의무적으로 열어야 한다. ▶소상공인·전통시장·R&D...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000165458?sid=101",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20270101.22010010327",
+   "press": "kookje.co.kr",
+   "pub": "2026-12-31 18:40",
+   "q": "전자·통신 고용보험",
+   "rel": false
+  },
+  {
+   "title": "직장인이 꼽은 회사 장점 1위는 3년 연속 '식사·식대'",
+   "desc": "복지(10.9%)와 급여·월급(10.4%)이 뒤를 이었다. 워라밸을 장점으로 언급한 비율은 2024년 9.2%에서 올해 9.9... 있다\"며 \"구직자가 자신에게 맞는 기업과 커리어를 선택할 수 있도록 신뢰도 높은 정보를 제공해 나갈 것...",
+   "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726826",
+   "originallink": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726826",
+   "press": "digitaltoday.co.kr",
+   "pub": "2026-12-31 19:14",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "워라밸도 월급도 아니었다…직장인 사로잡은 '최고의 복지'",
+   "desc": "복지(10.9%)와 급여·월급(10.4%)은 식사·식대에 이어 각각 2위와 3위에 올랐다. 식사·식대는 3년째 장점... 구직자들 관심은 K뷰티와 반도체 기업에 집중됐다. 올해 잡플래닛에서 가장 많이 검색된 기업 10곳 가운데 7곳이...",
+   "link": "https://n.news.naver.com/mnews/article/015/0005372033?sid=105",
+   "originallink": "https://www.hankyung.com/article/2026123142657",
+   "press": "한국경제",
+   "pub": "2026-12-31 19:52",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "[신년사] 김영훈 노동부 장관 \"AI 전환 시대, 일자리 기회로 만들 것\"",
+   "desc": "실행하겠다\"며 \"구직자에게는 임금과 근무여건 정보를 충분히 알리고, 기업에는 인사·노무관리 개선과... 임금구분지급제 현장 안착과 퇴직급여 사외적립 의무화로 체불의 구조적 원인도 바로잡겠다\"고 말했다. 그러면서...",
+   "link": "https://www.newspim.com/news/view/20261231000650",
+   "originallink": "https://www.newspim.com/news/view/20261231000650",
+   "press": "뉴스핌",
+   "pub": "2027-01-01 00:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "김영훈 “정년 연장은 더 이상 미룰 수 없는 과제” [신년사]",
+   "desc": "구직자에게는 임금과 근무 여건을 알리고 기업에는 인사·노무관리 개선과 안전한 일터 조성을 지원한다. 김... 임금체불을 줄이기 위해 임금구분지급제를 현장에 안착시키고 퇴직급여 사외적립 의무화도 추진한다. 김...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002744108?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10985565?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2027-01-01 00:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "2027년 제주 정책.제도 이렇게 달라진다",
+   "desc": "▲월세 세액공제 및 지원 확대 총급여 8000만원 이하 무주택 근로자 등에게 적용되는 월세 세액공제 대상... 국민취업지원제도와 청년첫취업지원제도 Ⅰ유형의 구직촉진수당은 월 60만원에서 65만원으로 인상돼 최대...",
+   "link": "https://www.samdailbo.com/news/articleView.html?idxno=300540",
+   "originallink": "https://www.samdailbo.com/news/articleView.html?idxno=300540",
+   "press": "samdailbo.com",
+   "pub": "2027-01-01 00:06",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "청년 年 최대 1400만원 월세 세액공제… 우리아이자립펀드 출시",
+   "desc": "《올해부터 총급여 8000만 원 이하인 청년들은 월세 세액공제 혜택을 연 400만 원 추가로 받을 수 있다.... 구직 중인 저소득 청년에게 지원되는 구직촉진수당은 월 60만 원에서 월 65만 원으로 오른다. 고용24 홈페이지나...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003773885?sid=101",
+   "originallink": "https://www.donga.com/news/Economy/article/all/20261231/135300082/2",
+   "press": "동아일보",
+   "pub": "2027-01-01 00:31",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "내 삶과 기업 현장 바꾸는 2027년…주거·세금 지원 늘고 전기요금 차등",
+   "desc": "구직자의 디지털 역량을 높이기 위한 국민내일배움카드 디지털 기초훈련 대상도 6만7000명에서 10만명으로... 생계급여 선정 기준은 기준 중위소득의 32%로, 1인가구는 월 87만5533원, 4인가구는 월 221만7563원이다. 장애인...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261231026387856",
+   "originallink": "https://www.ekn.kr/web/view.php?key=20261231026387856",
+   "press": "ekn.kr",
+   "pub": "2027-01-01 06:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "오늘부터 최저임금 1만700원…바뀌는 직장 풍경",
+   "desc": "2027년 최저임금 인상에 따라 구직급여 하한액은 하루 6만8480원으로 오른다. 1일 8시간 근무자를 기준으로 최저임금의 80%를 적용한 금액이다. 30일 기준으로는 205만4400원이다. 상한액은 하한액의 103%에 연동하는...",
+   "link": "https://n.news.naver.com/mnews/article/015/0005372117?sid=102",
+   "originallink": "https://www.hankyung.com/article/202612313432i",
+   "press": "한국경제",
+   "pub": "2027-01-01 06:01",
+   "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "퇴직 후, 일하기 위해 내 돈을 써야 했다[어쩔 수 없이, 자영업]",
+   "desc": "인터넷 구직 사이트에서 영업직을 알아봤지만 나이에 맞는 자리는 드물었다. 체력을 많이 쓰는 일은 나이... 김씨는 “이 나이에 받을 수 있는 급여로는 괜찮다고 생각한다”고 말했다. 김씨는 자영업을 하던 때와...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003492601?sid=101",
+   "originallink": "https://www.khan.co.kr/article/202701010700001",
+   "press": "경향신문",
+   "pub": "2027-01-01 07:00",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "미국증시 나흘째 하락, 유가 7% 급등…반도체 ETF 4.86%↓",
+   "desc": "단순 배수와 달라질 수 있다. ○ 미국증시 연간 상승률 둔화…서학개미 보관금액도 최고치 대비 17.8... 새해 첫 주에는 미국 구인·이직보고서(JOLTS)와 12월 고용보고서 발표가 예정돼 있다. 고용시장 변화와...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16315743",
+   "press": "topstarnews.net",
+   "pub": "2027-01-01 07:44",
+   "q": "구인배수",
+   "rel": false
+  },
+  {
+   "title": "올해부터···산재 1명 사망도 공표",
+   "desc": "고용노동부는 지난달 29일 국무회의에서 이런 내용을 담은 '고용보험법 시행령·고용보험 및... 건설업은 '건설산업기본법'에 따라 전자대금지급시스템을 의무 사용하는 공사가 대상이다. 민간공사는 2026년 시공능력평가...",
+   "link": "https://www.koscaj.com/news/articleView.html?idxno=328310",
+   "originallink": "https://www.koscaj.com/news/articleView.html?idxno=328310",
+   "press": "대한전문건설신문",
+   "pub": "2027-01-01 08:00",
+   "q": "건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "[2027 달라지는 노동] 자영업자·특고·프리랜서에 육아수당 150만원",
+   "desc": "실제 소득에 맞춰 보험료가 매겨지는 만큼, 소득 변동이 큰 노동자의 부담과 실직 시 급여 산정이 더... 청년의 구직촉진수당은 월 60만 원에서 65만 원으로 오른다. AI 확산으로 신입 채용이 줄어드는 데 대응한 '청년 AI...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=101286",
+   "originallink": "https://www.eroun.net/news/articleView.html?idxno=101286",
+   "press": "eroun.net",
+   "pub": "2027-01-01 09:00",
+   "q": "구직급여, 건설업 고용보험",
+   "rel": false
+  },
+  {
+   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
+   "desc": "구직급여 하루 최대 7만원 수령 가능…보험료 부담도 늘어나 흔히 실업급여라고 불리는 구직급여도 올해부터 지급 기준이 달라진다. 실직한 노동자의 생활 안정과 재취업을 지원하는 구직급여는 원칙적으로 퇴직...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261231_0003931357",
+   "press": "뉴시스",
+   "pub": "2027-01-01 09:01",
+   "q": "구직급여",
+   "rel": false
+  },
+  {
+   "title": "공공기관 174곳 지방이전…맞벌이 부부의 다른 한쪽 직장은 어쩌나",
+   "desc": "민간기업에 근무하는 배우자에게는 구직 상담과 직업훈련을 지원하고, 불가피하게 퇴직한 배우자는 실업급여 지급 대상에 포함할 방침이다. 배우자의 지방 전근으로 기존 직장을 그만둔 사람에 대한 실업급여 지급은...",
+   "link": "https://n.news.naver.com/mnews/article/033/0000054497?sid=102",
+   "originallink": "https://weekly.khan.co.kr/article/202701010905001",
+   "press": "경향신문",
+   "pub": "2027-01-01 09:05",
+   "q": "구직급여, 제조업 고용보험, 30대 고용보험",
+   "rel": false
+  },
+  {
+   "title": "첫째 맞이 1천만원, 청년저축 5년뒤 2배..강원 새해 정책 개선 54개",
+   "desc": "강원일자리정보망에는 AI 기반 채용공고 분석서비스를 도입해 구직자가 채용공고 요약, 필수·우대조건 등을 한눈에 확인할 수 있도록 한다. 복지 분야에선 2027년 1월 1일 출생아부터 기존 아동수당·부모급여...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002744184?sid=102",
+   "originallink": "https://biz.heraldcorp.com/article/10985918?ref=naver",
+   "press": "헤럴드경제",
+   "pub": "2027-01-01 10:26",
+   "q": "구직급여",
    "rel": false
   }
  ]

@@ -18051,26 +18051,6 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-    "url": "https://view.asiae.co.kr/article/2026122808272079092",
-    "press": "아시아경제",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "중기부 소상공인 지원예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "강화",
-     "경영안전망",
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
     "title": "소상공인 건강검진 받으면 최대 10만 원 지원…청년창업 안심보험 신설",
     "url": "https://www.news1.kr/industry/sb-founded/6399739",
     "press": "뉴스1",
@@ -18094,20 +18074,23 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
-    "url": "https://www.sedaily.com/article/20131563?ref=naver",
-    "press": "서울경제",
-    "pub": "2026-12-28 12:01",
+    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+    "url": "https://view.asiae.co.kr/article/2026122808272079092",
+    "press": "아시아경제",
+    "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 지원 예산 기사",
+    "why": "중기부 소상공인 지원예산 기사",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
+     "강화",
+     "경영안전망",
      "소상공인",
-     "정책자금"
+     "정책자금",
+     "투입"
     ]
    },
    {
@@ -18164,6 +18147,23 @@
      "건강검진",
      "소상공인",
      "최대"
+    ]
+   },
+   {
+    "title": "내년 소상공인 지원 8.6조원…정책자금 4.5조 풀린다",
+    "url": "https://www.sedaily.com/article/20131563?ref=naver",
+    "press": "서울경제",
+    "pub": "2026-12-28 12:01",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원 예산 기사",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "소상공인",
+     "정책자금"
     ]
    },
    {
@@ -18259,6 +18259,25 @@
      "소상공인",
      "융자",
      "정책자금"
+    ]
+   },
+   {
+    "title": "[2027년 달라지는 것들①] 국민연금 더 내고 월세 공제 더 받는다",
+    "url": "http://www.newskr.kr/news/articleView.html?idxno=109325",
+    "press": "newskr.kr",
+    "pub": "2026-12-28 16:50",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 고용보험료율 인상 등 제도 개편",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "것들",
+     "국민연금",
+     "달라",
+     "월세"
     ]
    },
    {
@@ -18831,6 +18850,26 @@
     ]
    },
    {
+    "title": "창작자 AI 구독료 지원…예술인 복지 확대[새해 달라지는 것]",
+    "url": "https://www.newsis.com/view/NISX20261230_0003930146",
+    "press": "뉴시스",
+    "pub": "2026-12-31 10:00",
+    "cites": false,
+    "judged": true,
+    "why": "예술인 복지제도 확대 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "긍정",
+    "focus": "",
+    "kw": [
+     "AI",
+     "구독료",
+     "달라",
+     "새해",
+     "창작자"
+    ]
+   },
+   {
     "title": "청년 취업시 최대 1800만원⋯건설ㆍ조선업은 600만원 추가 [새해 달라지...",
     "url": "https://www.etoday.co.kr/news/view/2666574",
     "press": "이투데이",
@@ -18850,26 +18889,6 @@
      "새해",
      "최대",
      "취업시"
-    ]
-   },
-   {
-    "title": "창작자 AI 구독료 지원…예술인 복지 확대[새해 달라지는 것]",
-    "url": "https://www.newsis.com/view/NISX20261230_0003930146",
-    "press": "뉴시스",
-    "pub": "2026-12-31 10:00",
-    "cites": false,
-    "judged": true,
-    "why": "예술인 복지제도 확대 안내",
-    "hits": [],
-    "tone": [],
-    "stance": "긍정",
-    "focus": "",
-    "kw": [
-     "AI",
-     "구독료",
-     "달라",
-     "새해",
-     "창작자"
     ]
    },
    {
@@ -18907,6 +18926,193 @@
      "산재보험료율",
      "일부",
      "조정"
+    ]
+   },
+   {
+    "title": "[새해 달라지는 것] 실거주 종부세 공제 14억·국민연금 10%·아동수당 1...",
+    "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318990",
+    "press": "straightnews.co.kr",
+    "pub": "2026-12-31 11:26",
+    "cites": false,
+    "judged": true,
+    "why": "새해 달라지는 세제·연금·고용보험 가입기준",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "국민연금",
+     "달라",
+     "새해",
+     "실거주",
+     "아동수당",
+     "종부세"
+    ]
+   },
+   {
+    "title": "농어촌 기본소득 36개 군으로 2배 확대… 4인 가구 매달 60만원",
+    "url": "https://www.kenews.co.kr/news/article.html?no=90407",
+    "press": "kenews.co.kr",
+    "pub": "2026-12-31 11:36",
+    "cites": false,
+    "judged": true,
+    "why": "농어촌 기본소득·농업인 지원 정책",
+    "hits": [
+     "산업:가구"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "기본소득",
+     "농어촌",
+     "매달"
+    ]
+   },
+   {
+    "title": "2027년 달라지는 민생제도…국민연금·고용보험·세제 개편",
+    "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78549",
+    "press": "newswhoplus.com",
+    "pub": "2026-12-31 11:40",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 사회보험·세제 개편 안내",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "개편",
+     "국민연금",
+     "달라",
+     "민생제",
+     "세제"
+    ]
+   },
+   {
+    "title": "결혼하면 100만원·지방 취업 청년에 최대 1800만원 지급",
+    "url": "https://www.viva100.com/article/20261231500357",
+    "press": "viva100.com",
+    "pub": "2026-12-31 14:14",
+    "cites": false,
+    "judged": true,
+    "why": "결혼·청년 지원금 등 새해 정책",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "최대"
+    ]
+   },
+   {
+    "title": "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일...",
+    "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78618",
+    "press": "newswhoplus.com",
+    "pub": "2027-01-01 00:00",
+    "cites": false,
+    "judged": true,
+    "why": "새해 달라지는 제도 종합 정리",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "것들",
+     "달라",
+     "세금",
+     "주거",
+     "최대",
+     "출산지원금"
+    ]
+   },
+   {
+    "title": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 '고심'",
+    "url": "http://www.yonhapnewstv.co.kr/news/MYH20270101062941s8Z",
+    "press": "yonhapnewstv.co.kr",
+    "pub": "2027-01-01 06:30",
+    "cites": true,
+    "judged": true,
+    "why": "29세 이하 가입자 51개월 연속 감소 전함",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "고심",
+     "늘린다",
+     "좁아진",
+     "취업문"
+    ]
+   },
+   {
+    "title": "[2027 신년기획] 지원은 늘고 부담도 커진다…새해 달라지는 국민의 일...",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=329532",
+    "press": "ppss.kr",
+    "pub": "2027-01-01 08:55",
+    "cites": false,
+    "judged": true,
+    "why": "새해 제도 변화 신년기획",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "달라",
+     "부담",
+     "새해",
+     "신년기획",
+     "커진"
+    ]
+   },
+   {
+    "title": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+    "url": "https://www.khan.co.kr/article/202701011100001",
+    "press": "경향신문",
+    "pub": "2027-01-01 11:00",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 생활제도 변화 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "달라",
+     "분리배출",
+     "생활",
+     "우유팩",
+     "지원금",
+     "혼인신"
+    ]
+   },
+   {
+    "title": "[신년사2027] 박승원 광명시장, 유치 불발에도 '돔시티' 꿈 이어간다",
+    "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201619",
+    "press": "weekly.hankooki.com",
+    "pub": "2027-01-01 11:02",
+    "cites": false,
+    "judged": true,
+    "why": "광명시장 신년사·시정 목표",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "광명시장",
+     "돔시티",
+     "박승원",
+     "불발",
+     "신년사",
+     "유치",
+     "이어간"
     ]
    }
   ]

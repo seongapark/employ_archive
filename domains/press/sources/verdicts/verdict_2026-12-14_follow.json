@@ -1465,5 +1465,95 @@
   "focus": "",
   "title": "내년 산재보험료율 1.47% 동결…노무제공자 일부 조정",
   "press": "srtimes.kr"
+ },
+ {
+  "n": 1,
+  "cites": false,
+  "why": "2027년 고용보험료율 인상 등 제도 개편",
+  "tone": "중립",
+  "focus": "",
+  "title": "[2027년 달라지는 것들①] 국민연금 더 내고 월세 공제 더 받는다",
+  "press": "newskr.kr"
+ },
+ {
+  "n": 2,
+  "cites": false,
+  "why": "새해 달라지는 세제·연금·고용보험 가입기준",
+  "tone": "중립",
+  "focus": "",
+  "title": "[새해 달라지는 것] 실거주 종부세 공제 14억·국민연금 10%·아동수당 1...",
+  "press": "straightnews.co.kr"
+ },
+ {
+  "n": 3,
+  "cites": false,
+  "why": "농어촌 기본소득·농업인 지원 정책",
+  "tone": "중립",
+  "focus": "",
+  "title": "농어촌 기본소득 36개 군으로 2배 확대… 4인 가구 매달 60만원",
+  "press": "kenews.co.kr"
+ },
+ {
+  "n": 4,
+  "cites": false,
+  "why": "2027년 사회보험·세제 개편 안내",
+  "tone": "중립",
+  "focus": "",
+  "title": "2027년 달라지는 민생제도…국민연금·고용보험·세제 개편",
+  "press": "newswhoplus.com"
+ },
+ {
+  "n": 5,
+  "cites": false,
+  "why": "결혼·청년 지원금 등 새해 정책",
+  "tone": "중립",
+  "focus": "",
+  "title": "결혼하면 100만원·지방 취업 청년에 최대 1800만원 지급",
+  "press": "viva100.com"
+ },
+ {
+  "n": 6,
+  "cites": false,
+  "why": "새해 달라지는 제도 종합 정리",
+  "tone": "중립",
+  "focus": "",
+  "title": "[2027년 달라지는 것들] 출산지원금 최대 2000만원, 주거·세금·금융·일...",
+  "press": "newswhoplus.com"
+ },
+ {
+  "n": 7,
+  "cites": true,
+  "why": "29세 이하 가입자 51개월 연속 감소 전함",
+  "tone": "부정",
+  "focus": "언급",
+  "title": "AI로 더 좁아진 청년 취업문…지원 늘린다지만 '고심'",
+  "press": "yonhapnewstv.co.kr"
+ },
+ {
+  "n": 8,
+  "cites": false,
+  "why": "새해 제도 변화 신년기획",
+  "tone": "중립",
+  "focus": "",
+  "title": "[2027 신년기획] 지원은 늘고 부담도 커진다…새해 달라지는 국민의 일...",
+  "press": "ppss.kr"
+ },
+ {
+  "n": 9,
+  "cites": false,
+  "why": "2027년 생활제도 변화 안내",
+  "tone": "중립",
+  "focus": "",
+  "title": "우유팩 분리배출부터 혼인신고 지원금까지…2027년 달라지는 생활 정보",
+  "press": "경향신문"
+ },
+ {
+  "n": 10,
+  "cites": false,
+  "why": "광명시장 신년사·시정 목표",
+  "tone": "중립",
+  "focus": "",
+  "title": "[신년사2027] 박승원 광명시장, 유치 불발에도 '돔시티' 꿈 이어간다",
+  "press": "weekly.hankooki.com"
  }
 ]
