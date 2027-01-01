@@ -17973,6 +17973,24 @@
     ]
    },
    {
+    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
+    "press": "m-i.kr",
+    "pub": "2026-12-28 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 정책자금 확대",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "소상공인",
+     "정책자금",
+     "투입"
+    ]
+   },
+   {
     "title": "'소상공인 살리기' 팔 걷는다…내년 총 8.5조 투입",
     "url": "https://www.newsis.com/view/NISX20261228_0003925132",
     "press": "뉴시스",
@@ -18033,18 +18051,20 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
-    "press": "m-i.kr",
+    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
+    "url": "https://view.asiae.co.kr/article/2026122808272079092",
+    "press": "아시아경제",
     "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 정책자금 확대",
+    "why": "중기부 소상공인 지원예산 기사",
     "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
+     "강화",
+     "경영안전망",
      "소상공인",
      "정책자금",
      "투입"
@@ -18071,26 +18091,6 @@
      "안심보험",
      "청년창업",
      "최대"
-    ]
-   },
-   {
-    "title": "내년 소상공인 지원에 8조5871억원 투입…경영안전망 강화·정책자금 확...",
-    "url": "https://view.asiae.co.kr/article/2026122808272079092",
-    "press": "아시아경제",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "중기부 소상공인 지원예산 기사",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "강화",
-     "경영안전망",
-     "소상공인",
-     "정책자금",
-     "투입"
     ]
    },
    {
@@ -19113,6 +19113,65 @@
      "신년사",
      "유치",
      "이어간"
+    ]
+   },
+   {
+    "title": "2027년, 모르면 놓치는 생활 속 혜택들 (上)",
+    "url": "https://www.the-pr.co.kr/news/articleView.html?idxno=63957",
+    "press": "the-pr.co.kr",
+    "pub": "2027-01-01 13:00",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 보험료율 등 생활혜택 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "놓치",
+     "생활",
+     "혜택들"
+    ]
+   },
+   {
+    "title": "국민연금 10%·고용보험 2%·교통공제 폐지 vs 월세 1400만원…2027년 '내...",
+    "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592496020251",
+    "press": "megaeconomy.co.kr",
+    "pub": "2027-01-01 15:06",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 4대보험료 인상 부담 계산",
+    "hits": [
+     "지표:고용보험"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "vs",
+     "교통공제",
+     "국민연금",
+     "월세"
+    ]
+   },
+   {
+    "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
+    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089642",
+    "press": "newsclaim.co.kr",
+    "pub": "2027-01-01 18:40",
+    "cites": false,
+    "judged": true,
+    "why": "물가·국민연금 인상 등 비용 상승",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "국민연금",
+     "김밥",
+     "오르",
+     "외식",
+     "인상"
     ]
    }
   ]
