@@ -17973,24 +17973,6 @@
     ]
    },
    {
-    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
-    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
-    "press": "m-i.kr",
-    "pub": "2026-12-28 12:00",
-    "cites": false,
-    "judged": true,
-    "why": "소상공인 정책자금 확대",
-    "hits": [],
-    "tone": [],
-    "stance": "중립",
-    "focus": "",
-    "kw": [
-     "소상공인",
-     "정책자금",
-     "투입"
-    ]
-   },
-   {
     "title": "'소상공인 살리기' 팔 걷는다…내년 총 8.5조 투입",
     "url": "https://www.newsis.com/view/NISX20261228_0003925132",
     "press": "뉴시스",
@@ -18029,25 +18011,21 @@
     ]
    },
    {
-    "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
-    "url": "https://www.yna.co.kr/view/AKR20261228061800030?input=1195m",
-    "press": "연합뉴스",
+    "title": "내년 소상공인 지원에 8.6조원 투입…정책자금 35.3% 확대",
+    "url": "https://www.m-i.kr/news/articleView.html?idxno=2035579",
+    "press": "m-i.kr",
     "pub": "2026-12-28 12:00",
     "cites": false,
     "judged": true,
-    "why": "소상공인 지원사업 내용",
-    "hits": [
-     "연령:청년"
-    ],
+    "why": "소상공인 정책자금 확대",
+    "hits": [],
     "tone": [],
     "stance": "중립",
     "focus": "",
     "kw": [
-     "건강검진",
      "소상공인",
-     "천만원",
-     "최대",
-     "폐업시"
+     "정책자금",
+     "투입"
     ]
    },
    {
@@ -18091,6 +18069,28 @@
      "안심보험",
      "청년창업",
      "최대"
+    ]
+   },
+   {
+    "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
+    "url": "https://www.yna.co.kr/view/AKR20261228061800030?input=1195m",
+    "press": "연합뉴스",
+    "pub": "2026-12-28 12:00",
+    "cites": false,
+    "judged": true,
+    "why": "소상공인 지원사업 내용",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "건강검진",
+     "소상공인",
+     "천만원",
+     "최대",
+     "폐업시"
     ]
    },
    {
@@ -19171,6 +19171,149 @@
      "김밥",
      "오르",
      "외식",
+     "인상"
+    ]
+   },
+   {
+    "title": "2027년 국가건강검진 대상자 홀수년생… 흉부 X선 50세·출생연도별 무...",
+    "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089645",
+    "press": "newsclaim.co.kr",
+    "pub": "2027-01-01 20:04",
+    "cites": false,
+    "judged": true,
+    "why": "국가건강검진 대상자 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "국가건강검진",
+     "출생연도별",
+     "홀수년생",
+     "흉부"
+    ]
+   },
+   {
+    "title": "2027년 노동정책 확 바뀐다…청년 취업 지원 늘리고 산업안전 책임 강화",
+    "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70636",
+    "press": "newsroad.co.kr",
+    "pub": "2027-01-01 22:40",
+    "cites": false,
+    "judged": true,
+    "why": "2027년 노동정책 제도 개편",
+    "hits": [
+     "연령:청년"
+    ],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "강화",
+     "노동정책",
+     "늘리",
+     "바뀐",
+     "산업안전"
+    ]
+   },
+   {
+    "title": "보이지 않는 ‘세금’ 직장인 사회보험료 월급의 10% 첫 돌파",
+    "url": "https://www.chosun.com/national/labor/2027/01/02/W2LBQDRDYBGUNAAH7GP73WIAZ4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+    "press": "조선일보",
+    "pub": "2027-01-02 00:55",
+    "cites": false,
+    "judged": true,
+    "why": "사회보험료 부담 분석",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "돌파",
+     "보이",
+     "사회보험료",
+     "세금",
+     "월급",
+     "직장인"
+    ]
+   },
+   {
+    "title": "AI에 밀려나는 신입 개발자…인재 부족 부메랑 우려",
+    "url": "https://news.mtn.co.kr/article/2026123117565462200",
+    "press": "news.mtn.co.kr",
+    "pub": "2027-01-02 06:02",
+    "cites": false,
+    "judged": true,
+    "why": "NIA 보고서 기반 IT직종 분석",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "",
+    "kw": [
+     "AI",
+     "개발자",
+     "밀려",
+     "부메랑",
+     "부족",
+     "신입",
+     "우려",
+     "인재"
+    ]
+   },
+   {
+    "title": "반쯤 닫힌 '취업문', 그 틈 비집으려면...AI가 바꿔 놓은 '채용 기준'",
+    "url": "https://www.mt.co.kr/tech/2027/01/02/2026123110145959072",
+    "press": "머니투데이",
+    "pub": "2027-01-02 06:15",
+    "cites": true,
+    "judged": true,
+    "why": "11월 29세 이하 5만2천명 감소 인용",
+    "hits": [],
+    "tone": [],
+    "stance": "부정",
+    "focus": "언급",
+    "kw": [
+     "AI",
+     "바꿔",
+     "반쯤",
+     "채용",
+     "취업문"
+    ]
+   },
+   {
+    "title": "“노동운동, 기업복지 넘어 보편적 복지국가 건설 나서야”",
+    "url": "https://www.viva100.com/article/20261213500432",
+    "press": "viva100.com",
+    "pub": "2027-01-02 09:22",
+    "cites": false,
+    "judged": true,
+    "why": "노동운동·복지국가 논평",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "기업복",
+     "나서야",
+     "노동운동",
+     "복지국"
+    ]
+   },
+   {
+    "title": "새해 월급 보험료 인상…300만원이면 월 1만1천원 더",
+    "url": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005996941",
+    "press": "mbnmoney.mbn.co.kr",
+    "pub": "2027-01-02 11:14",
+    "cites": false,
+    "judged": true,
+    "why": "새해 보험료율 인상 안내",
+    "hits": [],
+    "tone": [],
+    "stance": "중립",
+    "focus": "",
+    "kw": [
+     "보험료",
+     "새해",
+     "월급",
      "인상"
     ]
    }

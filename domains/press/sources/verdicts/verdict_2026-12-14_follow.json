@@ -1582,5 +1582,68 @@
   "focus": "",
   "title": "안 오르는 게 없다… 외식 물가 김밥 5.4%·국민연금 10% 인상",
   "press": "newsclaim.co.kr"
+ },
+ {
+  "n": 1,
+  "cites": false,
+  "why": "국가건강검진 대상자 안내",
+  "tone": "중립",
+  "focus": "",
+  "title": "2027년 국가건강검진 대상자 홀수년생… 흉부 X선 50세·출생연도별 무...",
+  "press": "newsclaim.co.kr"
+ },
+ {
+  "n": 2,
+  "cites": false,
+  "why": "2027년 노동정책 제도 개편",
+  "tone": "중립",
+  "focus": "",
+  "title": "2027년 노동정책 확 바뀐다…청년 취업 지원 늘리고 산업안전 책임 강화",
+  "press": "newsroad.co.kr"
+ },
+ {
+  "n": 3,
+  "cites": false,
+  "why": "사회보험료 부담 분석",
+  "tone": "중립",
+  "focus": "",
+  "title": "보이지 않는 ‘세금’ 직장인 사회보험료 월급의 10% 첫 돌파",
+  "press": "조선일보"
+ },
+ {
+  "n": 4,
+  "cites": false,
+  "why": "NIA 보고서 기반 IT직종 분석",
+  "tone": "부정",
+  "focus": "",
+  "title": "AI에 밀려나는 신입 개발자…인재 부족 부메랑 우려",
+  "press": "news.mtn.co.kr"
+ },
+ {
+  "n": 5,
+  "cites": true,
+  "why": "11월 29세 이하 5만2천명 감소 인용",
+  "tone": "부정",
+  "focus": "언급",
+  "title": "반쯤 닫힌 '취업문', 그 틈 비집으려면...AI가 바꿔 놓은 '채용 기준'",
+  "press": "머니투데이"
+ },
+ {
+  "n": 6,
+  "cites": false,
+  "why": "노동운동·복지국가 논평",
+  "tone": "중립",
+  "focus": "",
+  "title": "“노동운동, 기업복지 넘어 보편적 복지국가 건설 나서야”",
+  "press": "viva100.com"
+ },
+ {
+  "n": 7,
+  "cites": false,
+  "why": "새해 보험료율 인상 안내",
+  "tone": "중립",
+  "focus": "",
+  "title": "새해 월급 보험료 인상…300만원이면 월 1만1천원 더",
+  "press": "mbnmoney.mbn.co.kr"
  }
 ]
